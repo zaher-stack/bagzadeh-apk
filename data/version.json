@@ -4,7 +4,7 @@
   "sha256": "d158a81d5f7940e3760371179514af3bf4ff13287769f75c2ae961e4c2be7c1e",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.9",
+  "apkVersion": "1.16.2",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
   "apkSha256": "d75a2ba97fdcd5054a1e5b442ecf706ee2239000f491a3428cc96a1d1c9be171",
   "apkPatches": {
