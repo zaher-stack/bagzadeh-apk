@@ -4,9 +4,9 @@
   "sha256": "d158a81d5f7940e3760371179514af3bf4ff13287769f75c2ae961e4c2be7c1e",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.10",
+  "apkVersion": "1.16.11",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "b4fecebf17c7ba88f7414f92d915ecaff4602963e149ae0f55638811b399a3e9",
+  "apkSha256": "0be1ff3666c6d78c341092014b5530a77c4ddad3ef9b2ac048a017c32c166dbb",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -312,19 +312,30 @@
       "fromSha256": "ca7340e4b77824b88913cc50b18d68b7a63a18f95a4ac7e896558e5c68f303fa",
       "toSha256": "b4fecebf17c7ba88f7414f92d915ecaff4602963e149ae0f55638811b399a3e9",
       "format": "BSDIFF40"
+    },
+    "1.16.10": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.10.bsdiff",
+      "size": 2888138,
+      "sha256": "85606b4e70dd793df50c25bcfa1686d839f9c3b4812933531e6532b96e32ae37",
+      "fromVersion": "1.16.10",
+      "toVersion": "1.16.11",
+      "fromSha256": "b4fecebf17c7ba88f7414f92d915ecaff4602963e149ae0f55638811b399a3e9",
+      "toSha256": "0be1ff3666c6d78c341092014b5530a77c4ddad3ef9b2ac048a017c32c166dbb",
+      "format": "BSDIFF40"
     }
   },
   "familyecho": "1A1euLDehGgywYhzA3P90If+pqxyw8pt1+Cyh+rRmSOusGRbvfGxj8vMFtgPZkbtOWpKwG0zaiE61hqKJmXL1fu0frDbg9AipNn//yV/66Q+BcHoj4s22XS6CtcOIRN6Y1nztSxHaS8vNHp7Lgc=",
-  "apkSizeBytes": 78336058,
+  "apkSizeBytes": 78467126,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
     "1.16.8": "5d3fd5356c932b1a877ebf193516e07a4db2b407cc3bdfbd1691643da9f65854",
     "1.16.9": "ca7340e4b77824b88913cc50b18d68b7a63a18f95a4ac7e896558e5c68f303fa",
-    "1.16.10": "b4fecebf17c7ba88f7414f92d915ecaff4602963e149ae0f55638811b399a3e9"
+    "1.16.10": "b4fecebf17c7ba88f7414f92d915ecaff4602963e149ae0f55638811b399a3e9",
+    "1.16.11": "0be1ff3666c6d78c341092014b5530a77c4ddad3ef9b2ac048a017c32c166dbb"
   },
   "apkChangelog": {
-    "version": "1.16.10",
-    "notes": "## نسخه 1.16.10 — ۱۴۰۵/۰۹/۲۰\n**رفع تشخیص نادرست نسخه و به‌روزرسانی تکراری**\n- نسخهٔ نصب‌شده مستقیماً از بستهٔ اندروید خوانده می‌شود؛ نصب فایل کامل دیگر باعث نمایش نسخهٔ قبلی یا تلاش دوباره برای اعمال همان بستهٔ تغییرات نمی‌شود\n- انتخاب زنجیرهٔ بسته‌های تغییرات با نسخهٔ واقعی نصب‌شده هماهنگ شد و بررسی هش مبدأ حفظ شد\n- نسخهٔ برنامه در صفحهٔ اصلی، بخش تغییرات و ابزار به‌روزرسانی از یک منبع مشترک می‌آید"
+    "version": "1.16.11",
+    "notes": "## نسخه 1.16.11 — ۱۴۰۵/۰۹/۲۰\n**چارت شجره‌نامه مرتب‌تر و خواناتر**\n- اتصال والد و فرزند با مسیرهای قائم و شاخهٔ مشترک برای اعضای یک خانواده نمایش داده می‌شود تا خطوط کمتر روی هم بیفتند و نسبت‌ها روشن‌تر باشند\n- کادر افزودن پدر یا مادر فقط برای والد ثبت‌نشده نشان داده می‌شود؛ والد شناخته‌شده با کارت خودش نمایش می‌یابد\n- افزودن خواهر و برادر، فرزند و همسر همچنان از داخل چارت در دسترس است"
   }
 }
