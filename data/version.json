@@ -4,9 +4,9 @@
   "sha256": "d158a81d5f7940e3760371179514af3bf4ff13287769f75c2ae961e4c2be7c1e",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.9",
+  "apkVersion": "1.16.10",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "ca7340e4b77824b88913cc50b18d68b7a63a18f95a4ac7e896558e5c68f303fa",
+  "apkSha256": "b4fecebf17c7ba88f7414f92d915ecaff4602963e149ae0f55638811b399a3e9",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -302,18 +302,29 @@
       "fromSha256": "5d3fd5356c932b1a877ebf193516e07a4db2b407cc3bdfbd1691643da9f65854",
       "toSha256": "ca7340e4b77824b88913cc50b18d68b7a63a18f95a4ac7e896558e5c68f303fa",
       "format": "BSDIFF40"
+    },
+    "1.16.9": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.9.bsdiff",
+      "size": 3152448,
+      "sha256": "ef1d44c39729fe1d9baa3cae33c352e83b4628a3a65bde1d58c503317afcb94d",
+      "fromVersion": "1.16.9",
+      "toVersion": "1.16.10",
+      "fromSha256": "ca7340e4b77824b88913cc50b18d68b7a63a18f95a4ac7e896558e5c68f303fa",
+      "toSha256": "b4fecebf17c7ba88f7414f92d915ecaff4602963e149ae0f55638811b399a3e9",
+      "format": "BSDIFF40"
     }
   },
   "familyecho": "1A1euLDehGgywYhzA3P90If+pqxyw8pt1+Cyh+rRmSOusGRbvfGxj8vMFtgPZkbtOWpKwG0zaiE61hqKJmXL1fu0frDbg9AipNn//yV/66Q+BcHoj4s22XS6CtcOIRN6Y1nztSxHaS8vNHp7Lgc=",
-  "apkSizeBytes": 78336062,
+  "apkSizeBytes": 78336058,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
     "1.16.8": "5d3fd5356c932b1a877ebf193516e07a4db2b407cc3bdfbd1691643da9f65854",
-    "1.16.9": "ca7340e4b77824b88913cc50b18d68b7a63a18f95a4ac7e896558e5c68f303fa"
+    "1.16.9": "ca7340e4b77824b88913cc50b18d68b7a63a18f95a4ac7e896558e5c68f303fa",
+    "1.16.10": "b4fecebf17c7ba88f7414f92d915ecaff4602963e149ae0f55638811b399a3e9"
   },
   "apkChangelog": {
-    "version": "1.16.9",
-    "notes": "## نسخه 1.16.9 — ۱۴۰۵/۰۹/۲۰\n**چارت شجره‌نامه و مصاحبهٔ قابل‌ادامه**\n- شاخه‌های ناتمام را می‌توان برای بعد نگه داشت و از همان مرحله، با پاسخ‌ها و پیش‌نویس قبلی ادامه داد؛ شاخه به‌عنوان تکمیل‌شده یا رابطهٔ ساختگی ثبت نمی‌شود\n- رابطه‌های پیشنهادی و پیش‌نویس‌ها از رابطه‌های ثبت‌شده جدا نمایش داده می‌شوند؛ پیوندهای پیشنهادی در چارت خط‌چین‌اند\n- بازگشت از مصاحبه به منوی «بیشتر» ورودی جاری را حفظ می‌کند\n- چیدمان چارت بهبود یافت تا همسر کنار فرد مبنا نمایش داده شود"
+    "version": "1.16.10",
+    "notes": "## نسخه 1.16.10 — ۱۴۰۵/۰۹/۲۰\n**رفع تشخیص نادرست نسخه و به‌روزرسانی تکراری**\n- نسخهٔ نصب‌شده مستقیماً از بستهٔ اندروید خوانده می‌شود؛ نصب فایل کامل دیگر باعث نمایش نسخهٔ قبلی یا تلاش دوباره برای اعمال همان بستهٔ تغییرات نمی‌شود\n- انتخاب زنجیرهٔ بسته‌های تغییرات با نسخهٔ واقعی نصب‌شده هماهنگ شد و بررسی هش مبدأ حفظ شد\n- نسخهٔ برنامه در صفحهٔ اصلی، بخش تغییرات و ابزار به‌روزرسانی از یک منبع مشترک می‌آید"
   }
 }
