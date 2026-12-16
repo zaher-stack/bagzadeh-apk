@@ -4,9 +4,9 @@
   "sha256": "d158a81d5f7940e3760371179514af3bf4ff13287769f75c2ae961e4c2be7c1e",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.12",
+  "apkVersion": "1.16.13",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "0cd50f6d33e29bedeb00db01584557843a144bd3edc343d8920c95950ca9ee8f",
+  "apkSha256": "15bf2e53a665a40bc3a121f2dc829ea5b5120014c08620acccdbe5ca0b2d77a5",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -332,10 +332,20 @@
       "fromSha256": "0be1ff3666c6d78c341092014b5530a77c4ddad3ef9b2ac048a017c32c166dbb",
       "toSha256": "0cd50f6d33e29bedeb00db01584557843a144bd3edc343d8920c95950ca9ee8f",
       "format": "BSDIFF40"
+    },
+    "1.16.12": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.12.bsdiff",
+      "size": 2896536,
+      "sha256": "e8a2fe9295a9138326210f986c09e774d8229ff3f17184b68ebc4a172bf0ed07",
+      "fromVersion": "1.16.12",
+      "toVersion": "1.16.13",
+      "fromSha256": "0cd50f6d33e29bedeb00db01584557843a144bd3edc343d8920c95950ca9ee8f",
+      "toSha256": "15bf2e53a665a40bc3a121f2dc829ea5b5120014c08620acccdbe5ca0b2d77a5",
+      "format": "BSDIFF40"
     }
   },
   "familyecho": "1A1euLDehGgywYhzA3P90If+pqxyw8pt1+Cyh+rRmSOusGRbvfGxj8vMFtgPZkbtOWpKwG0zaiE61hqKJmXL1fu0frDbg9AipNn//yV/66Q+BcHoj4s22XS6CtcOIRN6Y1nztSxHaS8vNHp7Lgc=",
-  "apkSizeBytes": 78499894,
+  "apkSizeBytes": 78499898,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -343,10 +353,11 @@
     "1.16.9": "ca7340e4b77824b88913cc50b18d68b7a63a18f95a4ac7e896558e5c68f303fa",
     "1.16.10": "b4fecebf17c7ba88f7414f92d915ecaff4602963e149ae0f55638811b399a3e9",
     "1.16.11": "0be1ff3666c6d78c341092014b5530a77c4ddad3ef9b2ac048a017c32c166dbb",
-    "1.16.12": "0cd50f6d33e29bedeb00db01584557843a144bd3edc343d8920c95950ca9ee8f"
+    "1.16.12": "0cd50f6d33e29bedeb00db01584557843a144bd3edc343d8920c95950ca9ee8f",
+    "1.16.13": "15bf2e53a665a40bc3a121f2dc829ea5b5120014c08620acccdbe5ca0b2d77a5"
   },
   "apkChangelog": {
-    "version": "1.16.12",
-    "notes": "## نسخه 1.16.12 — ۱۴۰۵/۰۹/۲۰\n**رفع خطاهای جستجو، نمودار و ذخیره‌سازی شجره‌نامه**\n- کاشی «جستجوی خانواده» اکنون صفحهٔ جستجو را باز می‌کند، نه گفت‌وگو\n- شاخه‌های مستقل نمودار رنگ متمایز دارند و فقط روابط ثبت‌شده یا پیوندهای پیشنهادیِ خط‌چین ترسیم می‌شوند\n- کارت افزودن پدر یا مادر فقط برای همان والدِ ثبت‌نشده نمایش داده می‌شود؛ افزودن خواهر/برادر، فرزند و همسر همچنان در دسترس است\n- پیشرفت و ورودی‌های مصاحبه هنگام خروج از حساب و رفتن برنامه به پس‌زمینه ذخیره می‌شود و زیر شناسهٔ همان کاربر باقی می‌ماند\n- پیکان بالای فرم به خانه برمی‌گردد؛ «برگشت» داخل فرم فقط یک مرحلهٔ کاری را undo می‌کند و فرم را نمی‌بندد"
+    "version": "1.16.13",
+    "notes": "## نسخه 1.16.13 — ۱۴۰۵/۰۹/۲۰\n**ذخیرهٔ پیش‌نویس و انتخاب دقیق افراد در شجره‌نامه**\n- ورودی‌های ناتمام فرم شجره‌نامه خودکار ذخیره و پس از بازگشت یا بازکردن دوباره بازیابی می‌شوند\n- برای نام‌های مشابه، نسبت خانوادگی و اطلاعات ثبت‌شدهٔ والدین و شاخهٔ طایفه در صورت مجاز بودن نمایش داده می‌شود؛ انتخاب فرد ثبت‌شده صریح است و رد او به‌عنوان مغایرت گزارش می‌شود\n- بازگشت از مصاحبه و نمودار به صفحهٔ قبلی برمی‌گردد و پیش‌نویس را نگه می‌دارد\n- جایگاه خالی پدر یا مادر در نمودار، نام صاحب جایگاه را مشخص می‌کند"
   }
 }
