@@ -4,9 +4,9 @@
   "sha256": "b4f58cab4222fa7637804b0a65db9ad5372715d914fb61cf805d01302dc873a3",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.19",
+  "apkVersion": "1.16.20",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "b53f7484c3d24df8c5e7bbbc81c77da2dfed80e3ee3b774630a3633f129e54fd",
+  "apkSha256": "f97732ff7ee2bca05cf1579aef22679f31053546aa2c0b8ba90913d295f26a40",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -402,10 +402,20 @@
       "fromSha256": "3f576160a92745809bccc554f2ca0c025075b2e7b2e2778d9981e7f2cb75c005",
       "toSha256": "b53f7484c3d24df8c5e7bbbc81c77da2dfed80e3ee3b774630a3633f129e54fd",
       "format": "BSDIFF40"
+    },
+    "1.16.19": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.19.bsdiff",
+      "size": 761992,
+      "sha256": "fa0623bd98ae3c7221e4b893506ed467ae47e08b5ad03e4e6df0b07f71e21f00",
+      "fromVersion": "1.16.19",
+      "toVersion": "1.16.20",
+      "fromSha256": "b53f7484c3d24df8c5e7bbbc81c77da2dfed80e3ee3b774630a3633f129e54fd",
+      "toSha256": "f97732ff7ee2bca05cf1579aef22679f31053546aa2c0b8ba90913d295f26a40",
+      "format": "BSDIFF40"
     }
   },
   "familyecho": "s0G14S5LXiRkQMgc9lkaqjcc/hgOIwpbpHQQR43wd2vpl74KBhYllEiffNltRcyTvloam0D8IGEJSlkvm8vgRv+Yf0uPq+QLT4iJWj56uoHEpjKH7bEQ29xvQqXOsWFTAy1ngDYG0JjMkuaweCk=",
-  "apkSizeBytes": 78893622,
+  "apkSizeBytes": 78893626,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -420,10 +430,11 @@
     "1.16.16": "317fe48261f3a319a0e33684454fc5c552780e752b00470ea340a6a20b16459a",
     "1.16.17": "ff6a6b0a2fc1c3efbb781f0d8b847b55dd33fcd7487c1a448842b24e0050ef88",
     "1.16.18": "3f576160a92745809bccc554f2ca0c025075b2e7b2e2778d9981e7f2cb75c005",
-    "1.16.19": "b53f7484c3d24df8c5e7bbbc81c77da2dfed80e3ee3b774630a3633f129e54fd"
+    "1.16.19": "b53f7484c3d24df8c5e7bbbc81c77da2dfed80e3ee3b774630a3633f129e54fd",
+    "1.16.20": "f97732ff7ee2bca05cf1579aef22679f31053546aa2c0b8ba90913d295f26a40"
   },
   "apkChangelog": {
-    "version": "1.16.19",
-    "notes": "## نسخه 1.16.19 — ۱۴۰۵/۰۹/۲۹\n**شرح کامل خانواده و نسبت‌های روشن‌تر**\n- در پروفایل هر فرد (برای بستگان درجه ۱ تا ۴) شرح کامل نوشتاری خانواده اضافه شد: فرزندِ چه کسی، نوهٔ چه کسی، نسل مادری و نام خواهران و برادران.\n- کشوهای عموها، عمه‌ها، دایی‌ها و خاله‌ها زیر شرح خانواده؛ با باز کردن هرکدام، فرزندانش ریز نوشته می‌شوند (پسرعمو، دخترخاله …) و با ضربه روی هر نام، پروفایلش باز می‌شود.\n- شماره تلفن و نشانی در پروفایل، برای بستگان درجه ۱ تا ۴ و مدیر برنامه قابل مشاهده شد.\n- نقطه‌های اشتراک به ترتیب پدری، سپس ترکیبی (پدری و مادری) و سپس مادری نمایش داده می‌شوند.\n- برای پدر/فرزند و برادر/خواهر دیگر «نقطه اشتراک» نمایش داده نمی‌شود؛ نسبت مستقیم به‌وضوح بیان می‌شود.\n- به توضیح نسبت، جملهٔ لنگر اضافه شد: نسبت نزدیک‌ترین بستگانِ دو طرف صریح نوشته می‌شود (مثلاً «پدر او پسرخالهٔ پدر شماست» یا «مادربزرگ‌های شما خواهرند»).\n- کارت پروفایل در صفحهٔ خانه واضح‌تر شد: حاشیهٔ رنگی، دکمهٔ «پروفایل» و راهنمای «برای مشاهدهٔ کامل پروفایل ضربه بزنید».\n\n# خلاصهٔ تغییرات برنامهٔ بگ‌زاده‌های بانه\n\n> بعد از هر آپدیت و انتشار، خلاصهٔ تغییرات اینجا و در بخش «تغییرات نسخه»\n> داخل برنامه (منوی بیشتر) ثبت می‌شود."
+    "version": "1.16.20",
+    "notes": "## نسخه 1.16.20 — ۱۴۰۵/۰۹/۲۹\n**اصلاحات نسبت خانوادگی**\n- رفع نمایش برعکس «مسیر اتصال» در پروفایل فرزندان و نوه‌ها (فرزند دیگر فرزندِ خودش نمی‌شود).\n- در پروفایل پدر/مادر واقعی دیگر «پدرخوانده/نامادری» نوشته نمی‌شود.\n- در پروفایل خانوادهٔ مستقیم به‌جای «نقطه اشتراک» عنوان «رابطه خانوادگی» می‌آید."
   }
 }
