@@ -4,9 +4,9 @@
   "sha256": "b4f58cab4222fa7637804b0a65db9ad5372715d914fb61cf805d01302dc873a3",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.16",
+  "apkVersion": "1.16.17",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "317fe48261f3a319a0e33684454fc5c552780e752b00470ea340a6a20b16459a",
+  "apkSha256": "ff6a6b0a2fc1c3efbb781f0d8b847b55dd33fcd7487c1a448842b24e0050ef88",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -372,10 +372,20 @@
       "fromSha256": "599a761945087489b0687aa3a3e2c94564e7e0d05bbd990e79e6086a9b763ca7",
       "toSha256": "317fe48261f3a319a0e33684454fc5c552780e752b00470ea340a6a20b16459a",
       "format": "BSDIFF40"
+    },
+    "1.16.16": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.16.bsdiff",
+      "size": 2482926,
+      "sha256": "4ab7d238a91cce6b9a970d5ee11e469dcd022feabf889f797ebf2add9bf73815",
+      "fromVersion": "1.16.16",
+      "toVersion": "1.16.17",
+      "fromSha256": "317fe48261f3a319a0e33684454fc5c552780e752b00470ea340a6a20b16459a",
+      "toSha256": "ff6a6b0a2fc1c3efbb781f0d8b847b55dd33fcd7487c1a448842b24e0050ef88",
+      "format": "BSDIFF40"
     }
   },
   "familyecho": "s0G14S5LXiRkQMgc9lkaqjcc/hgOIwpbpHQQR43wd2vpl74KBhYllEiffNltRcyTvloam0D8IGEJSlkvm8vgRv+Yf0uPq+QLT4iJWj56uoHEpjKH7bEQ29xvQqXOsWFTAy1ngDYG0JjMkuaweCk=",
-  "apkSizeBytes": 78860506,
+  "apkSizeBytes": 78876890,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -387,10 +397,11 @@
     "1.16.13": "15bf2e53a665a40bc3a121f2dc829ea5b5120014c08620acccdbe5ca0b2d77a5",
     "1.16.14": "61d4ee0cd0f0ea4be2d59b4dd79ead0dfe3690e406774d9d7b8e16e9b63fe11b",
     "1.16.15": "599a761945087489b0687aa3a3e2c94564e7e0d05bbd990e79e6086a9b763ca7",
-    "1.16.16": "317fe48261f3a319a0e33684454fc5c552780e752b00470ea340a6a20b16459a"
+    "1.16.16": "317fe48261f3a319a0e33684454fc5c552780e752b00470ea340a6a20b16459a",
+    "1.16.17": "ff6a6b0a2fc1c3efbb781f0d8b847b55dd33fcd7487c1a448842b24e0050ef88"
   },
   "apkChangelog": {
-    "version": "1.16.16",
-    "notes": "## نسخه 1.16.16 — ۱۴۰۵/۰۹/۲۹\n**پایداری ورود با کد دعوت**\n- جلوگیری از ردشدن بی‌دلیل کد دعوت هنگام به‌روزرسانی پس‌زمینهٔ داده: دادهٔ جدید پیش از نمایش، کامل (با فاصلهٔ نسل) می‌شود\n- پیش از پیام «ورود فقط از خط پدری مجاز است»، بررسی نسبت پس از آرام‌شدن داده یک‌بار دیگر تکرار می‌شود\n- آزمون‌های خودکار اندروید علت مرگ احتمالی شبیه‌ساز را ثبت می‌کنند و اجرای ناموفق یک‌بار به‌صورت خودکار تکرار می‌شود"
+    "version": "1.16.17",
+    "notes": "## نسخه 1.16.17 — ۱۴۰۵/۰۹/۲۹\n**امنیت و پایداری**\n- رازهای برنامه (رمزها و کلیدها) از سورس عمومی خارج شد و همهٔ رمزهای قدیمی باطل شدند\n- رمز پنل مدیر امن‌تر شد: ذخیرهٔ با نمک، قفل ۱۵ دقیقه‌ای بعد از ۵ تلاش اشتباه، دکمهٔ خروج و جلسهٔ ۷ روزه\n- کدهای دعوت جدید ۷ روز اعتبار دارند؛ کدهای قدیمی غیرفعال شدند (کد جدید بگیرید)\n- پاسخ مدیر مستقیم به چت خودِ کاربر می‌رسد و فقط برای او نمایش داده می‌شود\n- پیام «تأیید گزارش» دیگر برای همهٔ اعضا در چت عمومی دیده نمی‌شود\n- به‌روزرسانی پیام‌ها سبک‌تر شد (دانلود تدریجی به‌جای بازهٔ ۳۰ روزه)"
   }
 }
