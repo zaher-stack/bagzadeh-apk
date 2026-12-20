@@ -4,9 +4,9 @@
   "sha256": "b4f58cab4222fa7637804b0a65db9ad5372715d914fb61cf805d01302dc873a3",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.17",
+  "apkVersion": "1.16.18",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "ff6a6b0a2fc1c3efbb781f0d8b847b55dd33fcd7487c1a448842b24e0050ef88",
+  "apkSha256": "3f576160a92745809bccc554f2ca0c025075b2e7b2e2778d9981e7f2cb75c005",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -382,10 +382,20 @@
       "fromSha256": "317fe48261f3a319a0e33684454fc5c552780e752b00470ea340a6a20b16459a",
       "toSha256": "ff6a6b0a2fc1c3efbb781f0d8b847b55dd33fcd7487c1a448842b24e0050ef88",
       "format": "BSDIFF40"
+    },
+    "1.16.17": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.17.bsdiff",
+      "size": 2695127,
+      "sha256": "5150f892fa6a655e419d11a983185cc00f49436f53a35a5e0502e3c3a0faa272",
+      "fromVersion": "1.16.17",
+      "toVersion": "1.16.18",
+      "fromSha256": "ff6a6b0a2fc1c3efbb781f0d8b847b55dd33fcd7487c1a448842b24e0050ef88",
+      "toSha256": "3f576160a92745809bccc554f2ca0c025075b2e7b2e2778d9981e7f2cb75c005",
+      "format": "BSDIFF40"
     }
   },
   "familyecho": "s0G14S5LXiRkQMgc9lkaqjcc/hgOIwpbpHQQR43wd2vpl74KBhYllEiffNltRcyTvloam0D8IGEJSlkvm8vgRv+Yf0uPq+QLT4iJWj56uoHEpjKH7bEQ29xvQqXOsWFTAy1ngDYG0JjMkuaweCk=",
-  "apkSizeBytes": 78876890,
+  "apkSizeBytes": 78876894,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -398,10 +408,11 @@
     "1.16.14": "61d4ee0cd0f0ea4be2d59b4dd79ead0dfe3690e406774d9d7b8e16e9b63fe11b",
     "1.16.15": "599a761945087489b0687aa3a3e2c94564e7e0d05bbd990e79e6086a9b763ca7",
     "1.16.16": "317fe48261f3a319a0e33684454fc5c552780e752b00470ea340a6a20b16459a",
-    "1.16.17": "ff6a6b0a2fc1c3efbb781f0d8b847b55dd33fcd7487c1a448842b24e0050ef88"
+    "1.16.17": "ff6a6b0a2fc1c3efbb781f0d8b847b55dd33fcd7487c1a448842b24e0050ef88",
+    "1.16.18": "3f576160a92745809bccc554f2ca0c025075b2e7b2e2778d9981e7f2cb75c005"
   },
   "apkChangelog": {
-    "version": "1.16.17",
-    "notes": "## نسخه 1.16.17 — ۱۴۰۵/۰۹/۲۹\n**امنیت و پایداری**\n- رازهای برنامه (رمزها و کلیدها) از سورس عمومی خارج شد و همهٔ رمزهای قدیمی باطل شدند\n- رمز پنل مدیر امن‌تر شد: ذخیرهٔ با نمک، قفل ۱۵ دقیقه‌ای بعد از ۵ تلاش اشتباه، دکمهٔ خروج و جلسهٔ ۷ روزه\n- کدهای دعوت جدید ۷ روز اعتبار دارند؛ کدهای قدیمی غیرفعال شدند (کد جدید بگیرید)\n- پاسخ مدیر مستقیم به چت خودِ کاربر می‌رسد و فقط برای او نمایش داده می‌شود\n- پیام «تأیید گزارش» دیگر برای همهٔ اعضا در چت عمومی دیده نمی‌شود\n- به‌روزرسانی پیام‌ها سبک‌تر شد (دانلود تدریجی به‌جای بازهٔ ۳۰ روزه)"
+    "version": "1.16.18",
+    "notes": "## نسخه 1.16.18 — ۱۴۰۵/۰۹/۲۹\n**همگام‌سازی پایدار و امنیت ورود**\n- رفع همگام‌سازی خروج از فهرست مسدودی میان دستگاه‌ها.\n- رفع ردشدن نادرست کد دعوت هنگام به‌روزرسانی پس‌زمینهٔ داده.\n- پس از سه تلاش ناموفق برای کد دعوت، ورود به‌مدت ۱۵ دقیقه قفل می‌شود.\n\n# خلاصهٔ تغییرات برنامهٔ بگ‌زاده‌های بانه\n\n> بعد از هر آپدیت و انتشار، خلاصهٔ تغییرات اینجا و در بخش «تغییرات نسخه»\n> داخل برنامه (منوی بیشتر) ثبت می‌شود."
   }
 }
