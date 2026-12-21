@@ -3,7 +3,7 @@
   "count": 40675,
   "sha256": "b4f58cab4222fa7637804b0a65db9ad5372715d914fb61cf805d01302dc873a3",
   "serverUrl": "",
-  "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
+  "dataUrl": "https://cdn.jsdelivr.net/gh/zaher-stack/bagzadeh-apk@master/data/data.enc",
   "apkVersion": "1.16.26",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
   "apkSha256": "29a64b986fd22419a2556e2dd4889d149c81c2ec0271eaf740d0d788a41d8ff2",
