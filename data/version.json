@@ -4,9 +4,9 @@
   "sha256": "976f344ee95125bd77218726ff48ffa8b5ed805a477443fb2c44801a18640d57",
   "serverUrl": "",
   "dataUrl": "https://cdn.jsdelivr.net/gh/zaher-stack/bagzadeh-apk@master/data/data.enc",
-  "apkVersion": "1.16.32",
+  "apkVersion": "1.16.33",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "597bae467774707f721483359adee55e9f9406d81013c4518c231603dc8866a4",
+  "apkSha256": "936452238a9ef2d465d0d428766e293dcadfb733927bc91643f5e6ee3c7578d2",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -532,9 +532,19 @@
       "fromSha256": "d16abe770118f7f8040ef0316a361ea92e883dbc2a87974560526f898c424a1f",
       "toSha256": "597bae467774707f721483359adee55e9f9406d81013c4518c231603dc8866a4",
       "format": "BSDIFF40"
+    },
+    "1.16.32": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.32.bsdiff",
+      "size": 422249,
+      "sha256": "5dcf8707c4f88d6921f17b95b9a905ee44af9cfa650a5584f403c6b88ad3d2dd",
+      "fromVersion": "1.16.32",
+      "toVersion": "1.16.33",
+      "fromSha256": "597bae467774707f721483359adee55e9f9406d81013c4518c231603dc8866a4",
+      "toSha256": "936452238a9ef2d465d0d428766e293dcadfb733927bc91643f5e6ee3c7578d2",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 79648286,
+  "apkSizeBytes": 79648282,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -562,11 +572,12 @@
     "1.16.29": "011d1b94c0464901568c13c1b766d1a8b91693d221fee7906ff137f75b01da3d",
     "1.16.30": "35e61cb79f4f5e899bb5ab56e493621716e33610bc4af492cbf5513061770a62",
     "1.16.31": "d16abe770118f7f8040ef0316a361ea92e883dbc2a87974560526f898c424a1f",
-    "1.16.32": "597bae467774707f721483359adee55e9f9406d81013c4518c231603dc8866a4"
+    "1.16.32": "597bae467774707f721483359adee55e9f9406d81013c4518c231603dc8866a4",
+    "1.16.33": "936452238a9ef2d465d0d428766e293dcadfb733927bc91643f5e6ee3c7578d2"
   },
   "apkChangelog": {
-    "version": "1.16.32",
-    "notes": "## نسخه 1.16.32 — ۱۴۰۵/۱۰/۰۲\n**رفع علت اصلی گیرکردن بررسی — روی گوشی پیدا و تأیید شد**\n- **ریشهٔ مشکل پیدا شد:** برخی آینه‌های version.json مقدار `dataVersion` را رشته (`\"2026122003\"`) می‌فرستند؛ یک cast ساده (`as num`) کل بررسی را با Exception می‌انداخت و قرص نسخه برای همیشه روی «در حال بررسی…» می‌ماند؛ به‌همین‌دلیل همگام‌سازی سایت هرگز اجرا نمی‌شد و آمار غلط می‌ماند.\n- حالا همهٔ فرمت‌ها (رشته یا عدد) بی‌خطر خوانده می‌شوند.\n- **هر خطای غیرمنتظره** در بررسی، وضعیت «خطا» می‌گیرد؛ دیگر هیچ‌وقت گیر نمی‌کند.\n- اثبات زنده: خطای `Unhandled Exception: type 'String' is not a subtype of type 'num'` در لاگ گوشی مشاهده و رفع شد."
+    "version": "1.16.33",
+    "notes": "## نسخه 1.16.33 — ۱۴۰۵/۱۰/۰۲\n**دانلود شجره با آینهٔ اثبات‌شده**\n- دانلود دادهٔ شجره حالا **raw.githubusercontent** را هم به‌عنوان آینه دارد (همان مسیری که اطلاعات نسخه را می‌آورد و روی گوشی در دسترس است)؛ روی برخی شبکه‌ها jsdelivr و statically بسته‌اند و بدون این گزینه، دادهٔ جدید هرگز دانلود نمی‌شد و آمار (۱۵ شاخه به‌جای ۱۳) روی بستهٔ قدیمی می‌ماند.\n- `dataVersion` در version.json به‌صورت عددی منتشر شد (رفع ریشه‌ای cast خطا برای نسخه‌های قدیمی)."
   },
   "familyecho": "s0G14S5LXiRkQMgc9lkaqjcc/hgOIwpbpHQQR43wd2vpl74KBhYllEiffNltRcyTvloam0D8IGEJSlkvm8vgRv+Yf0uPq+QLT4iJWj56uoHEpjKH7bEQ29xvQqXOsWFTAy1ngDYG0JjMkuaweCk="
 }
