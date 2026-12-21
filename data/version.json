@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.36",
+  "apkVersion": "1.16.37",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "a057be210414587038af22a3819c017151ca42a510316fc325d9016fcfe5c67f",
+  "apkSha256": "e462d88d9f17aa71317952af6f7e0a68b28574ce0c8f1ed41074e69e6cbab31f",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -572,9 +572,19 @@
       "fromSha256": "1c0f85fcd39808c2793adc7d100dcbaf52fbe11d8d2c469b0c2652768445f269",
       "toSha256": "a057be210414587038af22a3819c017151ca42a510316fc325d9016fcfe5c67f",
       "format": "BSDIFF40"
+    },
+    "1.16.36": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.36.bsdiff",
+      "size": 594837,
+      "sha256": "33bc0397ea982f26504aef10ed66793b00aca9014c8ab388d08480bec2ae122a",
+      "fromVersion": "1.16.36",
+      "toVersion": "1.16.37",
+      "fromSha256": "a057be210414587038af22a3819c017151ca42a510316fc325d9016fcfe5c67f",
+      "toSha256": "e462d88d9f17aa71317952af6f7e0a68b28574ce0c8f1ed41074e69e6cbab31f",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 83580026,
+  "apkSizeBytes": 83580030,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -606,11 +616,12 @@
     "1.16.33": "936452238a9ef2d465d0d428766e293dcadfb733927bc91643f5e6ee3c7578d2",
     "1.16.34": "9c951169cae6475691f7f7dc3cd7b643a1cd6cec5419d1a4db5280f0aad14422",
     "1.16.35": "1c0f85fcd39808c2793adc7d100dcbaf52fbe11d8d2c469b0c2652768445f269",
-    "1.16.36": "a057be210414587038af22a3819c017151ca42a510316fc325d9016fcfe5c67f"
+    "1.16.36": "a057be210414587038af22a3819c017151ca42a510316fc325d9016fcfe5c67f",
+    "1.16.37": "e462d88d9f17aa71317952af6f7e0a68b28574ce0c8f1ed41074e69e6cbab31f"
   },
   "apkChangelog": {
-    "version": "1.16.36",
-    "notes": "## نسخه 1.16.36 — ۱۴۰۵/۱۰/۰۱\n**رفع باگ کارت امنیت در تنظیمات مدیر**\n- کارت «امنیت و حریم خصوصی» در صفحهٔ تنظیمات که به‌صورت جعبهٔ خالی نمایش داده می‌شد، اکنون با الگوی استاندارد کارت‌ها رندر می‌شود: عنوان، توضیح و دکمهٔ «ورود» در دسترس‌اند.\n- نسخهٔ برنامه ۱.۱۶.۳۶."
+    "version": "1.16.37",
+    "notes": "## نسخه 1.16.37 — ۱۴۰۵/۱۰/۰۱\n**رفع ریشه‌ای کارت امنیت در تنظیمات مدیر**\n- **ریشهٔ باگ مشخص شد**: دکمه‌های برنامه در تم، حداقل عرض «بی‌نهایت» داشتند (`Size.fromHeight`)؛ وقتی دکمه در چیدمان افقی (کارت امنیت) قرار می‌گرفت، کل عرض ردیف را تصاحب می‌کرد و متن کارت به عرض تقریباً صفر فشرده می‌شد (متن عمودی/نامرئی + کارت غول‌پیکر خالی).\n- دکمهٔ «ورود» حالا اندازهٔ مستقل دارد؛ کارت «امنیت و حریم خصوصی» جمع‌وجور با عنوان، توضیح و دکمهٔ در دسترس رندر می‌شود.\n- نسخهٔ برنامه ۱.۱۶.۳۷."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
