@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.38",
+  "apkVersion": "1.16.39",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "0831e18ee381c0556fa1e699c067141fa6606b17ea3a58aafccb0e55b412e003",
+  "apkSha256": "9b725b8e81afe8bccf9e3d740f71313dba09952e69605aac36d0b05fc563fa8a",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -592,9 +592,19 @@
       "fromSha256": "e462d88d9f17aa71317952af6f7e0a68b28574ce0c8f1ed41074e69e6cbab31f",
       "toSha256": "0831e18ee381c0556fa1e699c067141fa6606b17ea3a58aafccb0e55b412e003",
       "format": "BSDIFF40"
+    },
+    "1.16.38": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.38.bsdiff",
+      "size": 1665983,
+      "sha256": "50b36240409e7cd92aaca60f0df0dc93ec65250fa31757f0cbfa6315f18545ab",
+      "fromVersion": "1.16.38",
+      "toVersion": "1.16.39",
+      "fromSha256": "0831e18ee381c0556fa1e699c067141fa6606b17ea3a58aafccb0e55b412e003",
+      "toSha256": "9b725b8e81afe8bccf9e3d740f71313dba09952e69605aac36d0b05fc563fa8a",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 83580030,
+  "apkSizeBytes": 83563646,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -628,11 +638,12 @@
     "1.16.35": "1c0f85fcd39808c2793adc7d100dcbaf52fbe11d8d2c469b0c2652768445f269",
     "1.16.36": "a057be210414587038af22a3819c017151ca42a510316fc325d9016fcfe5c67f",
     "1.16.37": "e462d88d9f17aa71317952af6f7e0a68b28574ce0c8f1ed41074e69e6cbab31f",
-    "1.16.38": "0831e18ee381c0556fa1e699c067141fa6606b17ea3a58aafccb0e55b412e003"
+    "1.16.38": "0831e18ee381c0556fa1e699c067141fa6606b17ea3a58aafccb0e55b412e003",
+    "1.16.39": "9b725b8e81afe8bccf9e3d740f71313dba09952e69605aac36d0b05fc563fa8a"
   },
   "apkChangelog": {
-    "version": "1.16.38",
-    "notes": "## نسخه 1.16.38 — ۱۴۰۵/۱۰/۰۱\n**همهٔ تاریخ‌ها شمسی شد**\n- تاریخ‌های میلادیِ باقی‌مانده در برنامه حذف شدند: **نشست‌ها و آخرین ورودها**، **جدول گزارش‌ها**، **جدول تأیید خانواده**، **تاریخ پیام‌های گفتگو**، **اعلان‌ها**، **صفحهٔ دستگاه‌های امنیتی** و **زمان آخرین انتشار تنظیمات** — همه حالا با موتور تقویم شمسی موجود نمایش داده می‌شوند («۱۴۰۵/۹/۳۰ ۲۳:۲۰»).\n- نسخهٔ برنامه ۱.۱۶.۳۸."
+    "version": "1.16.39",
+    "notes": "## نسخه 1.16.39 — ۱۴۰۵/۱۰/۰۱\n**رفع باگ عکس تمام‌صفحه (سیاه نمایش داده می‌شد)**\n- صفحهٔ «باز کردن عکس» گاهی بدون تصویر (سیاه) باز می‌شد؛ ریشه: اندازهٔ ذاتی تصویر قبل از دیکود صفر می‌ماند. حالا اندازهٔ صریح به تصویر داده می‌شود و عکس بلافاصله و کامل نمایش داده می‌شود.\n- نسخهٔ برنامه ۱.۱۶.۳۹."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
