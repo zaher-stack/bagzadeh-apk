@@ -4,9 +4,9 @@
   "sha256": "976f344ee95125bd77218726ff48ffa8b5ed805a477443fb2c44801a18640d57",
   "serverUrl": "",
   "dataUrl": "https://cdn.jsdelivr.net/gh/zaher-stack/bagzadeh-apk@master/data/data.enc",
-  "apkVersion": "1.16.28",
+  "apkVersion": "1.16.29",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "bedb6fb8dbf7608d343a7b5d47ff688e3138dcebf6872be65d89384464e40cfa",
+  "apkSha256": "011d1b94c0464901568c13c1b766d1a8b91693d221fee7906ff137f75b01da3d",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -492,9 +492,19 @@
       "fromSha256": "ec7723680820ddadc111cb2e89f068ea5830cadd946d955c0ac4b54df5695ebb",
       "toSha256": "bedb6fb8dbf7608d343a7b5d47ff688e3138dcebf6872be65d89384464e40cfa",
       "format": "BSDIFF40"
+    },
+    "1.16.28": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.28.bsdiff",
+      "size": 3206414,
+      "sha256": "400174177569baee35b4f9bd092e2b6232b8b522faf79fadfe859d5ac2adb0c4",
+      "fromVersion": "1.16.28",
+      "toVersion": "1.16.29",
+      "fromSha256": "bedb6fb8dbf7608d343a7b5d47ff688e3138dcebf6872be65d89384464e40cfa",
+      "toSha256": "011d1b94c0464901568c13c1b766d1a8b91693d221fee7906ff137f75b01da3d",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 79533190,
+  "apkSizeBytes": 79648282,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -518,11 +528,12 @@
     "1.16.25": "df6edb2b8f0ce77d630c8d882eaa8d7cad0dde20d1dd3d918a4fa7d14f358ecb",
     "1.16.26": "29a64b986fd22419a2556e2dd4889d149c81c2ec0271eaf740d0d788a41d8ff2",
     "1.16.27": "ec7723680820ddadc111cb2e89f068ea5830cadd946d955c0ac4b54df5695ebb",
-    "1.16.28": "bedb6fb8dbf7608d343a7b5d47ff688e3138dcebf6872be65d89384464e40cfa"
+    "1.16.28": "bedb6fb8dbf7608d343a7b5d47ff688e3138dcebf6872be65d89384464e40cfa",
+    "1.16.29": "011d1b94c0464901568c13c1b766d1a8b91693d221fee7906ff137f75b01da3d"
   },
   "apkChangelog": {
-    "version": "1.16.28",
-    "notes": "## نسخه 1.16.28 — ۱۴۰۵/۰۹/۳۱\n**آمار شاخه‌ها، نسل‌ها و رفع هِنگِ به‌روزرسانی**\n- **چیپ «شاخه‌های خاندان»:** با ضربه، صفحهٔ شاخه‌ها باز می‌شود؛ روی هر شاخه جزئیات زیرمجموعه به‌صورت آماری و نموداری: کل نفر، آقا/خانم، زنده/فوتی، بسامد فامیلی‌ها و شهرت‌ها و زیرشاخه‌های مستقیم.\n- **چیپ «نوهٔ میرمحمدخان»:** با ضربه، آمار زن/مرد و زنده/فوتی با نمودار افقی.\n- **چیپ «نسل»:** با ضربه، تعداد هر نسل با جزئیات زن/مرد/زنده/فوتی و نمودار تعداد.\n- **رفع هِنگِ «در حال بررسی…»:** دانلود دادهٔ شجره و اتصال به Family Echo مهلت زمانی دارند؛ اگر شبکه/VPN قطع کند، به‌جای ماندنِ دائمی، مسیر بعدی امتحان می‌شود.\n- قرص «نسخه» مرحلهٔ کار را نشان می‌دهد («در حال دریافت شجرهٔ سایت…») تا کاربر ببیند چه خبر است."
+    "version": "1.16.29",
+    "notes": "## نسخه 1.16.29 — ۱۴۰۵/۱۰/۰۱\n**امنیت و حریم خصوصی در دستان شما**\n- **بخش جدید «امنیت و حریم خصوصی» در پنل مدیریت** (کارت تنظیمات + آیکن قفل در داشبورد).\n- **محدودیت درجهٔ ۴ فقط برای خانم‌ها:** پروفایل و «توضیحات» مردان برای همه قابل مشاهده است؛ خانم‌ها فقط تا درجهٔ تعیین‌شده. حالت کلاسیک «همه (زن و مرد)» قابل بازگشت است.\n- **درجه از پنل:** بدون محدودیت یا ۱ تا ۱۰ — دیگر برای تغییر محدودیت لازم نیست کد عوض شود؛ هر تغییر با انتشار روی همهٔ دستگاه‌ها اعمال می‌شود.\n- **شماره تلفن و نشانی:** قانون جداگانه با درجهٔ قابل تنظیم یا خاموش.\n- **همهٔ کنترل‌های امنیتی در یکجا:** رمز پنل مدیریت، نشست‌های فعال، دستگاه‌های مسدودشده (آزادسازی)، وضعیت همگام‌سازی با دکمه‌های «دریافت از سرور» و «انتشار دوباره».\n- تست‌های جامع محدودیت دید: زن/مرد × درجه × شماره/نشانی."
   },
   "familyecho": "s0G14S5LXiRkQMgc9lkaqjcc/hgOIwpbpHQQR43wd2vpl74KBhYllEiffNltRcyTvloam0D8IGEJSlkvm8vgRv+Yf0uPq+QLT4iJWj56uoHEpjKH7bEQ29xvQqXOsWFTAy1ngDYG0JjMkuaweCk="
 }
