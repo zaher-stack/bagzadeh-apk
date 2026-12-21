@@ -1,7 +1,7 @@
 {
-  "dataVersion": 2026122004,
+  "dataVersion": 2026122005,
   "count": 40675,
-  "sha256": "f4cd701cbf40b14b809a670d78e6f5a1f4144317864f7b9681e72501985650b6",
+  "sha256": "2db8c22b7d2d257d33ea590315fa5592ab53626e3a1aa200027edb18b1ab7b3d",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
   "apkVersion": "1.16.33",
@@ -579,5 +579,5 @@
     "version": "1.16.33",
     "notes": "## نسخه 1.16.33 — ۱۴۰۵/۱۰/۰۲\n**دانلود شجره با آینهٔ اثبات‌شده**\n- دانلود دادهٔ شجره حالا **raw.githubusercontent** را هم به‌عنوان آینه دارد (همان مسیری که اطلاعات نسخه را می‌آورد و روی گوشی در دسترس است)؛ روی برخی شبکه‌ها jsdelivr و statically بسته‌اند و بدون این گزینه، دادهٔ جدید هرگز دانلود نمی‌شد و آمار (۱۵ شاخه به‌جای ۱۳) روی بستهٔ قدیمی می‌ماند.\n- `dataVersion` در version.json به‌صورت عددی منتشر شد (رفع ریشه‌ای cast خطا برای نسخه‌های قدیمی)."
   },
-  "familyecho": "s0G14S5LXiRkQMgc9lkaqjcc/hgOIwpbpHQQR43wd2vpl74KBhYllEiffNltRcyTvloam0D8IGEJSlkvm8vgRv+Yf0uPq+QLT4iJWj56uoHEpjKH7bEQ29xvQqXOsWFTAy1ngDYG0JjMkuaweCk="
+  "familyecho": "TOZACsBQqbbpXn9wzzQv6qWuQs1ZEsN1htNcYe4OVGHj0YjGLG6o8FnUi31pyIzrWQlJ1V2JjfsnV5j00sfRtGdURxE1fg5xw1IWTLvJImg8mkc94PReNB2Sdj6N2jm5+P6DCkh4/xESfs4yvZU="
 }
