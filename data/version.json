@@ -1,5 +1,5 @@
 {
-  "dataVersion": 2026122001,
+  "dataVersion": 2026122002,
   "count": 40675,
   "sha256": "b4f58cab4222fa7637804b0a65db9ad5372715d914fb61cf805d01302dc873a3",
   "serverUrl": "",
@@ -474,7 +474,6 @@
       "format": "BSDIFF40"
     }
   },
-  "familyecho": "s0G14S5LXiRkQMgc9lkaqjcc/hgOIwpbpHQQR43wd2vpl74KBhYllEiffNltRcyTvloam0D8IGEJSlkvm8vgRv+Yf0uPq+QLT4iJWj56uoHEpjKH7bEQ29xvQqXOsWFTAy1ngDYG0JjMkuaweCk=",
   "apkSizeBytes": 79483982,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
