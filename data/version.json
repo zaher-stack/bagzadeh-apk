@@ -4,9 +4,9 @@
   "sha256": "976f344ee95125bd77218726ff48ffa8b5ed805a477443fb2c44801a18640d57",
   "serverUrl": "",
   "dataUrl": "https://cdn.jsdelivr.net/gh/zaher-stack/bagzadeh-apk@master/data/data.enc",
-  "apkVersion": "1.16.30",
+  "apkVersion": "1.16.31",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "35e61cb79f4f5e899bb5ab56e493621716e33610bc4af492cbf5513061770a62",
+  "apkSha256": "d16abe770118f7f8040ef0316a361ea92e883dbc2a87974560526f898c424a1f",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -512,9 +512,19 @@
       "fromSha256": "011d1b94c0464901568c13c1b766d1a8b91693d221fee7906ff137f75b01da3d",
       "toSha256": "35e61cb79f4f5e899bb5ab56e493621716e33610bc4af492cbf5513061770a62",
       "format": "BSDIFF40"
+    },
+    "1.16.30": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.30.bsdiff",
+      "size": 1336325,
+      "sha256": "ab3cdb09b66721cceca2115cf2015a8b6ae30d94b1aca9c7449b4b0147ffad46",
+      "fromVersion": "1.16.30",
+      "toVersion": "1.16.31",
+      "fromSha256": "35e61cb79f4f5e899bb5ab56e493621716e33610bc4af492cbf5513061770a62",
+      "toSha256": "d16abe770118f7f8040ef0316a361ea92e883dbc2a87974560526f898c424a1f",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 79648286,
+  "apkSizeBytes": 79648282,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -540,11 +550,12 @@
     "1.16.27": "ec7723680820ddadc111cb2e89f068ea5830cadd946d955c0ac4b54df5695ebb",
     "1.16.28": "bedb6fb8dbf7608d343a7b5d47ff688e3138dcebf6872be65d89384464e40cfa",
     "1.16.29": "011d1b94c0464901568c13c1b766d1a8b91693d221fee7906ff137f75b01da3d",
-    "1.16.30": "35e61cb79f4f5e899bb5ab56e493621716e33610bc4af492cbf5513061770a62"
+    "1.16.30": "35e61cb79f4f5e899bb5ab56e493621716e33610bc4af492cbf5513061770a62",
+    "1.16.31": "d16abe770118f7f8040ef0316a361ea92e883dbc2a87974560526f898c424a1f"
   },
   "apkChangelog": {
-    "version": "1.16.30",
-    "notes": "## نسخه 1.16.30 — ۱۴۰۵/۱۰/۰۲\n**رفع مشکل همگام‌سازی سایت و شفافیت وضعیت**\n- **ریشهٔ «آمار غلط» یافت و رفع شد:** پس از دریافت دادهٔ جدید از سایت، شمارندهٔ همگام‌سازی Family Echo ریست می‌شود تا افراد سایت (۴۰۸۸۹) دوباره روی دادهٔ جدید بنشینند؛ قبلاً پیام کهنهٔ «به‌روز است» مانع ادغام می‌شد و آمار روی دادهٔ قدیمی می‌ماند.\n- **پیام گمراه‌کننده رفع شد:** اگر همگام‌سازی سایت شکست بخورد، دیگر «همه‌چیز به‌روز است ✓» نشان داده نمی‌شود؛ علت دقیق خطا در همان پیام می‌آید.\n- **چراغ سایت شفاف شد:** زردرنگ = در حال دریافت (از لحظهٔ اول ضربه)، سبز = همگام‌سازی موفق، قرمز = خطا.\n- **اتصال پایدارتر به Family Echo:** اگر زیردامنهٔ www کند یا مسدود باشد، آدرس جایگزین (بدون www) امتحان می‌شود.\n- نسخهٔ برنامه ۱.۱۶.۳۰."
+    "version": "1.16.31",
+    "notes": "## نسخه 1.16.31 — ۱۴۰۵/۱۰/۰۲\n**پایان گیرکردن «در حال بررسی…» (tested live on device)**\n- **سقف ۲۰ ثانیه برای هر تلاش دریافت اطلاعات نسخه**: گیرکردن DNS یا پاسخ معلق یک آینه (VPN/شبکه) دیگر بررسی را برای همیشه روی «در حال بررسی…» نگه نمی‌دارد — مشکلی که روی گوشی زنده مشاهده شد.\n- **سقف ۱۵۰ ثانیه برای دانلود خانوادهٔ سایت**: جریان چکه‌کن که هرگز قطع نمی‌شود، دیگر همگام‌سازی را بی‌نهایت طول نمی‌دهد.\n- **فقط یک بررسی همزمان**: فراخوانی‌های موازی (شروع برنامه + دکمه‌ها) به‌صورت صف اجرا می‌شوند.\n- **سقف زمانی ذخیرهٔ داده**: معطلی isolate ذخیره‌سازی دیگر همه‌چیز را نگه نمی‌دارد."
   },
   "familyecho": "s0G14S5LXiRkQMgc9lkaqjcc/hgOIwpbpHQQR43wd2vpl74KBhYllEiffNltRcyTvloam0D8IGEJSlkvm8vgRv+Yf0uPq+QLT4iJWj56uoHEpjKH7bEQ29xvQqXOsWFTAy1ngDYG0JjMkuaweCk="
 }
