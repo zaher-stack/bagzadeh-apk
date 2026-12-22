@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.46",
+  "apkVersion": "1.16.47",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "67ad8643d4b6cf915b697d6c6a382ac51b102398ea56e2d2d73cf069d8d6ab72",
+  "apkSha256": "c66c91cea85871c4d0df8d5c46b5d4243e553cfdbeaa029684810ea88cbf6fc9",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -672,6 +672,16 @@
       "fromSha256": "60847605e66ad6fab13b57df916346bc71bdfeed1ae25160f7b3bc0d6296d4f6",
       "toSha256": "67ad8643d4b6cf915b697d6c6a382ac51b102398ea56e2d2d73cf069d8d6ab72",
       "format": "BSDIFF40"
+    },
+    "1.16.46": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.46.bsdiff",
+      "size": 1716500,
+      "sha256": "5f31be9bbd1a3bbc0c405d0d18e996f89ec9043698e93ba9bd19339df02296da",
+      "fromVersion": "1.16.46",
+      "toVersion": "1.16.47",
+      "fromSha256": "67ad8643d4b6cf915b697d6c6a382ac51b102398ea56e2d2d73cf069d8d6ab72",
+      "toSha256": "c66c91cea85871c4d0df8d5c46b5d4243e553cfdbeaa029684810ea88cbf6fc9",
+      "format": "BSDIFF40"
     }
   },
   "apkSizeBytes": 84793342,
@@ -716,11 +726,12 @@
     "1.16.43": "f225c38f4310eb30b9499b8aecbb306a42826429888e7640a69a85ff82433048",
     "1.16.44": "dd3e07e6ba00583291312db9335c9bc9fdbfd951ef9df920ade8458ee40484c2",
     "1.16.45": "60847605e66ad6fab13b57df916346bc71bdfeed1ae25160f7b3bc0d6296d4f6",
-    "1.16.46": "67ad8643d4b6cf915b697d6c6a382ac51b102398ea56e2d2d73cf069d8d6ab72"
+    "1.16.46": "67ad8643d4b6cf915b697d6c6a382ac51b102398ea56e2d2d73cf069d8d6ab72",
+    "1.16.47": "c66c91cea85871c4d0df8d5c46b5d4243e553cfdbeaa029684810ea88cbf6fc9"
   },
   "apkChangelog": {
-    "version": "1.16.46",
-    "notes": "## نسخه 1.16.46 — ۱۴۰۵/۱۰/۰۱\n**پیش‌نمایش پیام‌ها و پولیش چت**\n- پیش‌نمایش پیام آخر در لیست گفتگو حالا بدون باز کردن گفتگو هم با یک همگام‌سازی سبک نمایش داده می‌شود؛ دیگر برای گفتگوهای بازنشده «بدون پیام» اشتباه دیده نمی‌شود.\n- نوار ناوبری پایین برنامه هنگام فعال بودن حالت تاریک در بخش «گفتگو» تاریک می‌شود (قبلاً سفید می‌ماند).\n- نمایش سرعت «<۵۰ms» در دیالوگ تنظیمات سرور چت اصلاح شد (علامت `<` دیگر برعکس دیده نمی‌شود) و دکمهٔ «انصراف» تراز شد.\n- متن منوی لمس طولانی پیام از «پاسخ (Reply)» به «پاسخ» یکدست‌سازی شد.\n- نسخهٔ برنامه ۱.۱۶.۴۶."
+    "version": "1.16.47",
+    "notes": "## نسخه 1.16.47 — ۱۴۰۵/۱۰/۰۱\n**برگشت یک‌گامی از گفتگو**\n- با دکمهٔ برگشت از داخل یک گفتگو/گروه، حالا اول به فهرست چت‌ها برمی‌گردید (قبلاً مستقیم به صفحهٔ خانه می‌رفت).\n- برگشت در حالت انتخاب چندپیامی یا جستجوی درون‌چت، اول از همان حالت‌ها خارج می‌شود.\n- نسخهٔ برنامه ۱.۱۶.۴۷."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
