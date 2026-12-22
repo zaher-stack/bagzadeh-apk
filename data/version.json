@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.45",
+  "apkVersion": "1.16.46",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "60847605e66ad6fab13b57df916346bc71bdfeed1ae25160f7b3bc0d6296d4f6",
+  "apkSha256": "67ad8643d4b6cf915b697d6c6a382ac51b102398ea56e2d2d73cf069d8d6ab72",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -662,9 +662,19 @@
       "fromSha256": "dd3e07e6ba00583291312db9335c9bc9fdbfd951ef9df920ade8458ee40484c2",
       "toSha256": "60847605e66ad6fab13b57df916346bc71bdfeed1ae25160f7b3bc0d6296d4f6",
       "format": "BSDIFF40"
+    },
+    "1.16.45": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.45.bsdiff",
+      "size": 1433585,
+      "sha256": "ca86bcd55d15989a9ecdb459501616b70881a8cbcd064703004c7aaabeef13cf",
+      "fromVersion": "1.16.45",
+      "toVersion": "1.16.46",
+      "fromSha256": "60847605e66ad6fab13b57df916346bc71bdfeed1ae25160f7b3bc0d6296d4f6",
+      "toSha256": "67ad8643d4b6cf915b697d6c6a382ac51b102398ea56e2d2d73cf069d8d6ab72",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 84711426,
+  "apkSizeBytes": 84793342,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -705,11 +715,12 @@
     "1.16.42": "c32bc3b018f33771fc9da2f91e6210b8e14621f7eb82d08785dd23ee419706de",
     "1.16.43": "f225c38f4310eb30b9499b8aecbb306a42826429888e7640a69a85ff82433048",
     "1.16.44": "dd3e07e6ba00583291312db9335c9bc9fdbfd951ef9df920ade8458ee40484c2",
-    "1.16.45": "60847605e66ad6fab13b57df916346bc71bdfeed1ae25160f7b3bc0d6296d4f6"
+    "1.16.45": "60847605e66ad6fab13b57df916346bc71bdfeed1ae25160f7b3bc0d6296d4f6",
+    "1.16.46": "67ad8643d4b6cf915b697d6c6a382ac51b102398ea56e2d2d73cf069d8d6ab72"
   },
   "apkChangelog": {
-    "version": "1.16.45",
-    "notes": "## نسخه 1.16.45 — ۱۴۰۵/۱۰/۰۱\n**بازطراحی کامل چت‌باکس به سبک تلگرام + پنل مدیر + زیرساخت چت لحظه‌ای**\n- بازطراحی کامل بخش «گفتگو» دقیقاً به سبک تلگرام: تم روشن/تاریک + رنگ آبی/بنفش با والپیپر دودل، حباب‌های دُم‌دار و گروه‌بندی پیام‌ها، چیدمان دوستونه در صفحات عریض، تب پوشه‌ها (`همه / شخصی / گروه‌ها / کانال‌ها`) با بج خوانده‌نشده، جستجو داخل گفتگو، سوایپ برای Reply، ویرایش، فوروارد، سنجاق کردن پیام، انتخاب چندتایی و واکنش‌های ایموجی.\n- پیام صوتی با موج تعاملی (Waveform)، Seek و سرعت پخش `1x / 1.5x / 2x`؛ ضبط زنده با تایمر و لغو؛ متن غنی (`**ضخیم**`، `` `کد` ``، `||Spoiler||` کلیک‌شونده، لینک، `@mention`، `#hashtag`)؛ نظرسنجی داخل گفتگو؛ ذخیرهٔ خودکار پیش‌نویس (`Draft`) و صف ارسال آفلاین (`Outbox`).\n- تاریخ‌های جداکنندهٔ گفتگو کاملاً شمسی (`FundRegistry.faJalaliDate`).\n- حفظ کامل تمام قوانین قبلی کانال‌ها، گروه‌ها، شوراها و صندوق‌ها؛ ارتقای کارت‌های رأی‌گیری شورا با نوار درصد انیمیشنی و برگهٔ اطلاعات تلگرامی (`اعضا / رأی‌گیری شورا`).\n- افزودن و حذف دسته‌ای کاربران بر اساس شاخه در `ChannelAdminScreen`: چک‌باکس سه‌حالته و آبشاری (تیک زدن شاخه = تیک خوردن کل زیرمجموعه)، جستجو در درخت شاخه، شمارندهٔ زنده و دکمهٔ «افزودن دسته‌ای یک شاخهٔ دیگر».\n- بازطراحی تب‌های «کانال‌ها» و «گروه‌ها» در پنل مدیر به سبک تلگرام + دکمهٔ تنظیمات «سرور چت» (`WebSocket URL`) برای اتصال بدون بیلد مجدد به سرور لحظه‌ای.\n- افزودن پوشهٔ کامل و آمادهٔ استقرار `chat-server/` (سرور Node.js WebSocket E2EE + PostgreSQL 16 + Redis 7 + Docker Compose + Caddy SSL + راهنمای سخت‌افزار).\n- نسخهٔ برنامه ۱.۱۶.۴۵."
+    "version": "1.16.46",
+    "notes": "## نسخه 1.16.46 — ۱۴۰۵/۱۰/۰۱\n**پیش‌نمایش پیام‌ها و پولیش چت**\n- پیش‌نمایش پیام آخر در لیست گفتگو حالا بدون باز کردن گفتگو هم با یک همگام‌سازی سبک نمایش داده می‌شود؛ دیگر برای گفتگوهای بازنشده «بدون پیام» اشتباه دیده نمی‌شود.\n- نوار ناوبری پایین برنامه هنگام فعال بودن حالت تاریک در بخش «گفتگو» تاریک می‌شود (قبلاً سفید می‌ماند).\n- نمایش سرعت «<۵۰ms» در دیالوگ تنظیمات سرور چت اصلاح شد (علامت `<` دیگر برعکس دیده نمی‌شود) و دکمهٔ «انصراف» تراز شد.\n- متن منوی لمس طولانی پیام از «پاسخ (Reply)» به «پاسخ» یکدست‌سازی شد.\n- نسخهٔ برنامه ۱.۱۶.۴۶."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
