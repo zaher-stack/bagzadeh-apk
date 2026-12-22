@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.41",
+  "apkVersion": "1.16.42",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "1ef21a483795bd2cf0c8917b667601188edf38984b8ed522b2e5741c15cbadc2",
+  "apkSha256": "c32bc3b018f33771fc9da2f91e6210b8e14621f7eb82d08785dd23ee419706de",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -622,9 +622,19 @@
       "fromSha256": "5386f26691b0a8c3e390493db239a58c1917268c03a8f14cb29784e2e26e19cf",
       "toSha256": "1ef21a483795bd2cf0c8917b667601188edf38984b8ed522b2e5741c15cbadc2",
       "format": "BSDIFF40"
+    },
+    "1.16.41": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.41.bsdiff",
+      "size": 1136388,
+      "sha256": "72b9fd8abbd1d5ab9ca8e8b9ed5018f4554267bb3a55796647bd7090f66cb51a",
+      "fromVersion": "1.16.41",
+      "toVersion": "1.16.42",
+      "fromSha256": "1ef21a483795bd2cf0c8917b667601188edf38984b8ed522b2e5741c15cbadc2",
+      "toSha256": "c32bc3b018f33771fc9da2f91e6210b8e14621f7eb82d08785dd23ee419706de",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 83563638,
+  "apkSizeBytes": 83580026,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -661,11 +671,12 @@
     "1.16.38": "0831e18ee381c0556fa1e699c067141fa6606b17ea3a58aafccb0e55b412e003",
     "1.16.39": "9b725b8e81afe8bccf9e3d740f71313dba09952e69605aac36d0b05fc563fa8a",
     "1.16.40": "5386f26691b0a8c3e390493db239a58c1917268c03a8f14cb29784e2e26e19cf",
-    "1.16.41": "1ef21a483795bd2cf0c8917b667601188edf38984b8ed522b2e5741c15cbadc2"
+    "1.16.41": "1ef21a483795bd2cf0c8917b667601188edf38984b8ed522b2e5741c15cbadc2",
+    "1.16.42": "c32bc3b018f33771fc9da2f91e6210b8e14621f7eb82d08785dd23ee419706de"
   },
   "apkChangelog": {
-    "version": "1.16.41",
-    "notes": "## نسخه 1.16.41 — ۱۴۰۵/۱۰/۰۱\n**رفع قطعی عکس تمام‌صفحه**\n- صفحهٔ «باز کردن عکس» با مکانیزم `DecorationImage` (همان روش آواتار خانه) بازنویسی شد؛ دیگر صفحهٔ سیاه نمایش داده نمی‌شود.\n- نسخهٔ برنامه ۱.۱۶.۴۱."
+    "version": "1.16.42",
+    "notes": "## نسخه 1.16.42 — ۱۴۰۵/۱۰/۰۱\n**پایداری بارگذاری عکس تمام‌صفحه**\n- بارگذاری عکس در «باز کردن عکس» با listener اختصاصی انجام می‌شود (image تا پایان نمایش معتبر می‌ماند)؛ حالت بارگذاری و پیام خطا هم اضافه شد.\n- نسخهٔ برنامه ۱.۱۶.۴۲."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
