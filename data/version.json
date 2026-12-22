@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.44",
+  "apkVersion": "1.16.45",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "dd3e07e6ba00583291312db9335c9bc9fdbfd951ef9df920ade8458ee40484c2",
+  "apkSha256": "60847605e66ad6fab13b57df916346bc71bdfeed1ae25160f7b3bc0d6296d4f6",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -652,9 +652,19 @@
       "fromSha256": "f225c38f4310eb30b9499b8aecbb306a42826429888e7640a69a85ff82433048",
       "toSha256": "dd3e07e6ba00583291312db9335c9bc9fdbfd951ef9df920ade8458ee40484c2",
       "format": "BSDIFF40"
+    },
+    "1.16.44": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.44.bsdiff",
+      "size": 5406043,
+      "sha256": "af89958febad3d3057510779d26a8caede11c5983eff8471ef540e875197c44f",
+      "fromVersion": "1.16.44",
+      "toVersion": "1.16.45",
+      "fromSha256": "dd3e07e6ba00583291312db9335c9bc9fdbfd951ef9df920ade8458ee40484c2",
+      "toSha256": "60847605e66ad6fab13b57df916346bc71bdfeed1ae25160f7b3bc0d6296d4f6",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 83580026,
+  "apkSizeBytes": 84711426,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -694,11 +704,12 @@
     "1.16.41": "1ef21a483795bd2cf0c8917b667601188edf38984b8ed522b2e5741c15cbadc2",
     "1.16.42": "c32bc3b018f33771fc9da2f91e6210b8e14621f7eb82d08785dd23ee419706de",
     "1.16.43": "f225c38f4310eb30b9499b8aecbb306a42826429888e7640a69a85ff82433048",
-    "1.16.44": "dd3e07e6ba00583291312db9335c9bc9fdbfd951ef9df920ade8458ee40484c2"
+    "1.16.44": "dd3e07e6ba00583291312db9335c9bc9fdbfd951ef9df920ade8458ee40484c2",
+    "1.16.45": "60847605e66ad6fab13b57df916346bc71bdfeed1ae25160f7b3bc0d6296d4f6"
   },
   "apkChangelog": {
-    "version": "1.16.44",
-    "notes": "## نسخه 1.16.44 — ۱۴۰۵/۱۰/۰۱\n**کد دعوت فقط ۱ روز اعتبار دارد**\n- کدهای دعوت جدید فقط تا انتهای فردا معتبر می‌شوند و هنگام ساخت، اعتبار ۱ روزه به سازندهٔ کد نمایش داده می‌شود.\n- کدهای قدیمی با اعتبار بلندتر اکنون پذیرفته نمی‌شوند؛ اگر کد منقضی وارد کنید، پیام «مهلت این کد دعوت تمام شده است — کد جدید بگیرید» را می‌بینید.\n- نسخهٔ برنامه ۱.۱۶.۴۴."
+    "version": "1.16.45",
+    "notes": "## نسخه 1.16.45 — ۱۴۰۵/۱۰/۰۱\n**بازطراحی کامل چت‌باکس به سبک تلگرام + پنل مدیر + زیرساخت چت لحظه‌ای**\n- بازطراحی کامل بخش «گفتگو» دقیقاً به سبک تلگرام: تم روشن/تاریک + رنگ آبی/بنفش با والپیپر دودل، حباب‌های دُم‌دار و گروه‌بندی پیام‌ها، چیدمان دوستونه در صفحات عریض، تب پوشه‌ها (`همه / شخصی / گروه‌ها / کانال‌ها`) با بج خوانده‌نشده، جستجو داخل گفتگو، سوایپ برای Reply، ویرایش، فوروارد، سنجاق کردن پیام، انتخاب چندتایی و واکنش‌های ایموجی.\n- پیام صوتی با موج تعاملی (Waveform)، Seek و سرعت پخش `1x / 1.5x / 2x`؛ ضبط زنده با تایمر و لغو؛ متن غنی (`**ضخیم**`، `` `کد` ``، `||Spoiler||` کلیک‌شونده، لینک، `@mention`، `#hashtag`)؛ نظرسنجی داخل گفتگو؛ ذخیرهٔ خودکار پیش‌نویس (`Draft`) و صف ارسال آفلاین (`Outbox`).\n- تاریخ‌های جداکنندهٔ گفتگو کاملاً شمسی (`FundRegistry.faJalaliDate`).\n- حفظ کامل تمام قوانین قبلی کانال‌ها، گروه‌ها، شوراها و صندوق‌ها؛ ارتقای کارت‌های رأی‌گیری شورا با نوار درصد انیمیشنی و برگهٔ اطلاعات تلگرامی (`اعضا / رأی‌گیری شورا`).\n- افزودن و حذف دسته‌ای کاربران بر اساس شاخه در `ChannelAdminScreen`: چک‌باکس سه‌حالته و آبشاری (تیک زدن شاخه = تیک خوردن کل زیرمجموعه)، جستجو در درخت شاخه، شمارندهٔ زنده و دکمهٔ «افزودن دسته‌ای یک شاخهٔ دیگر».\n- بازطراحی تب‌های «کانال‌ها» و «گروه‌ها» در پنل مدیر به سبک تلگرام + دکمهٔ تنظیمات «سرور چت» (`WebSocket URL`) برای اتصال بدون بیلد مجدد به سرور لحظه‌ای.\n- افزودن پوشهٔ کامل و آمادهٔ استقرار `chat-server/` (سرور Node.js WebSocket E2EE + PostgreSQL 16 + Redis 7 + Docker Compose + Caddy SSL + راهنمای سخت‌افزار).\n- نسخهٔ برنامه ۱.۱۶.۴۵."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
