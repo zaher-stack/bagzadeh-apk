@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.43",
+  "apkVersion": "1.16.44",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "f225c38f4310eb30b9499b8aecbb306a42826429888e7640a69a85ff82433048",
+  "apkSha256": "dd3e07e6ba00583291312db9335c9bc9fdbfd951ef9df920ade8458ee40484c2",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -642,9 +642,19 @@
       "fromSha256": "c32bc3b018f33771fc9da2f91e6210b8e14621f7eb82d08785dd23ee419706de",
       "toSha256": "f225c38f4310eb30b9499b8aecbb306a42826429888e7640a69a85ff82433048",
       "format": "BSDIFF40"
+    },
+    "1.16.43": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.43.bsdiff",
+      "size": 882540,
+      "sha256": "6c1f5fa30869141522d2e02b751a6b44ae02af2f60dfb09379519566ef37a83c",
+      "fromVersion": "1.16.43",
+      "toVersion": "1.16.44",
+      "fromSha256": "f225c38f4310eb30b9499b8aecbb306a42826429888e7640a69a85ff82433048",
+      "toSha256": "dd3e07e6ba00583291312db9335c9bc9fdbfd951ef9df920ade8458ee40484c2",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 83580030,
+  "apkSizeBytes": 83580026,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -683,11 +693,12 @@
     "1.16.40": "5386f26691b0a8c3e390493db239a58c1917268c03a8f14cb29784e2e26e19cf",
     "1.16.41": "1ef21a483795bd2cf0c8917b667601188edf38984b8ed522b2e5741c15cbadc2",
     "1.16.42": "c32bc3b018f33771fc9da2f91e6210b8e14621f7eb82d08785dd23ee419706de",
-    "1.16.43": "f225c38f4310eb30b9499b8aecbb306a42826429888e7640a69a85ff82433048"
+    "1.16.43": "f225c38f4310eb30b9499b8aecbb306a42826429888e7640a69a85ff82433048",
+    "1.16.44": "dd3e07e6ba00583291312db9335c9bc9fdbfd951ef9df920ade8458ee40484c2"
   },
   "apkChangelog": {
-    "version": "1.16.43",
-    "notes": "## نسخه 1.16.43 — ۱۴۰۵/۱۰/۰۱\n**پروفایل نیای روستا**\n- دکمهٔ «مشاهدهٔ پروفایل» در شیت روستا حالا هر دو لایهٔ شیت (روستا و آمار) را می‌بندد و پروفایل واضع روستا را مستقیم نشان می‌دهد.\n- نسخهٔ برنامه ۱.۱۶.۴۳."
+    "version": "1.16.44",
+    "notes": "## نسخه 1.16.44 — ۱۴۰۵/۱۰/۰۱\n**کد دعوت فقط ۱ روز اعتبار دارد**\n- کدهای دعوت جدید فقط تا انتهای فردا معتبر می‌شوند و هنگام ساخت، اعتبار ۱ روزه به سازندهٔ کد نمایش داده می‌شود.\n- کدهای قدیمی با اعتبار بلندتر اکنون پذیرفته نمی‌شوند؛ اگر کد منقضی وارد کنید، پیام «مهلت این کد دعوت تمام شده است — کد جدید بگیرید» را می‌بینید.\n- نسخهٔ برنامه ۱.۱۶.۴۴."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
