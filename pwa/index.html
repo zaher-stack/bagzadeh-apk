@@ -15,8 +15,85 @@
   <link rel="icon" type="image/png" href="favicon.png"/>
   <title>بگ‌زاده‌های بانه</title>
   <link rel="manifest" href="manifest.json">
+  <style>
+    #pwa-install-banner {
+      position: fixed; left: 12px; right: 12px; bottom: 14px; z-index: 99999;
+      display: none; align-items: center; gap: 10px;
+      background: #14213D; color: #fff; border: 1px solid rgba(255,255,255,.18);
+      border-radius: 16px; padding: 12px 14px;
+      box-shadow: 0 8px 28px rgba(0,0,0,.35);
+      font-family: Tahoma, Arial, sans-serif; direction: rtl;
+    }
+    #pwa-install-banner .pwa-ico {
+      width: 40px; height: 40px; border-radius: 10px; flex: none;
+      background: linear-gradient(135deg,#0E7C7B,#14213D);
+      display:flex; align-items:center; justify-content:center; font-size: 20px;
+    }
+    #pwa-install-banner .pwa-txt { flex: 1; font-size: 12.5px; line-height: 1.7; }
+    #pwa-install-banner .pwa-txt b { font-size: 13.5px; }
+    #pwa-install-banner .pwa-go {
+      flex: none; background: #F2B138; color: #14213D; border: 0;
+      border-radius: 10px; padding: 9px 14px; font-weight: bold; font-size: 13px;
+      cursor: pointer; font-family: inherit;
+    }
+    #pwa-install-banner .pwa-x {
+      flex: none; background: transparent; color: rgba(255,255,255,.65);
+      border: 0; font-size: 18px; cursor: pointer; padding: 0 4px;
+    }
+  </style>
 </head>
 <body>
+  <div id="pwa-install-banner">
+    <div class="pwa-ico">📥</div>
+    <div class="pwa-txt"><b>نصب برنامه روی گوشی</b><br><span id="pwa-install-hint">با نصب، برنامه مثل اپلیکیشن کنار بقیه برنامه‌ها باشد.</span></div>
+    <button class="pwa-go" id="pwa-install-btn">نصب</button>
+    <button class="pwa-x" id="pwa-install-x" aria-label="بستن">✕</button>
+  </div>
+  <script>
+    (function () {
+      var standalone = window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+      var dismissed = false;
+      try { dismissed = sessionStorage.getItem('pwa_banner_dismissed') === '1'; } catch (e) {}
+      var deferred = null;
+      var banner = document.getElementById('pwa-install-banner');
+      var btn = document.getElementById('pwa-install-btn');
+      var x = document.getElementById('pwa-install-x');
+      var hint = document.getElementById('pwa-install-hint');
+      function hide() { banner.style.display = 'none'; }
+      function show() { if (!standalone && !dismissed) banner.style.display = 'flex'; }
+      x.addEventListener('click', function () {
+        hide();
+        dismissed = true;
+        try { sessionStorage.setItem('pwa_banner_dismissed', '1'); } catch (e) {}
+      });
+      window.addEventListener('beforeinstallprompt', function (e) {
+        e.preventDefault();
+        deferred = e;
+        hint.textContent = 'با نصب، برنامه مثل اپلیکیشن کنار بقیه برنامه‌ها باشد.';
+        btn.textContent = 'نصب';
+        show();
+      });
+      btn.addEventListener('click', function () {
+        if (deferred) {
+          deferred.prompt();
+          deferred.userChoice.then(function () { deferred = null; hide(); });
+        }
+      });
+      window.addEventListener('appinstalled', function () { hide(); });
+      // iOS Safari — نوار راهنمای «افزودن به صفحه اصلی»
+      var isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
+      if (isIOS && !standalone) {
+        setTimeout(function () {
+          if (dismissed) return;
+          if (deferred) return; // قبل از beforeinstallprompt چیزی نشان نده
+          hint.textContent = 'در سافاری: دکمه اشتراک ⬆ سپس «افزودن به صفحه اصلی».';
+          btn.textContent = 'راهنما';
+          btn.onclick = function () {};
+          show();
+        }, 2500);
+      }
+    })();
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>
