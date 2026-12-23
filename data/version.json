@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.47",
+  "apkVersion": "1.16.48",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "c66c91cea85871c4d0df8d5c46b5d4243e553cfdbeaa029684810ea88cbf6fc9",
+  "apkSha256": "32020b148d6f64adcc477d807905625672b17177141f11650dc17a13bafad3e9",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -682,9 +682,19 @@
       "fromSha256": "67ad8643d4b6cf915b697d6c6a382ac51b102398ea56e2d2d73cf069d8d6ab72",
       "toSha256": "c66c91cea85871c4d0df8d5c46b5d4243e553cfdbeaa029684810ea88cbf6fc9",
       "format": "BSDIFF40"
+    },
+    "1.16.47": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.47.bsdiff",
+      "size": 5422754,
+      "sha256": "8fe5fee0b00b198ecc9455447f576185159f86dd38a6afa1561709b41a35ef6a",
+      "fromVersion": "1.16.47",
+      "toVersion": "1.16.48",
+      "fromSha256": "c66c91cea85871c4d0df8d5c46b5d4243e553cfdbeaa029684810ea88cbf6fc9",
+      "toSha256": "32020b148d6f64adcc477d807905625672b17177141f11650dc17a13bafad3e9",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 84793342,
+  "apkSizeBytes": 85481526,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -727,11 +737,12 @@
     "1.16.44": "dd3e07e6ba00583291312db9335c9bc9fdbfd951ef9df920ade8458ee40484c2",
     "1.16.45": "60847605e66ad6fab13b57df916346bc71bdfeed1ae25160f7b3bc0d6296d4f6",
     "1.16.46": "67ad8643d4b6cf915b697d6c6a382ac51b102398ea56e2d2d73cf069d8d6ab72",
-    "1.16.47": "c66c91cea85871c4d0df8d5c46b5d4243e553cfdbeaa029684810ea88cbf6fc9"
+    "1.16.47": "c66c91cea85871c4d0df8d5c46b5d4243e553cfdbeaa029684810ea88cbf6fc9",
+    "1.16.48": "32020b148d6f64adcc477d807905625672b17177141f11650dc17a13bafad3e9"
   },
   "apkChangelog": {
-    "version": "1.16.47",
-    "notes": "## نسخه 1.16.47 — ۱۴۰۵/۱۰/۰۱\n**برگشت یک‌گامی از گفتگو**\n- با دکمهٔ برگشت از داخل یک گفتگو/گروه، حالا اول به فهرست چت‌ها برمی‌گردید (قبلاً مستقیم به صفحهٔ خانه می‌رفت).\n- برگشت در حالت انتخاب چندپیامی یا جستجوی درون‌چت، اول از همان حالت‌ها خارج می‌شود.\n- نسخهٔ برنامه ۱.۱۶.۴۷."
+    "version": "1.16.48",
+    "notes": "## نسخه 1.16.48 — ۱۴۰۵/۱۰/۰۳\n**حذف واقعی پیام + اتصال مستقیم به سرور + نوتیفیکشن بدون تکرار**\n- حذف پیام حالا واقعی و کامل است: پیام برای همه از سرور محو می‌شود و هیچ اثر یا متن «پیام حذف شد» باقی نمی‌ماند؛ ردیف‌های قدیمی حذف‌شده هم هنگام همگام‌سازی کامل پاک می‌شوند.\n- اتصال فقط از مسیر مستقیم به سرور خودمان (WebSocket/REST)؛ وابستگی به ntfy کاملاً حذف شد (مسیرهای جایگزین قبلی باعث دریافت دوباره پیام و اعلان تکراری می‌شدند).\n- جلوگیری قطعی از نوتیفیکیشن تکراری: هر پیام فقط یک بار اعلان می‌شود (با شناسه پیام، پایدار بین ری‌استارت‌ها).\n- نسخهٔ برنامه ۱.۱۶.۴۸."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
