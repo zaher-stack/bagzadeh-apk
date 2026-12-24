@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.55",
+  "apkVersion": "1.16.56",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "abf0309f3da80c3d3a17e83a20be2d3ef8ebc4abbc14acc4bd1685699732a22c",
+  "apkSha256": "5054b30e217a89c349f0147a33a581478dedfadda0c1c437dcc05856464a91e8",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -742,6 +742,16 @@
       "fromSha256": "e3eb4d1aad15fad5faf206dae86661ce55053047c5f05f4850d59b587d7665fa",
       "toSha256": "abf0309f3da80c3d3a17e83a20be2d3ef8ebc4abbc14acc4bd1685699732a22c",
       "format": "BSDIFF40"
+    },
+    "1.16.55": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.55.bsdiff",
+      "size": 1506703,
+      "sha256": "b6519f10b672adfd13d22b2b1768caabcd1aa7539452cd61be26c23b628d864e",
+      "fromVersion": "1.16.55",
+      "toVersion": "1.16.56",
+      "fromSha256": "abf0309f3da80c3d3a17e83a20be2d3ef8ebc4abbc14acc4bd1685699732a22c",
+      "toSha256": "5054b30e217a89c349f0147a33a581478dedfadda0c1c437dcc05856464a91e8",
+      "format": "BSDIFF40"
     }
   },
   "apkSizeBytes": 86515338,
@@ -793,11 +803,12 @@
     "1.16.51": "94b2331732e823b3150a27cd0288bb48397bd809605f7583a78ea1247d352415",
     "1.16.52": "08e4469dfae757e3bd9a730cbdf1e6d14cb464015749a9ffd3b662d4025aab4b",
     "1.16.53": "e3eb4d1aad15fad5faf206dae86661ce55053047c5f05f4850d59b587d7665fa",
-    "1.16.55": "abf0309f3da80c3d3a17e83a20be2d3ef8ebc4abbc14acc4bd1685699732a22c"
+    "1.16.55": "abf0309f3da80c3d3a17e83a20be2d3ef8ebc4abbc14acc4bd1685699732a22c",
+    "1.16.56": "5054b30e217a89c349f0147a33a581478dedfadda0c1c437dcc05856464a91e8"
   },
   "apkChangelog": {
-    "version": "1.16.55",
-    "notes": "## نسخه 1.16.55 — ۱۴۰۵/۰۹/۲۹\n**اصلاح تست‌های واحد CI، زمان مرجع تهران در تمام پیام‌ها، اعلان خودکار کانال اعلان‌ها، هدر حریم خصوصی چت و شماره‌گذاری دو‌رقمی صندوق‌ها**\n- رفع خطای تست‌های واحد در CI با انتقال شروع `ServerClock` و `PresenceService` به `_boot()`.\n- افزودن هدر `X-User-Id` به تمام درخواست‌های REST چت و استفاده از `ServerClock.nowMs()` و زمان تهران (`+03:30`) در تمام پیام‌ها و لیست گفتگوها.\n- افزودن کانال «اعلان‌ها» (`announcements`) به اشتراک زنده، بررسی پس‌زمینه و شمارنده اعلان‌ها تا اعلان فوت و صندوق تعذیه فوراً به همه برسد.\n- نمایش شمارهٔ صندوق‌ها به‌صورت ترتیبی دو‌رقمی (`۰۱`، `۰۲`، …).\n- نسخهٔ برنامه ۱.۱۶.۵۵."
+    "version": "1.16.56",
+    "notes": "## نسخه 1.16.56 — ۱۴۰۵/۱۰/۰۳\n**رفع کش دائمی فونت آیکون‌ها در وب، حذف سرریز پس‌زمینه چت، مدیریت بارگذاری تصویر و تشخیص واقعی فرمت رسانه**\n- اصلاح هدر `Cache-Control` مسیر `/assets/*` در سرور وب تا مرورگرها همیشه نسخه تازه `MaterialIcons-Regular.otf` را دریافت کنند و آیکون‌های تماس صوتی، تصویری و کنفرانس گروهی بلافاصله نمایش داده شوند.\n- افزودن `ClipRect` روی پس‌زمینهٔ کاغذدیواری گفتگو تا روی صفحه‌نمایش‌های عریض به لیست گفتگوها سرریز نکند.\n- افزودن `loadingBuilder` و `errorBuilder` به نمایشگر تصویر در چت تا حباب‌های تصویر هرگز خالی نمایش داده نشوند.\n- تشخیص واقعی فرمت فایل‌های تصویری از روی بایت‌های ابتدایی (PNG/JPEG/WebP/GIF) هنگام ارسال از `/api/media/:name`.\n- نسخهٔ برنامه ۱.۱۶.۵۶."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
