@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.63",
+  "apkVersion": "1.16.64",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "1ca57a8072ef8ec770ee570207039c5684f04381a58ae14fee83fa20690e7e34",
+  "apkSha256": "bca1f1cbbbe7e62e28d8fc507e7b11f7ccb5064f2bd4beebd23d024c71e4a945",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -762,9 +762,19 @@
       "fromSha256": "5054b30e217a89c349f0147a33a581478dedfadda0c1c437dcc05856464a91e8",
       "toSha256": "1ca57a8072ef8ec770ee570207039c5684f04381a58ae14fee83fa20690e7e34",
       "format": "BSDIFF40"
+    },
+    "1.16.63": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.63.bsdiff",
+      "size": 3762835,
+      "sha256": "b23099da3b19928770f611755de72182fa4c57f6b9dcf0185f6690891edfb95d",
+      "fromVersion": "1.16.63",
+      "toVersion": "1.16.64",
+      "fromSha256": "1ca57a8072ef8ec770ee570207039c5684f04381a58ae14fee83fa20690e7e34",
+      "toSha256": "bca1f1cbbbe7e62e28d8fc507e7b11f7ccb5064f2bd4beebd23d024c71e4a945",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 87384354,
+  "apkSizeBytes": 87466246,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -815,11 +825,12 @@
     "1.16.53": "e3eb4d1aad15fad5faf206dae86661ce55053047c5f05f4850d59b587d7665fa",
     "1.16.55": "abf0309f3da80c3d3a17e83a20be2d3ef8ebc4abbc14acc4bd1685699732a22c",
     "1.16.56": "5054b30e217a89c349f0147a33a581478dedfadda0c1c437dcc05856464a91e8",
-    "1.16.63": "1ca57a8072ef8ec770ee570207039c5684f04381a58ae14fee83fa20690e7e34"
+    "1.16.63": "1ca57a8072ef8ec770ee570207039c5684f04381a58ae14fee83fa20690e7e34",
+    "1.16.64": "bca1f1cbbbe7e62e28d8fc507e7b11f7ccb5064f2bd4beebd23d024c71e4a945"
   },
   "apkChangelog": {
-    "version": "1.16.63",
-    "notes": "## نسخه 1.16.63 — ۱۴۰۵/۱۰/۰۴\n**رفع باگ امنیتی تطابق نام در احراز هویت، تماس تصویری، دانلود رسانه، فیت آیفون و سرعت لودینگ**\n- اصلاح بحرانی احراز هویت: تطابق دقیق حرف‌به‌حرف نام‌ها (جلوگیری کامل از یکی‌شدن نام‌های مشابه مثل روژین و روژینا) و مسدودکردن ورود خودکار هنگام ابهام بین دو فرد.\n- حذف تأخیر کادر نام خانوادگی و نمایش نشانگر فعال «در حال بررسی…» در تمام مراحل احراز هویت.\n- رفع کامل مشکل ساخت کادر خالی تکراری در تماس تصویری (`call.html`) و جداسازی شناسهٔ نشست هر شرکت‌کننده برای اتصال درست لینک‌های دعوت (حتی اگر لینک قدیمیِ حاوی `uid` فرستنده ارسال شده باشد).\n- افزودن دکمهٔ دانلود و اشتراک‌گذاری برای تصاویر و فایل‌ها در نمایشگر چت و پروفایل، و جمع‌کردن حباب پیام متناسب با اندازهٔ تصویر.\n- تضمین نمایش دائمی آیکون‌های تماس صوتی و تصویری در هدر چت (استفاده مستقیم از `dmWith`) و تنظیم `Cache-Control: no-cache, must-revalidate` روی `/assets/fonts/*` و `/assets/FontManifest.json`.\n- استانداردسازی `SafeArea` و ارتفاع صفحه (`viewport-fit=cover` و `100dvh`) برای نمایش بی‌نقص روی آیفون، اندروید و دسکتاپ.\n- افزایش سرعت بازشدن برنامه با ساخت تنبل ایندکس جستجو روی وب و نوار پیشرفت روان در صفحهٔ ورود.\n- رفع باگ جدی نسبت‌سنجی در شجره‌نامه: اولویت قطعی نسبت مستقیم (پدر/مادر/فرزند/جد/نوه) و حذف مسیرهای ردّی از خودِ شخص (مادر دیگر هرگز «خاله» یا «عمه» نامیده نمی‌شود).\n- نسخهٔ برنامه ۱.۱۶.۶۳."
+    "version": "1.16.64",
+    "notes": "## نسخه 1.16.64 — ۱۴۰۵/۱۰/۰۴\n**آیکون‌های برداری همیشه-نمایان تماس، فعال‌سازی پیام صوتی روی وب و کادربندی تفکیک‌شدهٔ گفتگوها (روشن و تاریک)**\n- ریشه‌کنی کامل مشکل ناپدیدشدن آیکون‌های تماس صوتی، تصویری و کنفرانس گروهی در هدر چت با ترسیم برداری مستقل از فونت (`CustomPaint`) داخل دکمهٔ کپسولی واضح و تشخیص پشتیبان شناسهٔ مخاطب (`effectiveDmPeer`).\n- فعال‌سازی ضبط و ارسال واقعی پیام صوتی در نسخهٔ وب (`MediaRecorder`) با اولویت فرمت سازگار (`m4a`/`ogg`/`webm`) و توقف/پاک‌سازی کامل میکروفون هنگام لغو.\n- افزودن کادربندی و حاشیهٔ تفکیک‌شدهٔ ظریف برای تک‌تک گفتگوها در فهرست چت با کنتراست واضح و اختصاصی در هر دو حالت روشن و تاریک (دارک‌مود).\n- هم‌سان‌سازی کامل نسخهٔ وب و اندروید روی `1.16.64+132` (شامل اصلاح `aud_*.webm` به‌عنوان `audio/webm` در سرور).\n- نسخهٔ برنامه ۱.۱۶.۶۴."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
