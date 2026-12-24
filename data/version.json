@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.56",
+  "apkVersion": "1.16.63",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "5054b30e217a89c349f0147a33a581478dedfadda0c1c437dcc05856464a91e8",
+  "apkSha256": "1ca57a8072ef8ec770ee570207039c5684f04381a58ae14fee83fa20690e7e34",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -752,9 +752,19 @@
       "fromSha256": "abf0309f3da80c3d3a17e83a20be2d3ef8ebc4abbc14acc4bd1685699732a22c",
       "toSha256": "5054b30e217a89c349f0147a33a581478dedfadda0c1c437dcc05856464a91e8",
       "format": "BSDIFF40"
+    },
+    "1.16.56": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.56.bsdiff",
+      "size": 5689368,
+      "sha256": "d9f2aa38a9cb0878e5bbed351718fe0a914948a5566585c744b75a4625d3f032",
+      "fromVersion": "1.16.56",
+      "toVersion": "1.16.63",
+      "fromSha256": "5054b30e217a89c349f0147a33a581478dedfadda0c1c437dcc05856464a91e8",
+      "toSha256": "1ca57a8072ef8ec770ee570207039c5684f04381a58ae14fee83fa20690e7e34",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 86515338,
+  "apkSizeBytes": 87384354,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -804,11 +814,12 @@
     "1.16.52": "08e4469dfae757e3bd9a730cbdf1e6d14cb464015749a9ffd3b662d4025aab4b",
     "1.16.53": "e3eb4d1aad15fad5faf206dae86661ce55053047c5f05f4850d59b587d7665fa",
     "1.16.55": "abf0309f3da80c3d3a17e83a20be2d3ef8ebc4abbc14acc4bd1685699732a22c",
-    "1.16.56": "5054b30e217a89c349f0147a33a581478dedfadda0c1c437dcc05856464a91e8"
+    "1.16.56": "5054b30e217a89c349f0147a33a581478dedfadda0c1c437dcc05856464a91e8",
+    "1.16.63": "1ca57a8072ef8ec770ee570207039c5684f04381a58ae14fee83fa20690e7e34"
   },
   "apkChangelog": {
-    "version": "1.16.56",
-    "notes": "## نسخه 1.16.56 — ۱۴۰۵/۱۰/۰۳\n**رفع کش دائمی فونت آیکون‌ها در وب، حذف سرریز پس‌زمینه چت، مدیریت بارگذاری تصویر و تشخیص واقعی فرمت رسانه**\n- اصلاح هدر `Cache-Control` مسیر `/assets/*` در سرور وب تا مرورگرها همیشه نسخه تازه `MaterialIcons-Regular.otf` را دریافت کنند و آیکون‌های تماس صوتی، تصویری و کنفرانس گروهی بلافاصله نمایش داده شوند.\n- افزودن `ClipRect` روی پس‌زمینهٔ کاغذدیواری گفتگو تا روی صفحه‌نمایش‌های عریض به لیست گفتگوها سرریز نکند.\n- افزودن `loadingBuilder` و `errorBuilder` به نمایشگر تصویر در چت تا حباب‌های تصویر هرگز خالی نمایش داده نشوند.\n- تشخیص واقعی فرمت فایل‌های تصویری از روی بایت‌های ابتدایی (PNG/JPEG/WebP/GIF) هنگام ارسال از `/api/media/:name`.\n- نسخهٔ برنامه ۱.۱۶.۵۶."
+    "version": "1.16.63",
+    "notes": "## نسخه 1.16.63 — ۱۴۰۵/۱۰/۰۴\n**رفع باگ امنیتی تطابق نام در احراز هویت، تماس تصویری، دانلود رسانه، فیت آیفون و سرعت لودینگ**\n- اصلاح بحرانی احراز هویت: تطابق دقیق حرف‌به‌حرف نام‌ها (جلوگیری کامل از یکی‌شدن نام‌های مشابه مثل روژین و روژینا) و مسدودکردن ورود خودکار هنگام ابهام بین دو فرد.\n- حذف تأخیر کادر نام خانوادگی و نمایش نشانگر فعال «در حال بررسی…» در تمام مراحل احراز هویت.\n- رفع کامل مشکل ساخت کادر خالی تکراری در تماس تصویری (`call.html`) و جداسازی شناسهٔ نشست هر شرکت‌کننده برای اتصال درست لینک‌های دعوت (حتی اگر لینک قدیمیِ حاوی `uid` فرستنده ارسال شده باشد).\n- افزودن دکمهٔ دانلود و اشتراک‌گذاری برای تصاویر و فایل‌ها در نمایشگر چت و پروفایل، و جمع‌کردن حباب پیام متناسب با اندازهٔ تصویر.\n- تضمین نمایش دائمی آیکون‌های تماس صوتی و تصویری در هدر چت (استفاده مستقیم از `dmWith`) و تنظیم `Cache-Control: no-cache, must-revalidate` روی `/assets/fonts/*` و `/assets/FontManifest.json`.\n- استانداردسازی `SafeArea` و ارتفاع صفحه (`viewport-fit=cover` و `100dvh`) برای نمایش بی‌نقص روی آیفون، اندروید و دسکتاپ.\n- افزایش سرعت بازشدن برنامه با ساخت تنبل ایندکس جستجو روی وب و نوار پیشرفت روان در صفحهٔ ورود.\n- رفع باگ جدی نسبت‌سنجی در شجره‌نامه: اولویت قطعی نسبت مستقیم (پدر/مادر/فرزند/جد/نوه) و حذف مسیرهای ردّی از خودِ شخص (مادر دیگر هرگز «خاله» یا «عمه» نامیده نمی‌شود).\n- نسخهٔ برنامه ۱.۱۶.۶۳."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
