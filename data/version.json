@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.52",
+  "apkVersion": "1.16.53",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "08e4469dfae757e3bd9a730cbdf1e6d14cb464015749a9ffd3b662d4025aab4b",
+  "apkSha256": "e3eb4d1aad15fad5faf206dae86661ce55053047c5f05f4850d59b587d7665fa",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -722,9 +722,19 @@
       "fromSha256": "94b2331732e823b3150a27cd0288bb48397bd809605f7583a78ea1247d352415",
       "toSha256": "08e4469dfae757e3bd9a730cbdf1e6d14cb464015749a9ffd3b662d4025aab4b",
       "format": "BSDIFF40"
+    },
+    "1.16.52": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.52.bsdiff",
+      "size": 1491531,
+      "sha256": "8bb3e5d190aa598b65b9cf91028a4c33b5f19771e533baf8cb63f868260927d8",
+      "fromVersion": "1.16.52",
+      "toVersion": "1.16.53",
+      "fromSha256": "08e4469dfae757e3bd9a730cbdf1e6d14cb464015749a9ffd3b662d4025aab4b",
+      "toSha256": "e3eb4d1aad15fad5faf206dae86661ce55053047c5f05f4850d59b587d7665fa",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 85760578,
+  "apkSizeBytes": 85760574,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -771,11 +781,12 @@
     "1.16.48": "32020b148d6f64adcc477d807905625672b17177141f11650dc17a13bafad3e9",
     "1.16.49": "39e8a866190c44baa9553d64cbc26b79de44f555f6ef925726e2f676d83864a9",
     "1.16.51": "94b2331732e823b3150a27cd0288bb48397bd809605f7583a78ea1247d352415",
-    "1.16.52": "08e4469dfae757e3bd9a730cbdf1e6d14cb464015749a9ffd3b662d4025aab4b"
+    "1.16.52": "08e4469dfae757e3bd9a730cbdf1e6d14cb464015749a9ffd3b662d4025aab4b",
+    "1.16.53": "e3eb4d1aad15fad5faf206dae86661ce55053047c5f05f4850d59b587d7665fa"
   },
   "apkChangelog": {
-    "version": "1.16.52",
-    "notes": "## نسخه 1.16.52 — ۱۴۰۵/۰۹/۲۹\n**رفع ریشه‌ای دریافت پیام و نوتیفیکشن**\n- آدرس خواندن تاریخچهٔ پیام از سرور اصلاح شد (به‌جای `/api/channels/…` دوباره `/api` می‌خورد و 404 می‌گرفت) — همین باعث می‌شد پیام‌ها تا باز کردن خود چت نیایند و اعلانی هم نرسد.\n- با این اصلاح، پول هر ۱۲ ثانیه پیام‌های تازه را می‌خواند، در کش محلی ذخیره می‌کند (دیده‌شدن در هر صفحه) و اعلان بدون تکرار می‌فرستد.\n- ارسال فایل و حذف پیام (مسیر REST) هم از همین اشتباه آدرس اصلاح شد.\n- نسخهٔ برنامه ۱.۱۶.۵۲."
+    "version": "1.16.53",
+    "notes": "## نسخه 1.16.53 — ۱۴۰۵/۰۹/۲۹\n**رفع گم‌شدن پیام روی اتصال مرده**\n- اتصال لحظه‌ای (WebSocket) حالا زنده‌بودنش را با پاسخ سرور (pong) کنترل می‌کند؛ اگر مدتی پاسخ نرسد، اتصال قطع و خودکار دوباره وصل می‌شود.\n- ارسال پیام حالا تأیید سرور (ack) می‌خواهد: اگر تأیید نرسد، پیام «ارسال‌شده» حساب نمی‌شود و در صف آفلاین می‌ماند تا با وصل‌شدن دوباره ارسال شود — دیگر هیچ پیامی روی اتصال مرده گم نمی‌شود.\n- نسخهٔ برنامه ۱.۱۶.۵۳."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
