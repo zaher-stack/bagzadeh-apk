@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.51",
+  "apkVersion": "1.16.52",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "94b2331732e823b3150a27cd0288bb48397bd809605f7583a78ea1247d352415",
+  "apkSha256": "08e4469dfae757e3bd9a730cbdf1e6d14cb464015749a9ffd3b662d4025aab4b",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -712,9 +712,19 @@
       "fromSha256": "39e8a866190c44baa9553d64cbc26b79de44f555f6ef925726e2f676d83864a9",
       "toSha256": "94b2331732e823b3150a27cd0288bb48397bd809605f7583a78ea1247d352415",
       "format": "BSDIFF40"
+    },
+    "1.16.51": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.51.bsdiff",
+      "size": 362809,
+      "sha256": "a9b64a42b34af622fefa8b84994333427561f92e3cfe160fb51902fcbfac944b",
+      "fromVersion": "1.16.51",
+      "toVersion": "1.16.52",
+      "fromSha256": "94b2331732e823b3150a27cd0288bb48397bd809605f7583a78ea1247d352415",
+      "toSha256": "08e4469dfae757e3bd9a730cbdf1e6d14cb464015749a9ffd3b662d4025aab4b",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 85760574,
+  "apkSizeBytes": 85760578,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -760,11 +770,12 @@
     "1.16.47": "c66c91cea85871c4d0df8d5c46b5d4243e553cfdbeaa029684810ea88cbf6fc9",
     "1.16.48": "32020b148d6f64adcc477d807905625672b17177141f11650dc17a13bafad3e9",
     "1.16.49": "39e8a866190c44baa9553d64cbc26b79de44f555f6ef925726e2f676d83864a9",
-    "1.16.51": "94b2331732e823b3150a27cd0288bb48397bd809605f7583a78ea1247d352415"
+    "1.16.51": "94b2331732e823b3150a27cd0288bb48397bd809605f7583a78ea1247d352415",
+    "1.16.52": "08e4469dfae757e3bd9a730cbdf1e6d14cb464015749a9ffd3b662d4025aab4b"
   },
   "apkChangelog": {
-    "version": "1.16.51",
-    "notes": "## نسخه 1.16.51 — ۱۴۰۵/۰۹/۲۹\n**دریافت پیام در هر جای برنامه + شجره از سرور خودمان**\n- رفع ریشه‌ای باگ «پیام فقط داخل خود چت‌باکس دیده می‌شد»: حالا پیام و نشان خوانده‌نشده در هر صفحه‌ای از برنامه فوراً به‌روز می‌شود؛ لازم نیست وارد آن چت یا کانال شوید.\n- هنگام اتصال لحظه‌ای، همهٔ کانال‌ها و چت‌های شخصی به‌صورت سراسری اشتراک می‌زنند تا پیام هر کانالی بدون باز کردن صفحهٔ آن برسد.\n- سرویس پس‌زمینهٔ اندروید: حتی وقتی برنامه را بسته‌اید اتصال زنده می‌ماند و اعلان پیام بلافاصله می‌رسد.\n- شجره‌نامه: سرور خودمان هر ۱۵ دقیقه از سایت خانوادگی می‌گیرد و کش می‌کند؛ برنامه (وب و اندروید) فقط از سرور ما می‌خواند — اتصال نسخه وب به سایت (CORS) حل شد و فشار روی API سایت به حداقل می‌رسد.\n- نسخهٔ برنامه ۱.۱۶.۵۱."
+    "version": "1.16.52",
+    "notes": "## نسخه 1.16.52 — ۱۴۰۵/۰۹/۲۹\n**رفع ریشه‌ای دریافت پیام و نوتیفیکشن**\n- آدرس خواندن تاریخچهٔ پیام از سرور اصلاح شد (به‌جای `/api/channels/…` دوباره `/api` می‌خورد و 404 می‌گرفت) — همین باعث می‌شد پیام‌ها تا باز کردن خود چت نیایند و اعلانی هم نرسد.\n- با این اصلاح، پول هر ۱۲ ثانیه پیام‌های تازه را می‌خواند، در کش محلی ذخیره می‌کند (دیده‌شدن در هر صفحه) و اعلان بدون تکرار می‌فرستد.\n- ارسال فایل و حذف پیام (مسیر REST) هم از همین اشتباه آدرس اصلاح شد.\n- نسخهٔ برنامه ۱.۱۶.۵۲."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
