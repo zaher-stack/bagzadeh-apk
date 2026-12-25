@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.64",
+  "apkVersion": "1.16.65",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "bca1f1cbbbe7e62e28d8fc507e7b11f7ccb5064f2bd4beebd23d024c71e4a945",
+  "apkSha256": "ea0bac4009831e2c20445a70b3de16c1fd6aa09903a9b42203c7409a8bd1867d",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -772,9 +772,19 @@
       "fromSha256": "1ca57a8072ef8ec770ee570207039c5684f04381a58ae14fee83fa20690e7e34",
       "toSha256": "bca1f1cbbbe7e62e28d8fc507e7b11f7ccb5064f2bd4beebd23d024c71e4a945",
       "format": "BSDIFF40"
+    },
+    "1.16.64": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.64.bsdiff",
+      "size": 4590936,
+      "sha256": "83bef4723cad8d5935e7c05a6c38543f3550e04de6002a12cf0cac92719370dc",
+      "fromVersion": "1.16.64",
+      "toVersion": "1.16.65",
+      "fromSha256": "bca1f1cbbbe7e62e28d8fc507e7b11f7ccb5064f2bd4beebd23d024c71e4a945",
+      "toSha256": "ea0bac4009831e2c20445a70b3de16c1fd6aa09903a9b42203c7409a8bd1867d",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 87466246,
+  "apkSizeBytes": 87515398,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -826,11 +836,12 @@
     "1.16.55": "abf0309f3da80c3d3a17e83a20be2d3ef8ebc4abbc14acc4bd1685699732a22c",
     "1.16.56": "5054b30e217a89c349f0147a33a581478dedfadda0c1c437dcc05856464a91e8",
     "1.16.63": "1ca57a8072ef8ec770ee570207039c5684f04381a58ae14fee83fa20690e7e34",
-    "1.16.64": "bca1f1cbbbe7e62e28d8fc507e7b11f7ccb5064f2bd4beebd23d024c71e4a945"
+    "1.16.64": "bca1f1cbbbe7e62e28d8fc507e7b11f7ccb5064f2bd4beebd23d024c71e4a945",
+    "1.16.65": "ea0bac4009831e2c20445a70b3de16c1fd6aa09903a9b42203c7409a8bd1867d"
   },
   "apkChangelog": {
-    "version": "1.16.64",
-    "notes": "## نسخه 1.16.64 — ۱۴۰۵/۱۰/۰۴\n**آیکون‌های برداری همیشه-نمایان تماس، فعال‌سازی پیام صوتی روی وب و کادربندی تفکیک‌شدهٔ گفتگوها (روشن و تاریک)**\n- ریشه‌کنی کامل مشکل ناپدیدشدن آیکون‌های تماس صوتی، تصویری و کنفرانس گروهی در هدر چت با ترسیم برداری مستقل از فونت (`CustomPaint`) داخل دکمهٔ کپسولی واضح و تشخیص پشتیبان شناسهٔ مخاطب (`effectiveDmPeer`).\n- فعال‌سازی ضبط و ارسال واقعی پیام صوتی در نسخهٔ وب (`MediaRecorder`) با اولویت فرمت سازگار (`m4a`/`ogg`/`webm`) و توقف/پاک‌سازی کامل میکروفون هنگام لغو.\n- افزودن کادربندی و حاشیهٔ تفکیک‌شدهٔ ظریف برای تک‌تک گفتگوها در فهرست چت با کنتراست واضح و اختصاصی در هر دو حالت روشن و تاریک (دارک‌مود).\n- هم‌سان‌سازی کامل نسخهٔ وب و اندروید روی `1.16.64+132` (شامل اصلاح `aud_*.webm` به‌عنوان `audio/webm` در سرور).\n- نسخهٔ برنامه ۱.۱۶.۶۴."
+    "version": "1.16.65",
+    "notes": "## نسخه 1.16.65 — ۱۴۰۵/۱۰/۰۴\n**اعلان‌های واقعی اندروید (حتی پس از بستن برنامه) و وب، به‌روزرسانی آنی آمار و رفع هم‌پوشانی شیت‌ها**\n- افزودن سرویس پس‌زمینهٔ واقعی اندروید (`_BgNotifTaskHandler` هر ۱۵ ثانیه بدون نیاز به Google Play/FCM) تا پیام‌ها و اطلاعیه‌ها حتی پس از بستن برنامه یا قفل صفحه روی گوشی نمایش داده شوند.\n- درخواست صریح مجوز `POST_NOTIFICATIONS` در اندروید ۱۳ تا ۱۶، ایجاد کانال‌های پر‌اهمیت با صدا و لرزش (`chat`, `alerts`, `reminders`) و یکتاکردن شناسهٔ اعلان‌ها تا پیام‌های پشت‌سرهم روی هم نوشته نشوند.\n- رفع خطای اعلان وب روی کروم اندروید با استفاده از `ServiceWorkerRegistration.showNotification` و فعال‌سازی اعلان بخش‌های صندوق/رویداد/اطلاعیه روی وب.\n- افزودن `useSafeArea: true` به تمام پنجره‌های پایین‌بازشو (از جمله «آمار نسل‌ها») تا هرگز پشت نوار وضعیت قرار نگیرند.\n- به‌روزرسانی آنی عدد اعضای شجره‌نامه در صفحهٔ خانه و بیشتر بلافاصله پس از پایان همگام‌سازی پس‌زمینه بدون نیاز به جابه‌جایی تب.\n- نسخهٔ برنامه ۱.۱۶.۶۵."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
