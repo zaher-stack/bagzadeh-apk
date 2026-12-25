@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.76",
+  "apkVersion": "1.16.77",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "ffc3c98184e6a88655ac948b8418fee14fceba19245e8dab80565cfadc107032",
+  "apkSha256": "32dea0d0346e6f886a95bcbff31b85e93f05debed7461fd9c3d0b989a98fce05",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -882,9 +882,19 @@
       "fromSha256": "3b8774e4c2f8ce3979c2e11c336b12c899f50e180108dd4a89a7e5eda08daff2",
       "toSha256": "ffc3c98184e6a88655ac948b8418fee14fceba19245e8dab80565cfadc107032",
       "format": "BSDIFF40"
+    },
+    "1.16.76": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.76.bsdiff",
+      "size": 3849386,
+      "sha256": "8a5fcbbc97ad3307b344d2c814a38e85872a10ec27efe330b20e91ea2f30ccc4",
+      "fromVersion": "1.16.76",
+      "toVersion": "1.16.77",
+      "fromSha256": "ffc3c98184e6a88655ac948b8418fee14fceba19245e8dab80565cfadc107032",
+      "toSha256": "32dea0d0346e6f886a95bcbff31b85e93f05debed7461fd9c3d0b989a98fce05",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 88507942,
+  "apkSizeBytes": 88606246,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -947,11 +957,12 @@
     "1.16.73": "f06ed954c58d0a2a8f68e0e430411e3bf773f53a65f91538ed21b5232c035d02",
     "1.16.74": "374a28543af4cd1ad66a793c70c518f38710952148eaffdf375b687fc4a62a04",
     "1.16.75": "3b8774e4c2f8ce3979c2e11c336b12c899f50e180108dd4a89a7e5eda08daff2",
-    "1.16.76": "ffc3c98184e6a88655ac948b8418fee14fceba19245e8dab80565cfadc107032"
+    "1.16.76": "ffc3c98184e6a88655ac948b8418fee14fceba19245e8dab80565cfadc107032",
+    "1.16.77": "32dea0d0346e6f886a95bcbff31b85e93f05debed7461fd9c3d0b989a98fce05"
   },
   "apkChangelog": {
-    "version": "1.16.76",
-    "notes": "## نسخه 1.16.76 — ۱۴۰۵/۱۰/۰۴\n\n- رفع آسیب‌پذیری‌های امنیتی سرور: مسدودسازی کامل دسترسی ناشناس به DM و اشتراک WebSocket، احراز هویت مدیر روی `/api/admin/storage`، `/api/admin/settings`، `/api/admin/compress`، `/api/admin/alerts/*/ack` و `/api/tree/refresh`، محافظت `/api/dms` و `/api/read-state` و محدودیت نرخ درخواست روی `/api/security/verify-fail`\n- افزودن `x-admin-token` به `admin_storage_screen.dart` و هدر `X-User-Id` به درخواست‌های `/api/dms` در `notif.dart` و `keepalive_io.dart`\n- رفع خطای `Platform.operatingSystem` در `sessions.dart` برای نسخه وب و گروه‌بندی هشدار چنددستگاهی بر اساس شناسه یکتای دستگاه (`du`)\n- جایگزینی ایموجی `🪪` (خالی در اندروید) با آیکون‌های برداری واضح، اصلاح نشانی callback درگاه پرداخت، بررسی `mounted` در `funds_screen.dart` و فونت `Vazirmatn` دکمه‌های صفحه ورود وب"
+    "version": "1.16.77",
+    "notes": "## نسخه 1.16.77 — ۱۴۰۵/۱۰/۰۴\n\n- افزودن توکن نشست سرور (`user_sessions`) روی REST و WebSocket همراه با ابطال از پنل مدیریت (`/api/admin/sessions/revoke`) و خروج ایمن (`/api/auth/logout`)\n- افزودن کدهای دعوت یک‌بارمصرف و قابل ابطال روی دیتابیس سرور (`invite_codes`: `/api/invites/issue`، `/api/invites/redeem`، `/api/admin/invites/revoke`)\n- انتقال `replyToUser` از کانال `public` به گفتگوی خصوصی DM اختصاصی کاربر و مدیر\n- رفع جعل IP در `X-Forwarded-For` با تابع `getClientIp` (خواندن آخرین IP ثبت‌شده توسط Caddy)"
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
