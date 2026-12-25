@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.71",
+  "apkVersion": "1.16.72",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "d22905f7628b5e18d5d1ca8fd16bad296c707727cb8656e365da620414609b2e",
+  "apkSha256": "d920b11a8e437fb065e8c92b1c8667b28fbff7d93c38f97f5bf63262ca53cdf8",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -832,9 +832,19 @@
       "fromSha256": "fe3ae90cf31790b303e648a10c4612b83b70a5d3dbcac687581f5b4073ca5be9",
       "toSha256": "d22905f7628b5e18d5d1ca8fd16bad296c707727cb8656e365da620414609b2e",
       "format": "BSDIFF40"
+    },
+    "1.16.71": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.71.bsdiff",
+      "size": 1553143,
+      "sha256": "e971e1e41e0fa5cc342aa820bad58983984549cb8e2e0d2b47c4eb7177adc441",
+      "fromVersion": "1.16.71",
+      "toVersion": "1.16.72",
+      "fromSha256": "d22905f7628b5e18d5d1ca8fd16bad296c707727cb8656e365da620414609b2e",
+      "toSha256": "d920b11a8e437fb065e8c92b1c8667b28fbff7d93c38f97f5bf63262ca53cdf8",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 88031666,
+  "apkSizeBytes": 88179122,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -892,11 +902,12 @@
     "1.16.67": "750b355b8402d91c7c57e9c7a4f3d2a7a08f6959e1b579c18629aa1e54fda09c",
     "1.16.68": "f7a1cc6fecd8a403517ff0911a94b427644a07b68beadd764db063cccbca1b12",
     "1.16.69": "fe3ae90cf31790b303e648a10c4612b83b70a5d3dbcac687581f5b4073ca5be9",
-    "1.16.71": "d22905f7628b5e18d5d1ca8fd16bad296c707727cb8656e365da620414609b2e"
+    "1.16.71": "d22905f7628b5e18d5d1ca8fd16bad296c707727cb8656e365da620414609b2e",
+    "1.16.72": "d920b11a8e437fb065e8c92b1c8667b28fbff7d93c38f97f5bf63262ca53cdf8"
   },
   "apkChangelog": {
-    "version": "1.16.71",
-    "notes": "## نسخه 1.16.71 — ۱۴۰۵/۱۰/۰۴\n\n- حریم خصوصی سخت‌گیرانه برای بانوان زنده نسل ۱۲ به بالا: مخفی‌سازی کامل فراتر از درجه مجاز (تا پسرعمو) و مسدودسازی باز کردن پروفایل و شناسنامه\n- محدودیت گفتگوی مستقیم بانوان فقط به محارم (پدر، مادر، برادر، خواهر، عمو، عمه، دایی، خاله، همسر و فرزندان — پسرعمو و دخترعمو مسدود) هم در برنامه و هم روی سرور\n- محدودیت صدور کد دعوت فقط برای اعضای خانواده، عمو/عمه و عموزاده‌های نزدیک\n- پنل مدیریت: کنترل کامل همهٔ سطوح محدودیت، ورود با رمز عبور قابل تغییر، ورود با Google و اثر انگشت پس از نخستین ورود"
+    "version": "1.16.72",
+    "notes": "## نسخه 1.16.72 — ۱۴۰۵/۱۰/۰۴\n\n- رفع نقص بزرگ نمایش همسران در «شرح خانواده» و بخش خانواده: شناسایی خودکار بیش از ۸٬۱۳۰ پیوند همسری یک‌طرفه یا متصل از طریق فرزندان (`spousesOf` با سرعت `O(1)`)\n- افزودن نام کامل همسر/همسران و فرزندان (پسران و دختران) به متن «شرح خانواده»، همراه با پیام واضح وقتی همسری در شجره‌نامه ثبت نشده باشد\n- رعایت کامل حریم بانوان زنده نسل ۱۲ به بالا، محدودیت درجه ۳ و قانون محارم در تمام لیست‌های همسر، فرزند، خواهر/برادر و کشوهای عمو/عمه/دایی/خاله"
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
