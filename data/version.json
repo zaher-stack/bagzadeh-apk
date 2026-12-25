@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.67",
+  "apkVersion": "1.16.68",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "750b355b8402d91c7c57e9c7a4f3d2a7a08f6959e1b579c18629aa1e54fda09c",
+  "apkSha256": "f7a1cc6fecd8a403517ff0911a94b427644a07b68beadd764db063cccbca1b12",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -802,9 +802,19 @@
       "fromSha256": "032de3ecffc36506a35122b0b1ccb44fee7d6578cb4a802b9f21cb89d418a4e4",
       "toSha256": "750b355b8402d91c7c57e9c7a4f3d2a7a08f6959e1b579c18629aa1e54fda09c",
       "format": "BSDIFF40"
+    },
+    "1.16.67": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.67.bsdiff",
+      "size": 2602216,
+      "sha256": "aa6636c3646ff902938f9efe3bc9d1004007b4289614896c922bd83e888938ed",
+      "fromVersion": "1.16.67",
+      "toVersion": "1.16.68",
+      "fromSha256": "750b355b8402d91c7c57e9c7a4f3d2a7a08f6959e1b579c18629aa1e54fda09c",
+      "toSha256": "f7a1cc6fecd8a403517ff0911a94b427644a07b68beadd764db063cccbca1b12",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 87523262,
+  "apkSizeBytes": 87523266,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -859,11 +869,12 @@
     "1.16.64": "bca1f1cbbbe7e62e28d8fc507e7b11f7ccb5064f2bd4beebd23d024c71e4a945",
     "1.16.65": "ea0bac4009831e2c20445a70b3de16c1fd6aa09903a9b42203c7409a8bd1867d",
     "1.16.66": "032de3ecffc36506a35122b0b1ccb44fee7d6578cb4a802b9f21cb89d418a4e4",
-    "1.16.67": "750b355b8402d91c7c57e9c7a4f3d2a7a08f6959e1b579c18629aa1e54fda09c"
+    "1.16.67": "750b355b8402d91c7c57e9c7a4f3d2a7a08f6959e1b579c18629aa1e54fda09c",
+    "1.16.68": "f7a1cc6fecd8a403517ff0911a94b427644a07b68beadd764db063cccbca1b12"
   },
   "apkChangelog": {
-    "version": "1.16.67",
-    "notes": "## نسخه 1.16.67 — ۱۴۰۵/۱۰/۰۴\n**رفع کامل مربع سفید آیکون اعلان روی اندروید (سرویس درحال اجرا + اعلان‌های وب/PWA)**\n- به‌روزرسانی مستقیم سرویس پس‌زمینه (`updateService`) در `keepalive_io.dart` تا در گوشی‌هایی که از نسخه قبلی ارتقا داده‌اند، آیکون اختصاصی درخت شجره‌نامه (`ic_stat_notify`) بلافاصله جایگزین مربع سفید شود.\n- افزودن `res/raw/keep.xml` جهت جلوگیری از حذف آیکون اعلان در بیلد نهایی.\n- افزودن آیکون تک‌رنگ شفاف `icons/badge-96.png` برای اعلان‌های کروم اندروید و Web Push تا به‌جای مربع سفید، لوگوی برنامه نمایش داده شود.\n- نسخهٔ برنامه ۱.۱۶.۶۷."
+    "version": "1.16.68",
+    "notes": "## نسخه 1.16.68 — ۱۴۰۵/۱۰/۰۴\n**رفع کامل نوتیفیکیشن‌های رگباری + همگام‌سازی لحظه‌ای وضعیت خوانده‌شدن بین تمام دستگاه‌ها**\n- حذف ارسال Web Push برای کانال‌های غیرچت (حضور آنلاین، رسید خوانده‌شدن، تنظیمات، رأی‌گیری، گزارش‌ها و…) که باعث نوتیف‌های مداوم «پیام جدید در گفتگو» می‌شد.\n- تجمیع اعلان‌های هر گفتگو با `tag` ثابت به‌جای یک اعلان جدا برای هر پیام، افزودن وقفهٔ هوشمند ۲۵–۳۰ ثانیه‌ای، و توقف اعلان‌های اضافی وقتی کاربر هم‌زمان داخل همان برنامه است.\n- همگام‌سازی واقعی و دوطرفهٔ وضعیت خوانده‌شدن (`read_cursors` روی سرور + رویداد لحظه‌ای `read_sync` روی WebSocket + `/api/read-state`) تا بازکردن هر گفتگو روی یک دستگاه بلافاصله روی تمام دستگاه‌های دیگر همان اکانت خوانده‌شده شود.\n- نسخهٔ برنامه ۱.۱۶.۶۸."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
