@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.83",
+  "apkVersion": "1.16.84",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "db2acdada570cbc88c43f2e342df983434a8b3b238e49b3149ccd58d8070e34d",
+  "apkSha256": "28d5164362763e42ce874557494d69f24ded82982f5da1b452131fab3567a55e",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -952,9 +952,19 @@
       "fromSha256": "e49edbb740515edbca4096ce335450694549a22729bb2e2d177031beb554d7c6",
       "toSha256": "db2acdada570cbc88c43f2e342df983434a8b3b238e49b3149ccd58d8070e34d",
       "format": "BSDIFF40"
+    },
+    "1.16.83": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.83.bsdiff",
+      "size": 6870472,
+      "sha256": "c4252842ad4c027b3ba959b1d87cfdc3554ace45da51e15e90e1044616632fdd",
+      "fromVersion": "1.16.83",
+      "toVersion": "1.16.84",
+      "fromSha256": "db2acdada570cbc88c43f2e342df983434a8b3b238e49b3149ccd58d8070e34d",
+      "toSha256": "28d5164362763e42ce874557494d69f24ded82982f5da1b452131fab3567a55e",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 88474874,
+  "apkSizeBytes": 88810861,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1024,11 +1034,12 @@
     "1.16.80": "be2d1301f9f336390d990e3b1dad206e31608bf7e53aed8883ebbaca98bc8ff8",
     "1.16.81": "2b4e360717de0d70c00c8a2d4b7fd5ae647c14ffe8acb2c5b87f149427550b8f",
     "1.16.82": "e49edbb740515edbca4096ce335450694549a22729bb2e2d177031beb554d7c6",
-    "1.16.83": "db2acdada570cbc88c43f2e342df983434a8b3b238e49b3149ccd58d8070e34d"
+    "1.16.83": "db2acdada570cbc88c43f2e342df983434a8b3b238e49b3149ccd58d8070e34d",
+    "1.16.84": "28d5164362763e42ce874557494d69f24ded82982f5da1b452131fab3567a55e"
   },
   "apkChangelog": {
-    "version": "1.16.83",
-    "notes": "## نسخه 1.16.83 — ۱۴۰۵/۱۰/۰۴\n\n- رفع ریشه‌ای خطای واقعی «سرور احراز هویت در دسترس نیست.» هنگام ورود به پنل مدیریت با رمز (و `apiBase == null` در کد دعوت، چت و نشست‌ها روی نصب/بازدید تازه): مقداردهی اولیهٔ `ChatBackendConfig._wsUrl` / `_apiUrl` به پیش‌فرض‌های کامپایل‌شده + fallback در getterها و `resolvedApiBase()` + `ChatBackendConfig.load()` در `main._boot()` و `admin_panel_screen._loadAuthConfig()`"
+    "version": "1.16.84",
+    "notes": "## نسخه 1.16.84 — ۱۴۰۵/۱۰/۰۴\n\n- اعلان فوری (FCM HTTP v1): پیاده‌سازی ارسال واقعی FCM بدون پکیج خارجی روی `chat-server/server.js` (با `firebase-adminsdk.json` روی `/opt/chat-server/secrets/`، `chmod 600`) برای پیام‌ها، چت‌های شخصی و تماس‌های ورودی (`calls_v2` / `chat`) + پاک‌سازی خودکار توکن‌های `UNREGISTERED` + `POST /api/push/unregister` + وضعیت `fcm_enabled` در `/health`\n- اندروید: افزودن `firebase_core` و `firebase_messaging`، `google-services.json` (`ir.bagzadeh.bagzadeh_baneh`)، `FcmService` با هندلر پس‌زمینه برای اعلان پیام و تماس ورودی حتی در حالت کاملاً بسته و استاب سبک بدون تغییر حجم برای وب"
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
