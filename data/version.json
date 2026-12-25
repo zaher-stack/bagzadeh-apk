@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.65",
+  "apkVersion": "1.16.66",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "ea0bac4009831e2c20445a70b3de16c1fd6aa09903a9b42203c7409a8bd1867d",
+  "apkSha256": "032de3ecffc36506a35122b0b1ccb44fee7d6578cb4a802b9f21cb89d418a4e4",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -782,9 +782,19 @@
       "fromSha256": "bca1f1cbbbe7e62e28d8fc507e7b11f7ccb5064f2bd4beebd23d024c71e4a945",
       "toSha256": "ea0bac4009831e2c20445a70b3de16c1fd6aa09903a9b42203c7409a8bd1867d",
       "format": "BSDIFF40"
+    },
+    "1.16.65": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.65.bsdiff",
+      "size": 3792185,
+      "sha256": "4b69c1b2ba2584aa505ba0da865656094aaa71f3f53cff935b5b405f2968c7d9",
+      "fromVersion": "1.16.65",
+      "toVersion": "1.16.66",
+      "fromSha256": "ea0bac4009831e2c20445a70b3de16c1fd6aa09903a9b42203c7409a8bd1867d",
+      "toSha256": "032de3ecffc36506a35122b0b1ccb44fee7d6578cb4a802b9f21cb89d418a4e4",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 87515398,
+  "apkSizeBytes": 87523246,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -837,11 +847,12 @@
     "1.16.56": "5054b30e217a89c349f0147a33a581478dedfadda0c1c437dcc05856464a91e8",
     "1.16.63": "1ca57a8072ef8ec770ee570207039c5684f04381a58ae14fee83fa20690e7e34",
     "1.16.64": "bca1f1cbbbe7e62e28d8fc507e7b11f7ccb5064f2bd4beebd23d024c71e4a945",
-    "1.16.65": "ea0bac4009831e2c20445a70b3de16c1fd6aa09903a9b42203c7409a8bd1867d"
+    "1.16.65": "ea0bac4009831e2c20445a70b3de16c1fd6aa09903a9b42203c7409a8bd1867d",
+    "1.16.66": "032de3ecffc36506a35122b0b1ccb44fee7d6578cb4a802b9f21cb89d418a4e4"
   },
   "apkChangelog": {
-    "version": "1.16.65",
-    "notes": "## نسخه 1.16.65 — ۱۴۰۵/۱۰/۰۴\n**اعلان‌های واقعی اندروید (حتی پس از بستن برنامه) و وب، به‌روزرسانی آنی آمار و رفع هم‌پوشانی شیت‌ها**\n- افزودن سرویس پس‌زمینهٔ واقعی اندروید (`_BgNotifTaskHandler` هر ۱۵ ثانیه بدون نیاز به Google Play/FCM) تا پیام‌ها و اطلاعیه‌ها حتی پس از بستن برنامه یا قفل صفحه روی گوشی نمایش داده شوند.\n- درخواست صریح مجوز `POST_NOTIFICATIONS` در اندروید ۱۳ تا ۱۶، ایجاد کانال‌های پر‌اهمیت با صدا و لرزش (`chat`, `alerts`, `reminders`) و یکتاکردن شناسهٔ اعلان‌ها تا پیام‌های پشت‌سرهم روی هم نوشته نشوند.\n- رفع خطای اعلان وب روی کروم اندروید با استفاده از `ServiceWorkerRegistration.showNotification` و فعال‌سازی اعلان بخش‌های صندوق/رویداد/اطلاعیه روی وب.\n- افزودن `useSafeArea: true` به تمام پنجره‌های پایین‌بازشو (از جمله «آمار نسل‌ها») تا هرگز پشت نوار وضعیت قرار نگیرند.\n- به‌روزرسانی آنی عدد اعضای شجره‌نامه در صفحهٔ خانه و بیشتر بلافاصله پس از پایان همگام‌سازی پس‌زمینه بدون نیاز به جابه‌جایی تب.\n- نسخهٔ برنامه ۱.۱۶.۶۵."
+    "version": "1.16.66",
+    "notes": "## نسخه 1.16.66 — ۱۴۰۵/۱۰/۰۴\n**Web Push واقعی (VAPID رایگان) حتی با مرورگر کاملاً بسته + آیکون اختصاصی برنامه روی اعلان‌های اندروید**\n- پیاده‌سازی کامل اشتراک **Web Push (VAPID)** روی سرور (`web-push` رایگان و بدون نیاز به اشتراک یا حساب خارجی) با جدول `web_push_subs` و ارسال آنی اعلان پیام‌ها، اطلاعیه‌ها و تماس‌های ورودی حتی وقتی مرورگر یا PWA کاملاً بسته باشد.\n- افزودن آیکون تک‌رنگ اختصاصی شجره‌نامه (`ic_stat_notify`) برای نوار وضعیت اندروید (رفع مربع سفید) و نمایش آیکون رنگی برنامه (`largeIcon`) با رنگ سازمانی در کارت اعلان‌های چت، یادآوری و سرویس پس‌زمینه.\n- نسخهٔ برنامه ۱.۱۶.۶۶."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
