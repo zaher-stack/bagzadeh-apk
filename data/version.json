@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.84",
+  "apkVersion": "1.16.85",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "28d5164362763e42ce874557494d69f24ded82982f5da1b452131fab3567a55e",
+  "apkSha256": "7b8a6abc61f2e6f000f5767bc5a083b7110d81b556287a196751ae9017d82ea5",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -962,9 +962,19 @@
       "fromSha256": "db2acdada570cbc88c43f2e342df983434a8b3b238e49b3149ccd58d8070e34d",
       "toSha256": "28d5164362763e42ce874557494d69f24ded82982f5da1b452131fab3567a55e",
       "format": "BSDIFF40"
+    },
+    "1.16.84": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.84.bsdiff",
+      "size": 4023461,
+      "sha256": "19eb5d4ea925ca994af4a6bc3438279301ce2926e3572d0c86b60c46b92ed86a",
+      "fromVersion": "1.16.84",
+      "toVersion": "1.16.85",
+      "fromSha256": "28d5164362763e42ce874557494d69f24ded82982f5da1b452131fab3567a55e",
+      "toSha256": "7b8a6abc61f2e6f000f5767bc5a083b7110d81b556287a196751ae9017d82ea5",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 88810861,
+  "apkSizeBytes": 88827353,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1035,11 +1045,12 @@
     "1.16.81": "2b4e360717de0d70c00c8a2d4b7fd5ae647c14ffe8acb2c5b87f149427550b8f",
     "1.16.82": "e49edbb740515edbca4096ce335450694549a22729bb2e2d177031beb554d7c6",
     "1.16.83": "db2acdada570cbc88c43f2e342df983434a8b3b238e49b3149ccd58d8070e34d",
-    "1.16.84": "28d5164362763e42ce874557494d69f24ded82982f5da1b452131fab3567a55e"
+    "1.16.84": "28d5164362763e42ce874557494d69f24ded82982f5da1b452131fab3567a55e",
+    "1.16.85": "7b8a6abc61f2e6f000f5767bc5a083b7110d81b556287a196751ae9017d82ea5"
   },
   "apkChangelog": {
-    "version": "1.16.84",
-    "notes": "## نسخه 1.16.84 — ۱۴۰۵/۱۰/۰۴\n\n- اعلان فوری (FCM HTTP v1): پیاده‌سازی ارسال واقعی FCM بدون پکیج خارجی روی `chat-server/server.js` (با `firebase-adminsdk.json` روی `/opt/chat-server/secrets/`، `chmod 600`) برای پیام‌ها، چت‌های شخصی و تماس‌های ورودی (`calls_v2` / `chat`) + پاک‌سازی خودکار توکن‌های `UNREGISTERED` + `POST /api/push/unregister` + وضعیت `fcm_enabled` در `/health`\n- اندروید: افزودن `firebase_core` و `firebase_messaging`، `google-services.json` (`ir.bagzadeh.bagzadeh_baneh`)، `FcmService` با هندلر پس‌زمینه برای اعلان پیام و تماس ورودی حتی در حالت کاملاً بسته و استاب سبک بدون تغییر حجم برای وب"
+    "version": "1.16.85",
+    "notes": "## نسخه 1.16.85 — ۱۴۰۵/۱۰/۰۴\n\n- سرعت چت و تایپ (ریشه‌ای): حذف PBKDF2 تکراری (`100,000` تکرار در `encryptBundle`/`decryptBundle` روی هر پیام!) با salt مشتق‌شدهٔ یکتا و nonce تصادفی ۱۲ بایتی برای هر پیام (`100%` سازگار با پیام‌های قبلی)، حذف `setState(() {})` روی هر حرف تایپ با `ValueNotifier<bool>`، نمایش آنی پیام ارسالی قبل از ذخیرهٔ draft و اجرای موازی `_loadEntries` (`Future.wait`)\n- آیکون‌های وب: انتقال `/assets/FontManifest.json` و `/assets/fonts/*` در `Caddyfile` از `immutable` یک‌ساله به `no-cache, must-revalidate` + نسخه‌گذاری `?v=` فونت در `FontManifest.json` تا مرورگر کاربران قدیمی هرگز فونت subset قبلی را نگه ندارد\n- نمایش تمام‌صفحهٔ تصویر پروفایل: بازنویسی `PhotoViewerScreen` با `InteractiveViewer` + `Image.memory` / `Image.network` / `Image.file` + `loadingBuilder` و دکمهٔ تلاش دوباره\n- گزارش مغایرت و پاسخ مدیر: ارسال ساختاریافتهٔ `tid`/`tnm`/`fid`/`fnm`/`note` در `person_report.dart` (به‌علاوهٔ سازگاری کامل با گزارش‌های قدیمی)، نمایش قابل‌کلیک گزارش‌دهنده و پروفایل دارای مغایرت در پنل مدیر، رفع مسدودیت `403 forbidden_private_dm` برای ادمین با `x-admin-token` در `server.js` و `notify_admin.dart`"
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
