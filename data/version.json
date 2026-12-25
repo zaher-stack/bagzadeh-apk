@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.73",
+  "apkVersion": "1.16.74",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "f06ed954c58d0a2a8f68e0e430411e3bf773f53a65f91538ed21b5232c035d02",
+  "apkSha256": "374a28543af4cd1ad66a793c70c518f38710952148eaffdf375b687fc4a62a04",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -852,9 +852,19 @@
       "fromSha256": "d920b11a8e437fb065e8c92b1c8667b28fbff7d93c38f97f5bf63262ca53cdf8",
       "toSha256": "f06ed954c58d0a2a8f68e0e430411e3bf773f53a65f91538ed21b5232c035d02",
       "format": "BSDIFF40"
+    },
+    "1.16.73": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.73.bsdiff",
+      "size": 4047227,
+      "sha256": "24b0ca89b0457fe87c7d474c91d7c4e07f26f2971b34968154b20243c278351c",
+      "fromVersion": "1.16.73",
+      "toVersion": "1.16.74",
+      "fromSha256": "f06ed954c58d0a2a8f68e0e430411e3bf773f53a65f91538ed21b5232c035d02",
+      "toSha256": "374a28543af4cd1ad66a793c70c518f38710952148eaffdf375b687fc4a62a04",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 88261938,
+  "apkSizeBytes": 88442230,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -914,11 +924,12 @@
     "1.16.69": "fe3ae90cf31790b303e648a10c4612b83b70a5d3dbcac687581f5b4073ca5be9",
     "1.16.71": "d22905f7628b5e18d5d1ca8fd16bad296c707727cb8656e365da620414609b2e",
     "1.16.72": "d920b11a8e437fb065e8c92b1c8667b28fbff7d93c38f97f5bf63262ca53cdf8",
-    "1.16.73": "f06ed954c58d0a2a8f68e0e430411e3bf773f53a65f91538ed21b5232c035d02"
+    "1.16.73": "f06ed954c58d0a2a8f68e0e430411e3bf773f53a65f91538ed21b5232c035d02",
+    "1.16.74": "374a28543af4cd1ad66a793c70c518f38710952148eaffdf375b687fc4a62a04"
   },
   "apkChangelog": {
-    "version": "1.16.73",
-    "notes": "## نسخه 1.16.73 — ۱۴۰۵/۱۰/۰۴\n\n- چندهمسری در «شرح خانواده»: ابتدا نام همهٔ همسران نوشته می‌شود و سپس فرزندان هر همسر به‌صورت جداگانه نمایش داده می‌شوند\n- ارتقای امنیت احراز هویت: سوالات سخت‌تر (مادربزرگ‌ها، سال تولد، بستگان نزدیک) + افزودن سوال شماره موبایل اطرافیان (در صورت وجود) + سقف سخت ۲ بار خطا با پیام شروع مجدد\n- هشدار امنیتی به مدیر: ثبت خودکار تلاش‌های ناموفق ورود روی سرور و اعلان آنی به مدیر پس از ۳ بار خطا روی یک پروفایل همراه با دکمهٔ مستقیم «مشاهده پروفایل»\n- بازطراحی کامل، مدرن و دسته‌بندی‌شدهٔ پنل مدیریت با ۴ تب منظم (داشبورد · امنیت و بررسی · ارتباطات · تنظیمات) و زیرمنوهای شفاف"
+    "version": "1.16.74",
+    "notes": "## نسخه 1.16.74 — ۱۴۰۵/۱۰/۰۴\n\n- بازگرداندن اعلان بخش «گفتگو» برای کاربرانی که کانال طایفه‌ای و شورا ندارند با ارسال درخواست مستقیم به پنل مدیریت و امکان پیام به مدیر\n- افزودن تب «درخواست کانال» در پنل مدیریت (ارتباطات) همراه با هشدار داشبورد، نشانگر تعداد، وضعیت رنگی و بسته‌شدن خودکار پس از ساخت کانال\n- همگام‌سازی خودکار و تفاضلی (فقط تغییرات) شجره‌نامه در هر ورود، بازگشت و اتصال مجدد با تلاش مجدد خودکار تا دکمهٔ «بروزرسانی شجره» همیشه سبز بماند"
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
