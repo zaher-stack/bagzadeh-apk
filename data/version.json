@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.77",
+  "apkVersion": "1.16.78",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "32dea0d0346e6f886a95bcbff31b85e93f05debed7461fd9c3d0b989a98fce05",
+  "apkSha256": "e9c1c77c22f69f2876178fc872e31b5ae9f6e05cbaa2b9540ccdb5bb5f3993a5",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -892,6 +892,16 @@
       "fromSha256": "ffc3c98184e6a88655ac948b8418fee14fceba19245e8dab80565cfadc107032",
       "toSha256": "32dea0d0346e6f886a95bcbff31b85e93f05debed7461fd9c3d0b989a98fce05",
       "format": "BSDIFF40"
+    },
+    "1.16.77": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.77.bsdiff",
+      "size": 4289938,
+      "sha256": "a0fbbe6be7559390c1336555ba3474a8392f597d99f8f6ff249f0de27798fe1c",
+      "fromVersion": "1.16.77",
+      "toVersion": "1.16.78",
+      "fromSha256": "32dea0d0346e6f886a95bcbff31b85e93f05debed7461fd9c3d0b989a98fce05",
+      "toSha256": "e9c1c77c22f69f2876178fc872e31b5ae9f6e05cbaa2b9540ccdb5bb5f3993a5",
+      "format": "BSDIFF40"
     }
   },
   "apkSizeBytes": 88606246,
@@ -958,11 +968,12 @@
     "1.16.74": "374a28543af4cd1ad66a793c70c518f38710952148eaffdf375b687fc4a62a04",
     "1.16.75": "3b8774e4c2f8ce3979c2e11c336b12c899f50e180108dd4a89a7e5eda08daff2",
     "1.16.76": "ffc3c98184e6a88655ac948b8418fee14fceba19245e8dab80565cfadc107032",
-    "1.16.77": "32dea0d0346e6f886a95bcbff31b85e93f05debed7461fd9c3d0b989a98fce05"
+    "1.16.77": "32dea0d0346e6f886a95bcbff31b85e93f05debed7461fd9c3d0b989a98fce05",
+    "1.16.78": "e9c1c77c22f69f2876178fc872e31b5ae9f6e05cbaa2b9540ccdb5bb5f3993a5"
   },
   "apkChangelog": {
-    "version": "1.16.77",
-    "notes": "## نسخه 1.16.77 — ۱۴۰۵/۱۰/۰۴\n\n- افزودن توکن نشست سرور (`user_sessions`) روی REST و WebSocket همراه با ابطال از پنل مدیریت (`/api/admin/sessions/revoke`) و خروج ایمن (`/api/auth/logout`)\n- افزودن کدهای دعوت یک‌بارمصرف و قابل ابطال روی دیتابیس سرور (`invite_codes`: `/api/invites/issue`، `/api/invites/redeem`، `/api/admin/invites/revoke`)\n- انتقال `replyToUser` از کانال `public` به گفتگوی خصوصی DM اختصاصی کاربر و مدیر\n- رفع جعل IP در `X-Forwarded-For` با تابع `getClientIp` (خواندن آخرین IP ثبت‌شده توسط Caddy)"
+    "version": "1.16.78",
+    "notes": "## نسخه 1.16.78 — ۱۴۰۵/۱۰/۰۴\n\n- تماس صوتی/تصویری: قطع قطعی دوطرفه از طریق `conf_end`/`call_ended`/`POST /api/call/end` (`sendBeacon`) و بستن فوری اتاق `dmcall_*` هنگام خروج یا قطع یک طرف\n- تماس صوتی/تصویری: افزودن دکمه «اسپیکر / گوشی» با پشتیبانی `setSinkId`، انتخابگر خروجی صدا و `echoCancellation`/`noiseSuppression`/`autoGainControl`\n- وب (PWA): پاک‌سازی خودکار کش قدیمی Service Worker و تایم‌اوت/بازیابی هوشمند `DeferredPage` برای جلوگیری از گیرکردن `پنل مدیریت`\n- امنیت: افزودن `/api/my/sessions` و `/api/my/sessions/revoke` و اتصال `نشست‌های فعال` و `پنل مدیریت → نشست‌های فعال سرور` به `user_sessions` با تشخیص چنددستگاهی و ابطال لحظه‌ای\n- حضور و UX: افزایش واقعی `total_opens`، نمایش فوری `آنلاین`/`آخرین بازدید` در هدر چت بدون شکست خط، `FittedBox` برای چیپ‌های خانه، اصلاح املای `به‌روزرسانی شجره`، نام خوانای دستگاه، و تفکیک نوتیفیکیشن پیام از `chat_keepalive`"
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
