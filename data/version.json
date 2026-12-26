@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.96",
+  "apkVersion": "1.16.97",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "8b4a1a9c75a08758682803e46703f2a7520cef743d6c5e4ee7fd27523772c744",
+  "apkSha256": "681eddf6400941e21c68913fe64ca1d23be38bfcd49b93a7a585eaa1cb7a31f0",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1082,6 +1082,16 @@
       "fromSha256": "351f5238c66e8cebfb210082749ca63e887f291899945bbb3d4ea1ee4e9ce493",
       "toSha256": "8b4a1a9c75a08758682803e46703f2a7520cef743d6c5e4ee7fd27523772c744",
       "format": "BSDIFF40"
+    },
+    "1.16.96": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.96.bsdiff",
+      "size": 599328,
+      "sha256": "14b68a2c15064d2b4f0a1ad2ad56f15435fece04deaa6dcee520d142608a2013",
+      "fromVersion": "1.16.96",
+      "toVersion": "1.16.97",
+      "fromSha256": "8b4a1a9c75a08758682803e46703f2a7520cef743d6c5e4ee7fd27523772c744",
+      "toSha256": "681eddf6400941e21c68913fe64ca1d23be38bfcd49b93a7a585eaa1cb7a31f0",
+      "format": "BSDIFF40"
     }
   },
   "apkSizeBytes": 89581153,
@@ -1167,11 +1177,12 @@
     "1.16.93": "3e33eca223af718ba39e5f30461aa717897bbfba90b5f114fa6886c45dca8d05",
     "1.16.94": "a9d791d7e16c72b7451505646671ad15e2b78ae625219e7591d8bb5b85fa7ee4",
     "1.16.95": "351f5238c66e8cebfb210082749ca63e887f291899945bbb3d4ea1ee4e9ce493",
-    "1.16.96": "8b4a1a9c75a08758682803e46703f2a7520cef743d6c5e4ee7fd27523772c744"
+    "1.16.96": "8b4a1a9c75a08758682803e46703f2a7520cef743d6c5e4ee7fd27523772c744",
+    "1.16.97": "681eddf6400941e21c68913fe64ca1d23be38bfcd49b93a7a585eaa1cb7a31f0"
   },
   "apkChangelog": {
-    "version": "1.16.96",
-    "notes": "## نسخه 1.16.96 — ۱۴۰۵/۱۰/۰۵\n\n- مسیریابی خودکار رایگان (`flutter-app/lib/chat_transport.dart`): اگر مدیر پنل آدرس دستی ذخیره نکرده باشد، برنامه در هر اجرا یک بار با پروب سبک `/health` مسیر مستقیم (`shajare.payeshschool.ir`) را امتحان می‌کند؛ اگر پاسخ سالم ندهد (فیلترشکن/خارج از ایران/اختلال مسیر) یا پوستهٔ وب روی Pages باشد، خودکار به رلهٔ Cloudflare (`cf.payeshschool.ir`، Worker + Durable Object) سوییچ می‌کند. آدرس دستی پنل همچنان مقدم است.\n- استقرار استاتیک وب روی Cloudflare Pages (پروژهٔ `shajare-web`) در `.github/workflows/deploy-web.yml` به‌عنوان آینهٔ خارج/VPN، در کنار استقرار مستقیم روی VPS.\n- حذف کانتینر `cloudflared` از VPS (مسیر تونل از سرور ایران ناپایدار بود و کنار گذاشته شد)؛ رلهٔ Worker مسیر ابری پایدار است."
+    "version": "1.16.97",
+    "notes": "## نسخه 1.16.97 — ۱۴۰۵/۱۰/۰۵\n\n- رفع قطعی قفل‌شدن صفحه روی اسپلش در حالت VPN / خارج از ایران (`shajare.payeshschool.ir`):\n  - افزودن تست واقعی پهنای‌باند (۶۰ کیلوبایت فونت فارسی با مهلت `900ms`) در `index.html`؛ در صورت کندی مسیر مستقیم ایران (حتی وقتی `/health` جواب ۲۰۰ می‌دهد)، فایل‌های سنگین (`flutter_bootstrap.js`, `main.dart.js`, `canvaskit/*`, فونت‌ها، `data.enc`) خودکار از **Cloudflare Pages** (`shajare-web.pages.dev`) بارگذاری می‌شوند.\n  - کاربران داخل ایران بدون VPN با سرعت کامل و صفر درخواست به Cloudflare مستقیم روی سرور ایران می‌مانند.\n  - افزودن محافظ‌های خودکار fallback دوطرفه (Pages → مستقیم در صورت قطعی بین‌الملل، و مستقیم → Pages اگر دانلود پس از ۶ ثانیه پیش نرود).\n  - اتصال تصمیم تست پهنای‌باند به `ChatBackendConfig` (`chat_transport.dart`) و افزودن `cf.payeshschool.ir` به‌عنوان آینهٔ fallback در `updater.dart`.\n  - کش‌کردن پاسخ‌های CORS از `shajare-web.pages.dev` داخل `sw.js` (حفظ لود گرم زیر ۱ ثانیه) و افزودن فایل `_headers` با `immutable` و `Access-Control-Allow-Origin: *` روی Pages.\n- رفع علت اصلی قطع‌ووصلی پی‌درپی رله (`relay-agent.js`): تغییر watchdog از اتکای صرف به فریم کنترلی WS `ping/pong` (که باعث `34/35 pong timeout` روی اتصال سالم می‌شد) به `lastAlive` یکپارچه روی تمام فریم‌ها (شامل app `pong`) با پینگ ۱۰ ثانیه‌ای و اتصال مجدد سریع (`400ms–5s`)."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
