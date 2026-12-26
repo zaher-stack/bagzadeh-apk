@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.85",
+  "apkVersion": "1.16.86",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "7b8a6abc61f2e6f000f5767bc5a083b7110d81b556287a196751ae9017d82ea5",
+  "apkSha256": "8913ec13091b7522b5df7664de4c805f2208e99d3cac0a7fff92fbf738db1821",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -972,9 +972,19 @@
       "fromSha256": "28d5164362763e42ce874557494d69f24ded82982f5da1b452131fab3567a55e",
       "toSha256": "7b8a6abc61f2e6f000f5767bc5a083b7110d81b556287a196751ae9017d82ea5",
       "format": "BSDIFF40"
+    },
+    "1.16.85": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.85.bsdiff",
+      "size": 3846617,
+      "sha256": "300ab4d2529f1ecc9db64d760deb95e6468cf3320a705866a1b871e92cd8e154",
+      "fromVersion": "1.16.85",
+      "toVersion": "1.16.86",
+      "fromSha256": "7b8a6abc61f2e6f000f5767bc5a083b7110d81b556287a196751ae9017d82ea5",
+      "toSha256": "8913ec13091b7522b5df7664de4c805f2208e99d3cac0a7fff92fbf738db1821",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 88827353,
+  "apkSizeBytes": 88892889,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1046,11 +1056,12 @@
     "1.16.82": "e49edbb740515edbca4096ce335450694549a22729bb2e2d177031beb554d7c6",
     "1.16.83": "db2acdada570cbc88c43f2e342df983434a8b3b238e49b3149ccd58d8070e34d",
     "1.16.84": "28d5164362763e42ce874557494d69f24ded82982f5da1b452131fab3567a55e",
-    "1.16.85": "7b8a6abc61f2e6f000f5767bc5a083b7110d81b556287a196751ae9017d82ea5"
+    "1.16.85": "7b8a6abc61f2e6f000f5767bc5a083b7110d81b556287a196751ae9017d82ea5",
+    "1.16.86": "8913ec13091b7522b5df7664de4c805f2208e99d3cac0a7fff92fbf738db1821"
   },
   "apkChangelog": {
-    "version": "1.16.85",
-    "notes": "## نسخه 1.16.85 — ۱۴۰۵/۱۰/۰۴\n\n- سرعت چت و تایپ (ریشه‌ای): حذف PBKDF2 تکراری (`100,000` تکرار در `encryptBundle`/`decryptBundle` روی هر پیام!) با salt مشتق‌شدهٔ یکتا و nonce تصادفی ۱۲ بایتی برای هر پیام (`100%` سازگار با پیام‌های قبلی)، حذف `setState(() {})` روی هر حرف تایپ با `ValueNotifier<bool>`، نمایش آنی پیام ارسالی قبل از ذخیرهٔ draft و اجرای موازی `_loadEntries` (`Future.wait`)\n- آیکون‌های وب: انتقال `/assets/FontManifest.json` و `/assets/fonts/*` در `Caddyfile` از `immutable` یک‌ساله به `no-cache, must-revalidate` + نسخه‌گذاری `?v=` فونت در `FontManifest.json` تا مرورگر کاربران قدیمی هرگز فونت subset قبلی را نگه ندارد\n- نمایش تمام‌صفحهٔ تصویر پروفایل: بازنویسی `PhotoViewerScreen` با `InteractiveViewer` + `Image.memory` / `Image.network` / `Image.file` + `loadingBuilder` و دکمهٔ تلاش دوباره\n- گزارش مغایرت و پاسخ مدیر: ارسال ساختاریافتهٔ `tid`/`tnm`/`fid`/`fnm`/`note` در `person_report.dart` (به‌علاوهٔ سازگاری کامل با گزارش‌های قدیمی)، نمایش قابل‌کلیک گزارش‌دهنده و پروفایل دارای مغایرت در پنل مدیر، رفع مسدودیت `403 forbidden_private_dm` برای ادمین با `x-admin-token` در `server.js` و `notify_admin.dart`"
+    "version": "1.16.86",
+    "notes": "## نسخه 1.16.86 — ۱۴۰۵/۱۰/۰۴\n\n- رفع ریشه‌ای پرش صفحه، بسته‌شدن/کندی کیبورد و لگ کل برنامه: حذف `_startFrameWatchdog()` مخرب از `main.dart` (روی گوشی واقعی `NVCYXCF6YHKNFIJF` در logcat و اسکرین‌شات `poco_kb.png` تأیید شد که `stage2 systemUI` کیبورد را می‌بست و `stage3 rotation` گوشی را به حالت افقی می‌چرخاند!)\n- رفع ارسال‌نشدن پیام با چراغ سبز: ارسال صریح `op: error` در `chat-server/server.js`، مدیریت فوری `op: error` و `lastSendError` در `chat_transport.dart`، fallback خودکار به REST در `chat.dart` در صورت timeout موقت WS، و نمایش دلیل واقعی خطا به‌جای «آفلاین» در `chat_screen.dart`\n- نمایش عکس پروفایل کاربران مثل تلگرام: افزودن پشتیبانی `ProfilePhotos` به `TelegramAvatar` در لیست گفتگوها، هدر چت، پنجرهٔ فوروارد، و فعال‌سازی آواتار کنار حباب پیام‌های دریافتی در **هر دو** گفتگوی شخصی و گروهی\n- حذف debounce مضاعف در `SearchScreen` و افزودن `android/app/proguard-rules.pro` برای حذف هشدار R8 `KtxRegistrar`"
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
