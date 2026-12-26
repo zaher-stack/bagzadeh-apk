@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.98",
+  "apkVersion": "1.17.0",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "6f861adeb18b57eacbc9e92bd2b0a4b6f87ea77633f8fb9bab6737870c4afc33",
+  "apkSha256": "2eb7f0bba2edce93a397365697445cc52633c13f7af0a398dd451566f8bcb204",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1102,9 +1102,19 @@
       "fromSha256": "681eddf6400941e21c68913fe64ca1d23be38bfcd49b93a7a585eaa1cb7a31f0",
       "toSha256": "6f861adeb18b57eacbc9e92bd2b0a4b6f87ea77633f8fb9bab6737870c4afc33",
       "format": "BSDIFF40"
+    },
+    "1.16.98": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.98.bsdiff",
+      "size": 1721972,
+      "sha256": "26993b538ef97e01e5680b8153e2303639940277379d4cdbda77bcbabd25a4ef",
+      "fromVersion": "1.16.98",
+      "toVersion": "1.17.0",
+      "fromSha256": "6f861adeb18b57eacbc9e92bd2b0a4b6f87ea77633f8fb9bab6737870c4afc33",
+      "toSha256": "2eb7f0bba2edce93a397365697445cc52633c13f7af0a398dd451566f8bcb204",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 89581153,
+  "apkSizeBytes": 89581157,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1189,11 +1199,12 @@
     "1.16.95": "351f5238c66e8cebfb210082749ca63e887f291899945bbb3d4ea1ee4e9ce493",
     "1.16.96": "8b4a1a9c75a08758682803e46703f2a7520cef743d6c5e4ee7fd27523772c744",
     "1.16.97": "681eddf6400941e21c68913fe64ca1d23be38bfcd49b93a7a585eaa1cb7a31f0",
-    "1.16.98": "6f861adeb18b57eacbc9e92bd2b0a4b6f87ea77633f8fb9bab6737870c4afc33"
+    "1.16.98": "6f861adeb18b57eacbc9e92bd2b0a4b6f87ea77633f8fb9bab6737870c4afc33",
+    "1.17.0": "2eb7f0bba2edce93a397365697445cc52633c13f7af0a398dd451566f8bcb204"
   },
   "apkChangelog": {
-    "version": "1.16.98",
-    "notes": "## نسخه 1.16.98 — ۱۴۰۵/۱۰/۰۵\n\n- رفع قفل‌شدن `sw.js` روی مرحلهٔ `install` در شبکه‌های VPN/کند (حذف `fetch('/')` مسدودکننده داخل `install` تا `Service Worker` فوری فعال شود و بارگذاری‌های گرم `/` از `10–23s` به حدود `1–2s` برسد).\n- ارتقای `SHELL_CACHE` به `bgb-shell-v2` و پاک‌سازی خودکار `bgb-shell-v1` قدیمی روی `activate` + خودترمیمی یک‌باره در صورت دریافت `APP_UPDATED` هنگام نمایش اسپلش.\n- کاهش بازهٔ چرخش اتصال پیشگیرانه (`make-before-break`) در `relay-agent v5` به **`10 ثانیه`** (`PING_INTERVAL_MS=4s`, `IDLE_DEAD_MS=10s`) برای نزدیک‌کردن پایداری `cf.payeshschool.ir` به ۱۰۰٪."
+    "version": "1.17.0",
+    "notes": "## نسخه 1.17.0 — ۱۴۰۵/۱۰/۰۵\n\n- بازطراحی معماری رلهٔ `cf.payeshschool.ir` (`relay-worker v2` + `relay-agent v6`): استخر ۲ لاین هم‌زمان با اختلاف فاز ۵ ثانیه و ارسال مجدد خودکار (`1.0s` hedge) برای حذف افت‌های تک‌پر و برقراری پایدار اتصال در VPN و خارج از ایران.\n- رفع کامل نمایش `نسخه 0.0.0` و خطای آفلاین روی نسخهٔ وب: تزریق `APP_VERSION` در زمان بیلد وب، بررسی هم‌زمان `version.json` از Cloudflare Pages و مسیر رله/مستقیم در `updater.dart` و انتظار برای انتخاب مسیر قبل از همگام‌سازی شجره‌نامه.\n- رفع قفل‌شدن دائمی روی مسیر مستقیم در شرایط VPN (`chat_transport.dart` + `reprobe()` در `family_echo.dart`) و بهبود به‌روزرسانی خودکار اندروید و وب.\n- اصلاح اندازهٔ کارت‌های «دسترسی سریع» روی نمایشگرهای دسکتاپ/عریض (`mainAxisExtent: 76` و چیدمان ۴ستونه در عرض بالا)."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
