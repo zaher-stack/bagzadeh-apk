@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.17.2",
+  "apkVersion": "1.17.3",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "7172bdd177862f4a7282ab48faa8b1e7fdb0edb32ae903f1f1d0c729120b22a0",
+  "apkSha256": "63d63a5a77192613fe4a8f9bab34fa59fd5e8488c00d563f6aa5b2043aeee11a",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1132,6 +1132,16 @@
       "fromSha256": "87a88119dd51412d18b896d0b6d5e3106281da037b7582cb7c7e97d1d56a256f",
       "toSha256": "7172bdd177862f4a7282ab48faa8b1e7fdb0edb32ae903f1f1d0c729120b22a0",
       "format": "BSDIFF40"
+    },
+    "1.17.2": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.2.bsdiff",
+      "size": 2130498,
+      "sha256": "7e2c9fe60b32f9e6be843636e76a2a81381c78f418886b2637360b32a445fece",
+      "fromVersion": "1.17.2",
+      "toVersion": "1.17.3",
+      "fromSha256": "7172bdd177862f4a7282ab48faa8b1e7fdb0edb32ae903f1f1d0c729120b22a0",
+      "toSha256": "63d63a5a77192613fe4a8f9bab34fa59fd5e8488c00d563f6aa5b2043aeee11a",
+      "format": "BSDIFF40"
     }
   },
   "apkSizeBytes": 89581157,
@@ -1222,11 +1232,12 @@
     "1.16.98": "6f861adeb18b57eacbc9e92bd2b0a4b6f87ea77633f8fb9bab6737870c4afc33",
     "1.17.0": "2eb7f0bba2edce93a397365697445cc52633c13f7af0a398dd451566f8bcb204",
     "1.17.1": "87a88119dd51412d18b896d0b6d5e3106281da037b7582cb7c7e97d1d56a256f",
-    "1.17.2": "7172bdd177862f4a7282ab48faa8b1e7fdb0edb32ae903f1f1d0c729120b22a0"
+    "1.17.2": "7172bdd177862f4a7282ab48faa8b1e7fdb0edb32ae903f1f1d0c729120b22a0",
+    "1.17.3": "63d63a5a77192613fe4a8f9bab34fa59fd5e8488c00d563f6aa5b2043aeee11a"
   },
   "apkChangelog": {
-    "version": "1.17.2",
-    "notes": "## نسخه 1.17.2 — ۱۴۰۵/۱۰/۰۶\n- **رفع ریشه‌ای دیوارهٔ ~۱۴٫۳ کیلوبایتی TCP سرور ایران روی Android و وب:**\n  - تشخیص هوشمند مسیر مستقیم ایران با تست واقعی فایل ۶۰ کیلوبایتی `version.json` (به جای `/health` سبک ۳۰۲ بایتی) تا کاربران VPN/خارج فوراً روی رلهٔ سالم Cloudflare (`cf.payeshschool.ir` v4/v8) قرار بگیرند.\n  - مسابقهٔ موازی بررسی نسخه (`cf.payeshschool.ir` با کش Edge + مسیر مستقیم) برای سبز شدن آنی قرص «نسخه».\n  - سوییچ فوری رله در اولین خطای WebSocket چت و کوتاه شدن انتظار همگام‌سازی پس‌زمینه."
+    "version": "1.17.3",
+    "notes": "## نسخه 1.17.3 — ۱۴۰۵/۱۰/۰۶\n\n- بازگشت کامل و تمیز به کد دقیق نسخهٔ پایدار `1.16.93` (`2d3788c`) با شمارهٔ نسخهٔ `1.17.3+171` برای به‌روزرسانی خودکار و بدون حذف نصب در دستگاه‌های دارای `1.16.94` تا `1.17.2`.\n- حذف کامل تمام اجزای کلادفلر، تونل و رله از مخزن، سرویس‌ها و وب‌اپ و بازگشت به اتصال مستقیم به `shajare.payeshschool.ir`."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
