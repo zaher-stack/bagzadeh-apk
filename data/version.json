@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.93",
+  "apkVersion": "1.16.94",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "3e33eca223af718ba39e5f30461aa717897bbfba90b5f114fa6886c45dca8d05",
+  "apkSha256": "a9d791d7e16c72b7451505646671ad15e2b78ae625219e7591d8bb5b85fa7ee4",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1052,6 +1052,16 @@
       "fromSha256": "aeaf4a002add227d16cf11bece6249b4af85c1bebed5600481018dc587897441",
       "toSha256": "3e33eca223af718ba39e5f30461aa717897bbfba90b5f114fa6886c45dca8d05",
       "format": "BSDIFF40"
+    },
+    "1.16.93": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.93.bsdiff",
+      "size": 419867,
+      "sha256": "205c99a8ade71c553a434479de20ddbd60e26b2c8560e8a2c15c6ce8944b14bb",
+      "fromVersion": "1.16.93",
+      "toVersion": "1.16.94",
+      "fromSha256": "3e33eca223af718ba39e5f30461aa717897bbfba90b5f114fa6886c45dca8d05",
+      "toSha256": "a9d791d7e16c72b7451505646671ad15e2b78ae625219e7591d8bb5b85fa7ee4",
+      "format": "BSDIFF40"
     }
   },
   "apkSizeBytes": 89253473,
@@ -1134,11 +1144,12 @@
     "1.16.90": "6499151a398b94832b7db5facd9c9b80ea0737003617c25d1002545af71bef97",
     "1.16.91": "a5c734042da07673462b2262b879ef2f76bac9744b7b1426e038f10ef0e9f995",
     "1.16.92": "aeaf4a002add227d16cf11bece6249b4af85c1bebed5600481018dc587897441",
-    "1.16.93": "3e33eca223af718ba39e5f30461aa717897bbfba90b5f114fa6886c45dca8d05"
+    "1.16.93": "3e33eca223af718ba39e5f30461aa717897bbfba90b5f114fa6886c45dca8d05",
+    "1.16.94": "a9d791d7e16c72b7451505646671ad15e2b78ae625219e7591d8bb5b85fa7ee4"
   },
   "apkChangelog": {
-    "version": "1.16.93",
-    "notes": "## نسخه 1.16.93 — ۱۴۰۵/۱۰/۰۵\n\n- رفع ریشه‌ای کندی بارگذاری مجدد و پس از آپدیت وب‌اپ (به‌ویژه با فیلترشکن/شبکهٔ کند):\n  - افزودن کش دائمی و هوشمند Service Worker (`flutter-app/web/sw.js`): `bgb-engine-v1` برای فایل‌های ثابت `/canvaskit/*` (~1.67 MB)، `/assets/assets/fonts/*` (~252 KB)، `/icons/*` و `/favicon.png` + `bgb-bundle-v1` برای باندل فعال `main.dart.js?v=...` (با حذف خودکار نسخه‌های قبلی و بدون کش‌کردن HTML/`version.json`/`sw.js`/API)\n  - اصلاح `.github/workflows/deploy-web.yml` تا `index.html` و `sw.js` جدید واقعاً روی سرور منتشر شوند (قبلاً از روی نسخهٔ قدیمی داخل کانتینر کپی می‌شدند)\n  - بهبود صفحهٔ اسپلش (`index.html`): نمایش صادقانهٔ مرحلهٔ دانلود اولیه و انتقال نمایش دکمهٔ «تلاش مجدد» از ۲۵ ثانیه به ۵۵ ثانیه تا کاربر وسط دانلود سالم روی اینترنت کند آن را لغو نکند\n  - افزایش بافر UDP/QUIC (`net.core.rmem_max` و `wmem_max` به `7.5 MB`) روی سرور برای رفع هشدار Caddy HTTP/3"
+    "version": "1.16.94",
+    "notes": "## نسخه 1.16.94 — ۱۴۰۵/۱۰/۰۵\n\n- بازشدن آنی وب‌اپ در استفاده‌های بعدی (حذف انتظارهای شبکه در بارگذاری گرم):\n  - کش `Stale-While-Revalidate` در `sw.js` برای App Shell (`/` و `/index.html`)، `FontManifest.json`، `AssetManifest.bin.json`، `manifest.json` و `icon.png` (تحویل فوری از کش + بررسی نسخهٔ جدید در پس‌زمینه و رفرش خودکار یک‌باره در صورت انتشار نسخهٔ تازه)\n  - کش `Cache-First` در `bgb-bundle-v1` برای `flutter_bootstrap.js?v=...`، `main.dart.js?v=...` و `MaterialIcons-Regular.otf?v=...` (با حذف خودکار نسخه‌های قبلی)\n  - کش دائمی `bgb-engine-v1` برای `canvaskit/*`، `Vazirmatn-*.ttf` و `Roboto-Regular.ttf`\n  - افزودن `<link rel=\"preload\" href=\"canvaskit/chromium/canvaskit.wasm\" as=\"fetch\" crossorigin>` در `index.html` برای شروع دانلود موازی در همان لحظهٔ صفر"
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
