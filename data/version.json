@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.90",
+  "apkVersion": "1.16.91",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "6499151a398b94832b7db5facd9c9b80ea0737003617c25d1002545af71bef97",
+  "apkSha256": "a5c734042da07673462b2262b879ef2f76bac9744b7b1426e038f10ef0e9f995",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1022,6 +1022,16 @@
       "fromSha256": "03084feb773c0f3fb68f15636c15378210198cef2455c5ff736e78d675e6abeb",
       "toSha256": "6499151a398b94832b7db5facd9c9b80ea0737003617c25d1002545af71bef97",
       "format": "BSDIFF40"
+    },
+    "1.16.90": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.90.bsdiff",
+      "size": 1504683,
+      "sha256": "5906a33444254b2bb6de27211d798b1cc4763b514c2d9cc0c31efc198d740529",
+      "fromVersion": "1.16.90",
+      "toVersion": "1.16.91",
+      "fromSha256": "6499151a398b94832b7db5facd9c9b80ea0737003617c25d1002545af71bef97",
+      "toSha256": "a5c734042da07673462b2262b879ef2f76bac9744b7b1426e038f10ef0e9f995",
+      "format": "BSDIFF40"
     }
   },
   "apkSizeBytes": 89237089,
@@ -1101,11 +1111,12 @@
     "1.16.87": "d0ab3306cee8459bb6ab12f73a584a63ca962c93a7e86fb90c0dab81a9b79942",
     "1.16.88": "ce6ecf486678aa0dbab60f550bd907f3a121f8ee81245c81512c6ab5bc724575",
     "1.16.89": "03084feb773c0f3fb68f15636c15378210198cef2455c5ff736e78d675e6abeb",
-    "1.16.90": "6499151a398b94832b7db5facd9c9b80ea0737003617c25d1002545af71bef97"
+    "1.16.90": "6499151a398b94832b7db5facd9c9b80ea0737003617c25d1002545af71bef97",
+    "1.16.91": "a5c734042da07673462b2262b879ef2f76bac9744b7b1426e038f10ef0e9f995"
   },
   "apkChangelog": {
-    "version": "1.16.90",
-    "notes": "## نسخه 1.16.90 — ۱۴۰۵/۱۰/۰۵\n\n- رفع کامل تأخیر ۲–۳ ثانیه‌ای در اولین بازکردن تب `گفتگو`: بارگذاری فوری لیست کانال‌ها از کش محلی (`ChannelRegistry.loadCachedIfEmpty()` از SQLite/IndexedDB) بدون منتظر ماندن روی شبکه در `_loadEntries()`، به‌همراه همگام‌سازی غیرمسدودکنندهٔ پس‌زمینه و قفل جلوگیری از درخواست‌های هم‌زمان تکراری در `ChannelRegistry.load()`\n- رفع شفاف‌بودن دایرهٔ آواتار حرف اول (`UserAvatar` در `profile_photos.dart`) کنار حباب پیام‌های دریافتی با رنگ کدر (`Color.alphaBlend`) تا الگوی والپیپر دودل از پشت دایره دیده نشود + افزودن `cacheWidth`/`cacheHeight` و `gaplessPlayback` به تصاویر `UserAvatar`"
+    "version": "1.16.91",
+    "notes": "## نسخه 1.16.91 — ۱۴۰۵/۱۰/۰۵\n\n- رفع دائمی به‌هم‌ریختگی عمودی عنوان و تعداد اعضا در هدر کانال‌ها و گروه‌ها (مانند «دارینه»):\n  - تبدیل هدر گفتگو به طرح واکنش‌گرا (`LayoutBuilder`): در نمایشگرهای موبایل (`width < 560px`) آیکون‌های فرعی (جستجو، بی‌صدا/باصدا، رأی‌گیری شورا و اطلاعات/اعضا) داخل منوی `⋮` جمع می‌شوند و دکمه‌های تماس صوتی/تصویری و عنوان در کنار هم فضای کافی دارند؛ در نمایشگرهای عریض (وب/تبلت) همهٔ آیکون‌ها کنار هم باقی می‌مانند.\n  - افزودن `maxLines: 1, softWrap: false, overflow: TextOverflow.ellipsis` به همهٔ عنوان‌ها و زیرعنوان‌های هدر (وضعیت تایپ، آنلاین/آخرین بازدید، تعداد اعضا و نوع کانال/گروه، گفتگوی عمومی و محلی) تا در هیچ دستگاه و نام کانالی عمودی نشوند."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
