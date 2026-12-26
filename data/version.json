@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.94",
+  "apkVersion": "1.16.95",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "a9d791d7e16c72b7451505646671ad15e2b78ae625219e7591d8bb5b85fa7ee4",
+  "apkSha256": "351f5238c66e8cebfb210082749ca63e887f291899945bbb3d4ea1ee4e9ce493",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1062,6 +1062,16 @@
       "fromSha256": "3e33eca223af718ba39e5f30461aa717897bbfba90b5f114fa6886c45dca8d05",
       "toSha256": "a9d791d7e16c72b7451505646671ad15e2b78ae625219e7591d8bb5b85fa7ee4",
       "format": "BSDIFF40"
+    },
+    "1.16.94": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.94.bsdiff",
+      "size": 683738,
+      "sha256": "39b01b1bfa092b65689e284eefde5614e31691a51c3ecdb0c248f02e440d4691",
+      "fromVersion": "1.16.94",
+      "toVersion": "1.16.95",
+      "fromSha256": "a9d791d7e16c72b7451505646671ad15e2b78ae625219e7591d8bb5b85fa7ee4",
+      "toSha256": "351f5238c66e8cebfb210082749ca63e887f291899945bbb3d4ea1ee4e9ce493",
+      "format": "BSDIFF40"
     }
   },
   "apkSizeBytes": 89253473,
@@ -1145,11 +1155,12 @@
     "1.16.91": "a5c734042da07673462b2262b879ef2f76bac9744b7b1426e038f10ef0e9f995",
     "1.16.92": "aeaf4a002add227d16cf11bece6249b4af85c1bebed5600481018dc587897441",
     "1.16.93": "3e33eca223af718ba39e5f30461aa717897bbfba90b5f114fa6886c45dca8d05",
-    "1.16.94": "a9d791d7e16c72b7451505646671ad15e2b78ae625219e7591d8bb5b85fa7ee4"
+    "1.16.94": "a9d791d7e16c72b7451505646671ad15e2b78ae625219e7591d8bb5b85fa7ee4",
+    "1.16.95": "351f5238c66e8cebfb210082749ca63e887f291899945bbb3d4ea1ee4e9ce493"
   },
   "apkChangelog": {
-    "version": "1.16.94",
-    "notes": "## نسخه 1.16.94 — ۱۴۰۵/۱۰/۰۵\n\n- بازشدن آنی وب‌اپ در استفاده‌های بعدی (حذف انتظارهای شبکه در بارگذاری گرم):\n  - کش `Stale-While-Revalidate` در `sw.js` برای App Shell (`/` و `/index.html`)، `FontManifest.json`، `AssetManifest.bin.json`، `manifest.json` و `icon.png` (تحویل فوری از کش + بررسی نسخهٔ جدید در پس‌زمینه و رفرش خودکار یک‌باره در صورت انتشار نسخهٔ تازه)\n  - کش `Cache-First` در `bgb-bundle-v1` برای `flutter_bootstrap.js?v=...`، `main.dart.js?v=...` و `MaterialIcons-Regular.otf?v=...` (با حذف خودکار نسخه‌های قبلی)\n  - کش دائمی `bgb-engine-v1` برای `canvaskit/*`، `Vazirmatn-*.ttf` و `Roboto-Regular.ttf`\n  - افزودن `<link rel=\"preload\" href=\"canvaskit/chromium/canvaskit.wasm\" as=\"fetch\" crossorigin>` در `index.html` برای شروع دانلود موازی در همان لحظهٔ صفر"
+    "version": "1.16.95",
+    "notes": "## نسخه 1.16.95 — ۱۴۰۵/۱۰/۰۵\n\n- رفع باگ ناپدید شدن نوار پایین (`خانه / گفتگو / جستجو / شجره‌نامه / بیشتر`) در نمای دسکتاپ/صفحهٔ عریض (`width >= 840`) هنگام باز بودن تب گفتگو (به دلیل پنهان‌کردن ناخواسته توسط `ChatScreen.inConversation` که فقط باید در موبایل عمل کند).\n- حذف ریلود اجباری (`location.reload()`) در `APP_UPDATED` که باعث بارگذاری دوبارهٔ کامل در میان استفاده می‌شد و جایگزینی با نوار اعلان کوچک اختیاری («نسخه جدید آماده است — به‌روزرسانی»).\n- بهینه‌سازی `sw.js`: توقف رقابت ۴ درخواست پیش‌کش موازی در لحظهٔ نصب (`install`)، محدودکردن بررسی پس‌زمینهٔ `/` به هر ۲ دقیقه و مانیفست‌ها به هر ۳۰ دقیقه (صفر درخواست اضافی در بازکردن‌های پیاپی)، و افزودن کش `SWR` برای `data.enc`.\n- محدودکردن `preload` فایل `canvaskit/chromium/canvaskit.wasm` به مرورگرهای Chromium تا در Safari/Firefox دانلود اضافه انجام نشود."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
