@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.89",
+  "apkVersion": "1.16.90",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "03084feb773c0f3fb68f15636c15378210198cef2455c5ff736e78d675e6abeb",
+  "apkSha256": "6499151a398b94832b7db5facd9c9b80ea0737003617c25d1002545af71bef97",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1012,9 +1012,19 @@
       "fromSha256": "ce6ecf486678aa0dbab60f550bd907f3a121f8ee81245c81512c6ab5bc724575",
       "toSha256": "03084feb773c0f3fb68f15636c15378210198cef2455c5ff736e78d675e6abeb",
       "format": "BSDIFF40"
+    },
+    "1.16.89": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.89.bsdiff",
+      "size": 1465827,
+      "sha256": "2ba2c67fda66854a72d8bb0511e87fa492c7198d3427ec3e5c7d93b105c8f9d5",
+      "fromVersion": "1.16.89",
+      "toVersion": "1.16.90",
+      "fromSha256": "03084feb773c0f3fb68f15636c15378210198cef2455c5ff736e78d675e6abeb",
+      "toSha256": "6499151a398b94832b7db5facd9c9b80ea0737003617c25d1002545af71bef97",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 89220705,
+  "apkSizeBytes": 89237089,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1090,11 +1100,12 @@
     "1.16.86": "8913ec13091b7522b5df7664de4c805f2208e99d3cac0a7fff92fbf738db1821",
     "1.16.87": "d0ab3306cee8459bb6ab12f73a584a63ca962c93a7e86fb90c0dab81a9b79942",
     "1.16.88": "ce6ecf486678aa0dbab60f550bd907f3a121f8ee81245c81512c6ab5bc724575",
-    "1.16.89": "03084feb773c0f3fb68f15636c15378210198cef2455c5ff736e78d675e6abeb"
+    "1.16.89": "03084feb773c0f3fb68f15636c15378210198cef2455c5ff736e78d675e6abeb",
+    "1.16.90": "6499151a398b94832b7db5facd9c9b80ea0737003617c25d1002545af71bef97"
   },
   "apkChangelog": {
-    "version": "1.16.89",
-    "notes": "## نسخه 1.16.89 — ۱۴۰۵/۱۰/۰۵\n\n- مهاجرت کامل ذخیره‌سازی تاریخچهٔ چت به پایگاه‌دادهٔ واقعی محلی (`chat_db.dart`): SQLite بومی (`sqflite`) روی اندروید/iOS بدون حجم اضافهٔ کتابخانهٔ بومی `.so` و IndexedDB خالص (`dart:js_interop`) روی وب (بدون سقف ۵ مگابایتی `localStorage`) با مهاجرت یک‌بارهٔ بدون‌اتلاف از `SharedPreferences` و درج افزایشی واقعی (`INSERT OR REPLACE`) در `mergeAndSaveLocal`\n- بهینه‌سازی عمیق و کاملاً بدون‌تغییرِ مصرف RAM درخت در کلاینت (`data.dart`): حذف نگهداری دائمی `lastGz` در حافظه (خواندن از دیسک/IndexedDB فقط هنگام `changePassphrase`)، intern کردن رشته‌های تکراری در `_parseBundle`، حذف ۳ `HashMap` و کپی خام به ازای هر فرد از `_SearchEntry`، جایگزینی ایندکس وارونهٔ `Map<String, Set<String>>` با `Map<String, Int32List>` مرتب (حذف ۵۷۷ هزار ورودی مردهٔ حروف تکراری نمایشی و بدون تخصیص `Set` موقت هنگام ساخت)، و تبدیل BFSهای `q.removeAt(0)` به پیمایش خطی O(n)\n- تست‌های جدید واحد برای تضمین بدون‌اتلاف‌بودن مهاجرت چت (`chat_db_migration_test.dart`) و هم‌ارزی کامل جستجو/نسب‌شناسی/BFS بهینه‌شده (`tree_memory_optimization_test.dart`)"
+    "version": "1.16.90",
+    "notes": "## نسخه 1.16.90 — ۱۴۰۵/۱۰/۰۵\n\n- رفع کامل تأخیر ۲–۳ ثانیه‌ای در اولین بازکردن تب `گفتگو`: بارگذاری فوری لیست کانال‌ها از کش محلی (`ChannelRegistry.loadCachedIfEmpty()` از SQLite/IndexedDB) بدون منتظر ماندن روی شبکه در `_loadEntries()`، به‌همراه همگام‌سازی غیرمسدودکنندهٔ پس‌زمینه و قفل جلوگیری از درخواست‌های هم‌زمان تکراری در `ChannelRegistry.load()`\n- رفع شفاف‌بودن دایرهٔ آواتار حرف اول (`UserAvatar` در `profile_photos.dart`) کنار حباب پیام‌های دریافتی با رنگ کدر (`Color.alphaBlend`) تا الگوی والپیپر دودل از پشت دایره دیده نشود + افزودن `cacheWidth`/`cacheHeight` و `gaplessPlayback` به تصاویر `UserAvatar`"
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
