@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.86",
+  "apkVersion": "1.16.87",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "8913ec13091b7522b5df7664de4c805f2208e99d3cac0a7fff92fbf738db1821",
+  "apkSha256": "d0ab3306cee8459bb6ab12f73a584a63ca962c93a7e86fb90c0dab81a9b79942",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -982,9 +982,19 @@
       "fromSha256": "7b8a6abc61f2e6f000f5767bc5a083b7110d81b556287a196751ae9017d82ea5",
       "toSha256": "8913ec13091b7522b5df7664de4c805f2208e99d3cac0a7fff92fbf738db1821",
       "format": "BSDIFF40"
+    },
+    "1.16.86": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.86.bsdiff",
+      "size": 5938075,
+      "sha256": "55b396682b9dbaac822dfcc5645d38c355a626f8373104fb587c9f8d935c58e4",
+      "fromVersion": "1.16.86",
+      "toVersion": "1.16.87",
+      "fromSha256": "8913ec13091b7522b5df7664de4c805f2208e99d3cac0a7fff92fbf738db1821",
+      "toSha256": "d0ab3306cee8459bb6ab12f73a584a63ca962c93a7e86fb90c0dab81a9b79942",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 88892889,
+  "apkSizeBytes": 88974809,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1057,11 +1067,12 @@
     "1.16.83": "db2acdada570cbc88c43f2e342df983434a8b3b238e49b3149ccd58d8070e34d",
     "1.16.84": "28d5164362763e42ce874557494d69f24ded82982f5da1b452131fab3567a55e",
     "1.16.85": "7b8a6abc61f2e6f000f5767bc5a083b7110d81b556287a196751ae9017d82ea5",
-    "1.16.86": "8913ec13091b7522b5df7664de4c805f2208e99d3cac0a7fff92fbf738db1821"
+    "1.16.86": "8913ec13091b7522b5df7664de4c805f2208e99d3cac0a7fff92fbf738db1821",
+    "1.16.87": "d0ab3306cee8459bb6ab12f73a584a63ca962c93a7e86fb90c0dab81a9b79942"
   },
   "apkChangelog": {
-    "version": "1.16.86",
-    "notes": "## نسخه 1.16.86 — ۱۴۰۵/۱۰/۰۴\n\n- رفع ریشه‌ای پرش صفحه، بسته‌شدن/کندی کیبورد و لگ کل برنامه: حذف `_startFrameWatchdog()` مخرب از `main.dart` (روی گوشی واقعی `NVCYXCF6YHKNFIJF` در logcat و اسکرین‌شات `poco_kb.png` تأیید شد که `stage2 systemUI` کیبورد را می‌بست و `stage3 rotation` گوشی را به حالت افقی می‌چرخاند!)\n- رفع ارسال‌نشدن پیام با چراغ سبز: ارسال صریح `op: error` در `chat-server/server.js`، مدیریت فوری `op: error` و `lastSendError` در `chat_transport.dart`، fallback خودکار به REST در `chat.dart` در صورت timeout موقت WS، و نمایش دلیل واقعی خطا به‌جای «آفلاین» در `chat_screen.dart`\n- نمایش عکس پروفایل کاربران مثل تلگرام: افزودن پشتیبانی `ProfilePhotos` به `TelegramAvatar` در لیست گفتگوها، هدر چت، پنجرهٔ فوروارد، و فعال‌سازی آواتار کنار حباب پیام‌های دریافتی در **هر دو** گفتگوی شخصی و گروهی\n- حذف debounce مضاعف در `SearchScreen` و افزودن `android/app/proguard-rules.pro` برای حذف هشدار R8 `KtxRegistrar`"
+    "version": "1.16.87",
+    "notes": "## نسخه 1.16.87 — ۱۴۰۵/۱۰/۰۴\n\n- رفع ریشه‌ای لگ کیبورد و پرش چیدمان در اندروید (به‌ویژه Android 15/16 HyperOS): حذف double-resize بین `HomeShell` و `ChatScreen`، پنهان کردن `BottomNavigationBar` هنگام باز بودن مکالمه (مطابق تلگرام)، جایگزینی تمام `MediaQuery.of`ها در `chat_screen.dart`/`main.dart`/`search_screen.dart` با `sizeOf`/`paddingOf` و ایزوله‌سازی inset کیبورد داخل `_ImeBottomSpacer`\n- رفع باگ هم‌فریم نشدن inset کیبورد در اندروید ۱۵/۱۶ (`flutter/flutter#191156`): افزودن `WindowInsetsAnimation.Callback` در `MainActivity.kt` برای فراخوانی هم‌فریم `requestApplyInsets()` در پایان انیمیشن IME\n- بهینه‌سازی سنگین رندر چت: کش کردن کاشی ۱۶۰×۱۶۰ `TelegramDoodlePainter` در `ui.Picture`، قرار دادن والپیپر و هر حباب پیام در `RepaintBoundary` و حذف `BoxShadow`های پرهزینه از حباب‌ها، کارت‌های فهرست چت، گزارش تماس و کادر پیام\n- حذف لگ دوره‌ای پس‌زمینه/ترد اصلی: توقف polling ایزولیت `keepalive_io.dart` در حالت foreground، حذف `allowWakeLock`/`allowWifiLock` و افزایش بازه به ۱۲۰ ثانیه (با پشتیبانی کامل FCM)، محدود کردن HTTP poll کمکی `notif.dart` در زمان اتصال WebSocket به ۱۲۰ ثانیه، memoize کردن `Unread.totalCount` به‌جای `FutureBuilder` تکراری و debounce کردن رفرش فهرست گفتگوها در `_wsSub`\n- شامل اصلاح `ffc2e08`: نگاشت فارسی `chat_restricted_mahram`/`chat_restricted_degree` و نمایش حرف اول نام واقعی در آواتار کنار حباب پاسخ مدیر"
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
