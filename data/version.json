@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.16.91",
+  "apkVersion": "1.16.92",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "a5c734042da07673462b2262b879ef2f76bac9744b7b1426e038f10ef0e9f995",
+  "apkSha256": "aeaf4a002add227d16cf11bece6249b4af85c1bebed5600481018dc587897441",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1032,9 +1032,19 @@
       "fromSha256": "6499151a398b94832b7db5facd9c9b80ea0737003617c25d1002545af71bef97",
       "toSha256": "a5c734042da07673462b2262b879ef2f76bac9744b7b1426e038f10ef0e9f995",
       "format": "BSDIFF40"
+    },
+    "1.16.91": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.16.91.bsdiff",
+      "size": 3106883,
+      "sha256": "f1a62a94b83f435e298d10ddc3479d287b05b7b6f8373d839642955abb57b9e0",
+      "fromVersion": "1.16.91",
+      "toVersion": "1.16.92",
+      "fromSha256": "a5c734042da07673462b2262b879ef2f76bac9744b7b1426e038f10ef0e9f995",
+      "toSha256": "aeaf4a002add227d16cf11bece6249b4af85c1bebed5600481018dc587897441",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 89237089,
+  "apkSizeBytes": 89253473,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1112,11 +1122,12 @@
     "1.16.88": "ce6ecf486678aa0dbab60f550bd907f3a121f8ee81245c81512c6ab5bc724575",
     "1.16.89": "03084feb773c0f3fb68f15636c15378210198cef2455c5ff736e78d675e6abeb",
     "1.16.90": "6499151a398b94832b7db5facd9c9b80ea0737003617c25d1002545af71bef97",
-    "1.16.91": "a5c734042da07673462b2262b879ef2f76bac9744b7b1426e038f10ef0e9f995"
+    "1.16.91": "a5c734042da07673462b2262b879ef2f76bac9744b7b1426e038f10ef0e9f995",
+    "1.16.92": "aeaf4a002add227d16cf11bece6249b4af85c1bebed5600481018dc587897441"
   },
   "apkChangelog": {
-    "version": "1.16.91",
-    "notes": "## نسخه 1.16.91 — ۱۴۰۵/۱۰/۰۵\n\n- رفع دائمی به‌هم‌ریختگی عمودی عنوان و تعداد اعضا در هدر کانال‌ها و گروه‌ها (مانند «دارینه»):\n  - تبدیل هدر گفتگو به طرح واکنش‌گرا (`LayoutBuilder`): در نمایشگرهای موبایل (`width < 560px`) آیکون‌های فرعی (جستجو، بی‌صدا/باصدا، رأی‌گیری شورا و اطلاعات/اعضا) داخل منوی `⋮` جمع می‌شوند و دکمه‌های تماس صوتی/تصویری و عنوان در کنار هم فضای کافی دارند؛ در نمایشگرهای عریض (وب/تبلت) همهٔ آیکون‌ها کنار هم باقی می‌مانند.\n  - افزودن `maxLines: 1, softWrap: false, overflow: TextOverflow.ellipsis` به همهٔ عنوان‌ها و زیرعنوان‌های هدر (وضعیت تایپ، آنلاین/آخرین بازدید، تعداد اعضا و نوع کانال/گروه، گفتگوی عمومی و محلی) تا در هیچ دستگاه و نام کانالی عمودی نشوند."
+    "version": "1.16.92",
+    "notes": "## نسخه 1.16.92 — ۱۴۰۵/۱۰/۰۵\n\n- اصلاح کامل غلط املایی «تعذیه» به «تعزیه» در تمامی فایل‌ها و بخش‌های برنامه (`announcements_screen.dart`، `funds.dart`، `chat_screen.dart`، `council_screen.dart`، `changelog.dart` و `CHANGELOG.md`)\n- اصلاح بنیادین سیستم آنلاین‌بودن و آخرین بازدید لحظه‌ای در کلاینت و سرور:\n  - رفع باگ چهارگانه در `PresenceService._doSync()` (آدرس غلط `/api/api/presence`، نبود هدر احراز هویت `Session.authHeaders()`، استفاده از `HttpClient` ناسازگار با وب به‌جای `package:http`، و نخواندن فیلد `seen`/`first`/`opens`/`days` از پاسخ سرور)\n  - اتصال `AppLifecycleState.resumed/paused/hidden/detached` در `main.dart` به `PresenceService.onAppResumed()` و `onAppBackgrounded()` همراه با ارسال مستقیم `POST /presence` هنگام ورود و خروج از برنامه\n  - ردیابی وضعیت foreground هر سوکت (`ws._fg`) در `chat-server/server.js` تا به‌محض بستن یا پس‌زمینه‌بردن آخرین دستگاه کاربر، فوراً آفلاین شده و آخرین بازدید دقیق ثبت و پخش شود (و ادغام خودکار کاربران `user_sessions` در `/api/presence` برای دقت ۱۰۰٪ آمار نصب‌کرده‌ها)\n  - به‌روزرسانی لحظه‌ای وضعیت آنلاین/آخرین بازدید در هدر گفتگوی خصوصی (`ValueListenableBuilder`)\n- ارتقای لیست اعضای گروه‌ها و کانال‌ها (`channel_sheet.dart`): نمایش نشان «نصب‌شده» کنار کاربرانی که وارد برنامه شده‌اند، مرتب‌سازی هوشمند (۱. آنلاین‌ها، ۲. نصب‌کرده‌های آفلاین بر اساس جدیدترین آخرین بازدید، ۳. نصب‌نشده‌ها در انتها)، نمایش تعداد عددی «نصب‌کرده‌ها» و «آنلاین الان»\n- اصلاح کارت آمار پنل مدیریت (`admin_users_analytics.dart`) برای نمایش دقیق «کل نصب‌کرده‌ها» (`a.registeredCount`) در کنار آمار شاخهٔ میرمحمد خان و آنلاین‌های لحظه‌ای\n- افزایش `ulimits.nofile` هر دو کانتینر `chat` و `caddy` در `chat-server/docker-compose.yml` از `1024` به `65536`"
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
