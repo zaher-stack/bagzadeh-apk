@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.17.8",
+  "apkVersion": "1.17.9",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "a7b4ab36c6bbefc3c539a377eb33b932da8357a4406ef6130bd66f222aeeeabd",
+  "apkSha256": "5d4d2be2fb36b8c84bb0382fb1621afb7e036b7afcbe08835ac7f25106a1c6c0",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1178,13 +1178,23 @@
       "size": 1624229,
       "sha256": "3150400a4e3119172f35ea35ff9437ca18b8596798397ed7ec2bfa228957aac3",
       "fromVersion": "1.17.6",
-      "toVersion": "1.17.7",
+      "toVersion": "1.17.8",
       "fromSha256": "7006015843b5794100fc001f2f90af3ed05c3fbde7ce201f763fe0f9e8806a64",
-      "toSha256": "b475137b557245e736051fc2f5f950e35f18b1a84da55def4af78691abeab843",
+      "toSha256": "a7b4ab36c6bbefc3c539a377eb33b932da8357a4406ef6130bd66f222aeeeabd",
+      "format": "BSDIFF40"
+    },
+    "1.17.8": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.8.bsdiff",
+      "size": 14403754,
+      "sha256": "b2e9453e98ebc00f553971c6e991bae3b87bd6b2a40e8a326c10af3dafc4f555",
+      "fromVersion": "1.17.8",
+      "toVersion": "1.17.9",
+      "fromSha256": "a7b4ab36c6bbefc3c539a377eb33b932da8357a4406ef6130bd66f222aeeeabd",
+      "toSha256": "5d4d2be2fb36b8c84bb0382fb1621afb7e036b7afcbe08835ac7f25106a1c6c0",
       "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 42532393,
+  "apkSizeBytes": 42533125,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1278,11 +1288,12 @@
     "1.17.5": "e9197b525ccc67c13450017511a7bbd0e0f0c43987e5e171d5e415d057a9cf64",
     "1.17.6": "7006015843b5794100fc001f2f90af3ed05c3fbde7ce201f763fe0f9e8806a64",
     "1.17.7": "b475137b557245e736051fc2f5f950e35f18b1a84da55def4af78691abeab843",
-    "1.17.8": "a7b4ab36c6bbefc3c539a377eb33b932da8357a4406ef6130bd66f222aeeeabd"
+    "1.17.8": "a7b4ab36c6bbefc3c539a377eb33b932da8357a4406ef6130bd66f222aeeeabd",
+    "1.17.9": "5d4d2be2fb36b8c84bb0382fb1621afb7e036b7afcbe08835ac7f25106a1c6c0"
   },
   "apkChangelog": {
-    "version": "1.17.8",
-    "notes": "## نسخه 1.17.8 — ۱۴۰۵/۱۰/۰۶\n\n- ورود ماندگار و بدون خروج خودکار:\n  - بعد از احراز هویت، برنامه در بازشدن‌های بعدی (از جمله روی آیفون با نصب وب‌اپلیکیشن) خودش شما را از حساب بیرون نمی‌کند؛ نشست کاربری روی وب در دو محل ذخیره می‌شود تا با پاک‌شدن یکی از آن‌ها، ورود باقی بماند. فقط خروج دستی از بخش «بیشتر» حساب را می‌بندد\n- احراز هویت بدون حساسیت به فاصله و نیم‌فاصله:\n  - «محمدکریم» و «محمد کریم» یکی شناخته می‌شوند و دیگر به‌خاطر تفاوت فاصله یا نیم‌فاصله، پاسخ درست خطا نمی‌شود\n- نصب سبک‌تر و مطمئن‌تر روی اندروید:\n  - حجم فایل نصب تقریباً نصف شد تا دانلود روی اینترنت ضعیف سریع‌تر تمام شود و روی گوشی‌های ضعیف راحت‌تر نصب شود\n  - امضای کامل (V1+V2) فعال شد تا نصب مجدد روی نسخهٔ قبلی و روی گوشی‌های قدیمی‌تر بدون خطای «package appears to be invalid» انجام شود\n- بارگذاری روان‌تر نسخهٔ وب روی گوشی ضعیف:\n  - پردازش اطلاعات شجره‌نامه هنگام لود وب مرحله‌ای شد تا صفحه دیگر هنگام بالا آمدن قفل نکند و گوشی هنگ به نظر نرسد"
+    "version": "1.17.9",
+    "notes": "## نسخه 1.17.9 — ۱۴۰۵/۱۰/۰۶\n\n- بهبودهای داخلی پایداری:\n  - اصلاحات نسخهٔ قبل (ورود ماندگار بدون خروج خودکار و احراز هویت بدون حساسیت به فاصله و نیم‌فاصله) با تست‌های خودکار جامع‌تر تثبیت شد تا در به‌روزرسانی‌های بعدی هم بدون خطای پنهان باقی بماند؛ رفتار برنامه برای کاربران تغییری نمی‌کند"
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
