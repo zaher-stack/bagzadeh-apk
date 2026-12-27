@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.17.7",
+  "apkVersion": "1.17.8",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "b475137b557245e736051fc2f5f950e35f18b1a84da55def4af78691abeab843",
+  "apkSha256": "a7b4ab36c6bbefc3c539a377eb33b932da8357a4406ef6130bd66f222aeeeabd",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1184,7 +1184,7 @@
       "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 89597541,
+  "apkSizeBytes": 42532393,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1277,11 +1277,12 @@
     "1.17.4": "e76be8ae32f260e6b9ac96e8e8976f77077839f3645994bb861ac618d13b6652",
     "1.17.5": "e9197b525ccc67c13450017511a7bbd0e0f0c43987e5e171d5e415d057a9cf64",
     "1.17.6": "7006015843b5794100fc001f2f90af3ed05c3fbde7ce201f763fe0f9e8806a64",
-    "1.17.7": "b475137b557245e736051fc2f5f950e35f18b1a84da55def4af78691abeab843"
+    "1.17.7": "b475137b557245e736051fc2f5f950e35f18b1a84da55def4af78691abeab843",
+    "1.17.8": "a7b4ab36c6bbefc3c539a377eb33b932da8357a4406ef6130bd66f222aeeeabd"
   },
   "apkChangelog": {
-    "version": "1.17.7",
-    "notes": "## نسخه 1.17.7 — ۱۴۰۵/۱۰/۰۶\n\n- پایداری اتصال در همهٔ شبکه‌ها با میزبان آینه:\n  - افزودن دامنهٔ دوم `bagzadeh.payeshschool.ir` روی همان سرور (مستقیم، بدون هیچ واسطه‌ای) و انتشار همان وب‌اپ و API روی هر دو دامنه در Caddy\n  - انتخاب خودکار میزبان سالم در برنامه (`ChatBackendConfig`): هنگام اجرا و هنگام قطع‌وصلی WebSocket، ‏`/health` هر دو دامنه سنجیده می‌شود و مسیر کاری انتخاب و ذخیره می‌شود؛ اگر فیلتر/اختلال DNS یا SNI روی یک دامنه باشد (الگوی «سایت بالا می‌آید ولی چت و شجره وصل نمی‌شوند» یا خطای کامل مرورگر)، برنامه بی‌صدا به دامنهٔ دوم می‌رود\n  - آپدیتر هم نسخهٔ برنامه را از هر دو دامنه می‌خواند"
+    "version": "1.17.8",
+    "notes": "## نسخه 1.17.8 — ۱۴۰۵/۱۰/۰۶\n\n- ورود ماندگار و بدون خروج خودکار:\n  - بعد از احراز هویت، برنامه در بازشدن‌های بعدی (از جمله روی آیفون با نصب وب‌اپلیکیشن) خودش شما را از حساب بیرون نمی‌کند؛ نشست کاربری روی وب در دو محل ذخیره می‌شود تا با پاک‌شدن یکی از آن‌ها، ورود باقی بماند. فقط خروج دستی از بخش «بیشتر» حساب را می‌بندد\n- احراز هویت بدون حساسیت به فاصله و نیم‌فاصله:\n  - «محمدکریم» و «محمد کریم» یکی شناخته می‌شوند و دیگر به‌خاطر تفاوت فاصله یا نیم‌فاصله، پاسخ درست خطا نمی‌شود\n- نصب سبک‌تر و مطمئن‌تر روی اندروید:\n  - حجم فایل نصب تقریباً نصف شد تا دانلود روی اینترنت ضعیف سریع‌تر تمام شود و روی گوشی‌های ضعیف راحت‌تر نصب شود\n  - امضای کامل (V1+V2) فعال شد تا نصب مجدد روی نسخهٔ قبلی و روی گوشی‌های قدیمی‌تر بدون خطای «package appears to be invalid» انجام شود\n- بارگذاری روان‌تر نسخهٔ وب روی گوشی ضعیف:\n  - پردازش اطلاعات شجره‌نامه هنگام لود وب مرحله‌ای شد تا صفحه دیگر هنگام بالا آمدن قفل نکند و گوشی هنگ به نظر نرسد"
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
