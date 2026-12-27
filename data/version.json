@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.17.11",
+  "apkVersion": "1.17.12",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "3978d9dfa73066c6aae6882bb809fffc18856ea3b5f27060b0ad7f10891c3eda",
+  "apkSha256": "2febc8160c3ecb91e83497a12e8f1c2627e38ddc22885375aa829d317046ca9e",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1212,9 +1212,19 @@
       "fromSha256": "1fca01d8a5fc020174aecd53b1dc32bc6c1af879b9ed55077e32a99ff5aa60d5",
       "toSha256": "3978d9dfa73066c6aae6882bb809fffc18856ea3b5f27060b0ad7f10891c3eda",
       "format": "BSDIFF40"
+    },
+    "1.17.11": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.11.bsdiff",
+      "size": 14663256,
+      "sha256": "10d3b3ceb8db08fb746198af0e845a90d4a4ba96e9531e71ab8b7bce670ba7cb",
+      "fromVersion": "1.17.11",
+      "toVersion": "1.17.12",
+      "fromSha256": "3978d9dfa73066c6aae6882bb809fffc18856ea3b5f27060b0ad7f10891c3eda",
+      "toSha256": "2febc8160c3ecb91e83497a12e8f1c2627e38ddc22885375aa829d317046ca9e",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 42537828,
+  "apkSizeBytes": 42540544,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1311,11 +1321,12 @@
     "1.17.8": "a7b4ab36c6bbefc3c539a377eb33b932da8357a4406ef6130bd66f222aeeeabd",
     "1.17.9": "5d4d2be2fb36b8c84bb0382fb1621afb7e036b7afcbe08835ac7f25106a1c6c0",
     "1.17.10": "1fca01d8a5fc020174aecd53b1dc32bc6c1af879b9ed55077e32a99ff5aa60d5",
-    "1.17.11": "3978d9dfa73066c6aae6882bb809fffc18856ea3b5f27060b0ad7f10891c3eda"
+    "1.17.11": "3978d9dfa73066c6aae6882bb809fffc18856ea3b5f27060b0ad7f10891c3eda",
+    "1.17.12": "2febc8160c3ecb91e83497a12e8f1c2627e38ddc22885375aa829d317046ca9e"
   },
   "apkChangelog": {
-    "version": "1.17.11",
-    "notes": "## نسخه 1.17.11 — ۱۴۰۵/۱۰/۰۶\n\n- اتصال پایدارتر روی همهٔ شبکه‌ها و گوشی‌ها:\n  - مسیر سوم اتصال مستقیم با IP سرور اضافه شد؛ اگر هر دو دامنه روی شبکه یا داخل VPN شما (مثل Lantern روی گوشی) دچار قطع و وصل شوند، برنامه به‌صورت خودکار از راه مستقیم وصل می‌شود و چت و به‌روزرسانی شجره‌نامه ادامه پیدا می‌کند، بدون نیاز به تغییر تنظیمات از سوی شما\n  - دانلود شجره‌نامه حالا در چند مسیر هم‌زمان انجام می‌شود تا روی اینترنت‌های ضعیف و VPNها سریع‌تر تمام شود و برنامه کمتر روی «در حال دریافت…» با اطلاعات قدیمی بماند"
+    "version": "1.17.12",
+    "notes": "## نسخه 1.17.12 — ۱۴۰۵/۱۰/۰۶\n\n- ماندگاری ورود روی آیفون:\n  - ورود شما روی آیفون/آیپد دیگر به‌خاطر پاک‌سازی ذخیرهٔ مرورگر (سافاری) از بین نمی‌رود؛ نشست کاربری حالا در سه محل روی دستگاه نگه داشته می‌شود (حافظهٔ برنامه، پایگاه دادهٔ مرورگر و کوکی امن سرور) و اگر یکی از آن‌ها پاک شود، دیگری ورودتان را برمی‌گرداند — درست مثل اندروید، بدون خروج خودکار از حساب\n  - روی آیفون همچنین از مرورگر خواسته می‌شود ذخیرهٔ برنامه را در حالت «پایدار» نگه دارد تا در فشار حافظهٔ گوشی پاک نشود؛ و هنگام نصب روی صفحهٔ اصلی، راهنمای کوتاهی نمایش داده می‌شود تا ورود داخل خود برنامه ثبت شود"
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
