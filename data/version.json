@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.17.5",
+  "apkVersion": "1.17.6",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "e9197b525ccc67c13450017511a7bbd0e0f0c43987e5e171d5e415d057a9cf64",
+  "apkSha256": "7006015843b5794100fc001f2f90af3ed05c3fbde7ce201f763fe0f9e8806a64",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1162,9 +1162,19 @@
       "fromSha256": "e76be8ae32f260e6b9ac96e8e8976f77077839f3645994bb861ac618d13b6652",
       "toSha256": "e9197b525ccc67c13450017511a7bbd0e0f0c43987e5e171d5e415d057a9cf64",
       "format": "BSDIFF40"
+    },
+    "1.17.5": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.5.bsdiff",
+      "size": 2010121,
+      "sha256": "64420ec9ac6d4ebee416046b73817a52a02a6ed1fae703270668f1573a060cde",
+      "fromVersion": "1.17.5",
+      "toVersion": "1.17.6",
+      "fromSha256": "e9197b525ccc67c13450017511a7bbd0e0f0c43987e5e171d5e415d057a9cf64",
+      "toSha256": "7006015843b5794100fc001f2f90af3ed05c3fbde7ce201f763fe0f9e8806a64",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 89597541,
+  "apkSizeBytes": 89581157,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1255,11 +1265,12 @@
     "1.17.2": "7172bdd177862f4a7282ab48faa8b1e7fdb0edb32ae903f1f1d0c729120b22a0",
     "1.17.3": "63d63a5a77192613fe4a8f9bab34fa59fd5e8488c00d563f6aa5b2043aeee11a",
     "1.17.4": "e76be8ae32f260e6b9ac96e8e8976f77077839f3645994bb861ac618d13b6652",
-    "1.17.5": "e9197b525ccc67c13450017511a7bbd0e0f0c43987e5e171d5e415d057a9cf64"
+    "1.17.5": "e9197b525ccc67c13450017511a7bbd0e0f0c43987e5e171d5e415d057a9cf64",
+    "1.17.6": "7006015843b5794100fc001f2f90af3ed05c3fbde7ce201f763fe0f9e8806a64"
   },
   "apkChangelog": {
-    "version": "1.17.5",
-    "notes": "## نسخه 1.17.5 — ۱۴۰۵/۱۰/۰۶\n\n- سخت‌تر کردن نجات کاربران پشت فیلترشکن ضعیف هنگام دریافت کامل شجره‌نامه:\n  - کاهش اندازهٔ تکه‌های دانلود تکه‌ای از ۶۴KB به ۳۲KB و افزایش تلاش مجدد هر تکه از ۶ به ۸ تا حتی روی مسیرهایی که پاسخ‌های بزرگ را در اولین لحظه قطع می‌کنند، دانلود کامل ذره‌ذره و مطمئن جلو برود\n  - ذخیرهٔ رمزنگاری‌شدهٔ پیشرفت دانلود در حافظهٔ گوشی تا با بستن و باز شدن دوبارهٔ برنامه هم دانلود کامل از همان‌جا ادامه پیدا کند و هرگز از صفر شروع نشود"
+    "version": "1.17.6",
+    "notes": "## نسخه 1.17.6 — ۱۴۰۵/۱۰/۰۶\n\n- رفع نمایش‌ندادن «باکس منوی پایین» هنگام باز کردن گفتگو (وب و اندروید):\n  - نوار ناوبری پایین (خانه، گفتگو، جستجو، شجره‌نامه، بیشتر) که از نسخهٔ ۱.۱۶.۸۷ داخل مکالمهٔ باز پنهان می‌شد، حالا همیشه — حتی وقتی یک گفتگو باز است — دیده می‌شود تا در وب دسکتاپ هم راه رفتن به بقیهٔ تب‌ها بسته نشود\n  - هنگام بازشدن کیبورد در اندروید، ارتفاع واقعی نوار پایین از فضای کیبورد کم می‌شود تا باکس پیام دقیقاً روی کیبورد بنشیند؛ نه زیر کیبورد می‌ماند، نه فاصلهٔ خالی اضافی می‌افتد و کندی قدیمی کیبورد هم برنمی‌گردد"
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
