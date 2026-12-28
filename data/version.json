@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.17.13",
+  "apkVersion": "1.17.14",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "0ed600b3f069d48f76491328b8885ea306636c4c484ae3672eb1147ca447ea96",
+  "apkSha256": "d4156e59473ffeb4a6eed1a26f8c1dd80f99d39fc5b93b218faae06956f6ba82",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1232,9 +1232,19 @@
       "fromSha256": "2febc8160c3ecb91e83497a12e8f1c2627e38ddc22885375aa829d317046ca9e",
       "toSha256": "0ed600b3f069d48f76491328b8885ea306636c4c484ae3672eb1147ca447ea96",
       "format": "BSDIFF40"
+    },
+    "1.17.13": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.13.bsdiff",
+      "size": 14675538,
+      "sha256": "7a11e90b414d388325d9d25c25949e67403b85972eb80b25dec2e7342aaffd16",
+      "fromVersion": "1.17.13",
+      "toVersion": "1.17.14",
+      "fromSha256": "0ed600b3f069d48f76491328b8885ea306636c4c484ae3672eb1147ca447ea96",
+      "toSha256": "d4156e59473ffeb4a6eed1a26f8c1dd80f99d39fc5b93b218faae06956f6ba82",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 42543696,
+  "apkSizeBytes": 42547759,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1333,11 +1343,12 @@
     "1.17.10": "1fca01d8a5fc020174aecd53b1dc32bc6c1af879b9ed55077e32a99ff5aa60d5",
     "1.17.11": "3978d9dfa73066c6aae6882bb809fffc18856ea3b5f27060b0ad7f10891c3eda",
     "1.17.12": "2febc8160c3ecb91e83497a12e8f1c2627e38ddc22885375aa829d317046ca9e",
-    "1.17.13": "0ed600b3f069d48f76491328b8885ea306636c4c484ae3672eb1147ca447ea96"
+    "1.17.13": "0ed600b3f069d48f76491328b8885ea306636c4c484ae3672eb1147ca447ea96",
+    "1.17.14": "d4156e59473ffeb4a6eed1a26f8c1dd80f99d39fc5b93b218faae06956f6ba82"
   },
   "apkChangelog": {
-    "version": "1.17.13",
-    "notes": "## نسخه 1.17.13 — ۱۴۰۵/۱۰/۰۷\n\n- بارگذاری وب سریع‌تر و مقاوم‌تر:\n  - در نسخهٔ وب، برنامه از همان اولین بازدید زیر پوشش کش مرورگر بالا می‌آید و هر فایل فقط یک بار و در تکه‌های کوچک دانلود می‌شود؛ دانلود تکراری هنگام نصب حذف شد تا روی اینترنت ضعیف و VPN زودتر باز شود و کمتر روی صفحهٔ بارگذاری بماند\n- امنیت پروفایل‌ها:\n  - برای افراد فوت‌شده به‌هیچ‌عنوان کد دعوت صادر نمی‌شود و ورود با پروفایل ایشان از راه احراز هویت قدم‌به‌قدم یا کد دعوت ممکن نیست؛ این قاعده روی سرور اعمال می‌شود\n- اطلاع‌رسانی سریع‌تر از نسخهٔ جدید:\n  - بررسی وجود نسخهٔ جدید هنگام بازگشت به برنامه بسیار سریع‌تر انجام می‌شود و در صورت آماده‌بودن، به‌روزرسانی خودکار با بستهٔ تغییرات کوچک دانلود و نصب می‌شود"
+    "version": "1.17.14",
+    "notes": "## نسخه 1.17.14 — ۱۴۰۵/۱۰/۰۷\n\n- اتصال سریع‌تر و پایدارتر روی شبکهٔ ضعیف و موبایل:\n  - برنامه حالا هر سه مسیر اتصال (دو دامنه و مسیر مستقیم) را هم‌زمان می‌سنجد و سریع‌ترین مسیر سالم را انتخاب می‌کند؛ روی اینترنت موبایل و VPN زودتر وصل می‌شوید و اگر یک مسیر قطع باشد، منتظر تمام‌شدن تایم‌اوت آن نمی‌مانید\n  - اگر اتصال لحظه‌ای چت قطع شود، برنامه با تلاش‌های تدریجی و هوشمند (بک‌آف نمایی با لرزش تصادفی، تا سقف ۶۰ ثانیه) دوباره وصل می‌شود تا روی شبکهٔ ناپایدار پایدارتر بماند و ترافیک و باتری اضافه مصرف نشود\n  - وقتی شبکه پایدار است، سنجش مسیرها کمتر تکرار می‌شود تا رفت‌وآمد اضافه کم شود؛ وقتی همهٔ مسیرها قطع‌اند، تلاش دوباره زودتر انجام می‌شود"
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
