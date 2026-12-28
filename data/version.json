@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.17.15",
+  "apkVersion": "1.17.16",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "ba0cbad83a4aed05a4be201d8a3ecfe2e9838d8141d6f234348ec0659044fc20",
+  "apkSha256": "a3160b035a2767810f989ac93a1c52e2d61d066b5151e9bbf52134bb931eed1f",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1252,9 +1252,19 @@
       "fromSha256": "d4156e59473ffeb4a6eed1a26f8c1dd80f99d39fc5b93b218faae06956f6ba82",
       "toSha256": "ba0cbad83a4aed05a4be201d8a3ecfe2e9838d8141d6f234348ec0659044fc20",
       "format": "BSDIFF40"
+    },
+    "1.17.15": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.15.bsdiff",
+      "size": 14438810,
+      "sha256": "d8d0b761ab9d0caca1ce38f328b3a81517a86ede82c38bb4570e8467803046d3",
+      "fromVersion": "1.17.15",
+      "toVersion": "1.17.16",
+      "fromSha256": "ba0cbad83a4aed05a4be201d8a3ecfe2e9838d8141d6f234348ec0659044fc20",
+      "toSha256": "a3160b035a2767810f989ac93a1c52e2d61d066b5151e9bbf52134bb931eed1f",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 42555653,
+  "apkSizeBytes": 42556321,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1355,11 +1365,12 @@
     "1.17.12": "2febc8160c3ecb91e83497a12e8f1c2627e38ddc22885375aa829d317046ca9e",
     "1.17.13": "0ed600b3f069d48f76491328b8885ea306636c4c484ae3672eb1147ca447ea96",
     "1.17.14": "d4156e59473ffeb4a6eed1a26f8c1dd80f99d39fc5b93b218faae06956f6ba82",
-    "1.17.15": "ba0cbad83a4aed05a4be201d8a3ecfe2e9838d8141d6f234348ec0659044fc20"
+    "1.17.15": "ba0cbad83a4aed05a4be201d8a3ecfe2e9838d8141d6f234348ec0659044fc20",
+    "1.17.16": "a3160b035a2767810f989ac93a1c52e2d61d066b5151e9bbf52134bb931eed1f"
   },
   "apkChangelog": {
-    "version": "1.17.15",
-    "notes": "## نسخه 1.17.15 — ۱۴۰۵/۱۰/۰۷\n\n- اتصال سریع‌تر و پایدارتر روی شبکهٔ ضعیف و VPN:\n  - سنجش مسیرها حالا با آمدن پاسخ اولین مسیر سالم بلافاصله وصل می‌شود و منتظر مسیرهای کند نمی‌ماند؛ روی اینترنت موبایل و VPN زودتر وارد برنامه می‌شوید\n  - اگر اتصال لحظه‌ای چت قطع شود، تلاش مجدد به‌جای صبر طولانی حداکثر تا ۲۰ ثانیه فاصله دارد تا زودتر برگردید و باتری اضافه مصرف نشود\n- اعلان اندروید مطمئن‌تر:\n  - اعلان پس‌زمینهٔ گوشی حالا از همان مسیر سالمی می‌آید که برنامه انتخاب کرده است؛ اگر دامنه روی شبکهٔ شما مسدود باشد ولی مسیر مستقیم کار کند، اعلان پیام‌ها هم می‌رسد\n- مصرف کمتر اینترنت و باتری:\n  - بارگذاری فایل‌های وب روی اینترنت ضعیف مطمئن‌تر شد و بررسی وضعیت خوانده‌شدن پیام‌ها و به‌روزرسانی درخت خانواده سبک‌تر انجام می‌شود\n- پایداری سرور هنگام انتشار نسخهٔ جدید:\n  - به‌روزرسانی‌های سرور از این پس بدون قطع‌شدن کاربران انجام می‌شود؛ هنگام انتشار نسخهٔ جدید کسی از گفت‌وگو بیرون نمی‌افتد"
+    "version": "1.17.16",
+    "notes": "## نسخه 1.17.16 — ۱۴۰۵/۱۰/۰۷\n\n- پایداری اتصال گفت‌وگو:\n  - اگر اتصال لحظه‌ای در شرایط خاصی مدام قطع‌وصلی می‌شد، تلاش‌های مجدد حالا با فاصلهٔ بیشتر و آرام‌تری انجام می‌شود تا اتصال پایدار بماند و باتری و اینترنت اضافه مصرف نشود\n  - دریافت خودکار به‌روزرسانی‌ها و همگام‌سازی وضعیت خوانده‌شدن پیام‌ها مطمئن‌تر شد"
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
