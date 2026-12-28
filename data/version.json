@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.17.20",
+  "apkVersion": "1.17.21",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "3f500b1cdf9d681aed2beb60518aaa1b0026e1e89c02848b6019fb28b30643fa",
+  "apkSha256": "11c1d5b3dbeb8dc39689c27fe7654c62d371bfe1565b015aaad87ae439cad600",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1302,9 +1302,19 @@
       "fromSha256": "ed49bb374ac4b2a83ee932529975b60c6838fa7258e95165b2bdd2ad04730576",
       "toSha256": "3f500b1cdf9d681aed2beb60518aaa1b0026e1e89c02848b6019fb28b30643fa",
       "format": "BSDIFF40"
+    },
+    "1.17.20": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.20.bsdiff",
+      "size": 14622410,
+      "sha256": "65ea0341c56dc4ae11e7e5e5a4b2b72b91132877e9849153974fb42fcafdd199",
+      "fromVersion": "1.17.20",
+      "toVersion": "1.17.21",
+      "fromSha256": "3f500b1cdf9d681aed2beb60518aaa1b0026e1e89c02848b6019fb28b30643fa",
+      "toSha256": "11c1d5b3dbeb8dc39689c27fe7654c62d371bfe1565b015aaad87ae439cad600",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 42595573,
+  "apkSizeBytes": 42597961,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1410,11 +1420,12 @@
     "1.17.17": "8efc405f2d0bf15448376ac250e6bcb07d5ee48a52008c31e61d46a40d1ec653",
     "1.17.18": "fd6e95dbc9d5604eb0eedda50f11d323ea471d430b0232a7c9bf0ac603536698",
     "1.17.19": "ed49bb374ac4b2a83ee932529975b60c6838fa7258e95165b2bdd2ad04730576",
-    "1.17.20": "3f500b1cdf9d681aed2beb60518aaa1b0026e1e89c02848b6019fb28b30643fa"
+    "1.17.20": "3f500b1cdf9d681aed2beb60518aaa1b0026e1e89c02848b6019fb28b30643fa",
+    "1.17.21": "11c1d5b3dbeb8dc39689c27fe7654c62d371bfe1565b015aaad87ae439cad600"
   },
   "apkChangelog": {
-    "version": "1.17.20",
-    "notes": "## نسخه 1.17.20 — ۱۴۰۵/۱۰/۰۷\n\n- بازیابی کامل‌تر نشست:\n  - اگر با ورود قبلی برگشته باشید، برنامه نشست سرور را هم تازه می‌کند تا اتصال گفت‌وگو با اعتبار کامل و پایداری بیشتر روی Wi-Fi، اینترنت موبایل و VPN برقرار شود"
+    "version": "1.17.21",
+    "notes": "## نسخه 1.17.21 — ۱۴۰۵/۱۰/۰۷\n\n- ورود امن‌تر روی همین دستگاه:\n  - نشست ورود شما روی همین گوشی یا مرورگر به‌صورت امن‌تری ماندگار می‌شود؛ اگر برنامه بسته شود، اینترنت قطع شود یا بین Wi-Fi و اینترنت موبایل جابه‌جا شوید، ورودتان روان‌تر برمی‌گردد و پیام‌هایی که در صف آفلاین مانده‌اند بهتر و بدون گم‌شدن تحویل می‌شوند\n  - هنگام خروج از حساب، دسترسی این دستگاه هم به‌طور کامل بسته می‌شود"
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
