@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.17.22",
+  "apkVersion": "1.17.23",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "9d660e119c1645beb3b65fa6793ae89782a9ec16e1a82590a69aa5ee6467869c",
+  "apkSha256": "4c7a5b44ab850571d2343481fc0066009734c9a0913df9aacb03868095232c76",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1322,9 +1322,19 @@
       "fromSha256": "11c1d5b3dbeb8dc39689c27fe7654c62d371bfe1565b015aaad87ae439cad600",
       "toSha256": "9d660e119c1645beb3b65fa6793ae89782a9ec16e1a82590a69aa5ee6467869c",
       "format": "BSDIFF40"
+    },
+    "1.17.22": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.22.bsdiff",
+      "size": 14584064,
+      "sha256": "3fe7e555ef03cad33dbb6ad4dd7836aefc9ab30dccd989d8493557ad8d478f6a",
+      "fromVersion": "1.17.22",
+      "toVersion": "1.17.23",
+      "fromSha256": "9d660e119c1645beb3b65fa6793ae89782a9ec16e1a82590a69aa5ee6467869c",
+      "toSha256": "4c7a5b44ab850571d2343481fc0066009734c9a0913df9aacb03868095232c76",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 42616780,
+  "apkSizeBytes": 42620542,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1432,11 +1442,12 @@
     "1.17.19": "ed49bb374ac4b2a83ee932529975b60c6838fa7258e95165b2bdd2ad04730576",
     "1.17.20": "3f500b1cdf9d681aed2beb60518aaa1b0026e1e89c02848b6019fb28b30643fa",
     "1.17.21": "11c1d5b3dbeb8dc39689c27fe7654c62d371bfe1565b015aaad87ae439cad600",
-    "1.17.22": "9d660e119c1645beb3b65fa6793ae89782a9ec16e1a82590a69aa5ee6467869c"
+    "1.17.22": "9d660e119c1645beb3b65fa6793ae89782a9ec16e1a82590a69aa5ee6467869c",
+    "1.17.23": "4c7a5b44ab850571d2343481fc0066009734c9a0913df9aacb03868095232c76"
   },
   "apkChangelog": {
-    "version": "1.17.22",
-    "notes": "## نسخه 1.17.22 — ۱۴۰۵/۱۰/۰۷\n\n- هیچ پیامی دیگر گم نمی‌شود:\n  - پیام‌ها حالا اول در صف امن روی دستگاه ذخیره می‌شوند و بعد ارسال می‌شوند؛ اگر وسط ارسال اینترنت قطع شود، فیلترشکن یا شبکه عوض شود یا برنامه بسته شود، پیام سر جایش می‌ماند و به محض برقراری اتصال خودکار ارسال می‌شود\n  - اگر سرور پیامی را به دلیل محدودیت‌های گفت‌وگو نپذیرد، پیام با علامت خطا مشخص می‌ماند و بی‌صدا حذف نمی‌شود"
+    "version": "1.17.23",
+    "notes": "## نسخه 1.17.23 — ۱۴۰۵/۱۰/۰۷\n\n- پیام آفلاین جلوی چشم می‌ماند:\n  - پیامی که بدون اینترنت ارسال می‌کردید، تا پیش از وصل‌شدن اتصال با علامت ساعت در گفتگو دیده می‌شود و با باز شدن دوبارهٔ برنامه هم سر جایش می‌ماند؛ قبلاً ممکن بود حباب پیام از فهرست ناپدید شود هرچند در صف امن دستگاه حفظ بود و بعداً ارسال می‌شد"
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
