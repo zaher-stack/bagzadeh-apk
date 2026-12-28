@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.17.17",
+  "apkVersion": "1.17.18",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "8efc405f2d0bf15448376ac250e6bcb07d5ee48a52008c31e61d46a40d1ec653",
+  "apkSha256": "fd6e95dbc9d5604eb0eedda50f11d323ea471d430b0232a7c9bf0ac603536698",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1272,9 +1272,19 @@
       "fromSha256": "a3160b035a2767810f989ac93a1c52e2d61d066b5151e9bbf52134bb931eed1f",
       "toSha256": "8efc405f2d0bf15448376ac250e6bcb07d5ee48a52008c31e61d46a40d1ec653",
       "format": "BSDIFF40"
+    },
+    "1.17.17": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.17.bsdiff",
+      "size": 14782022,
+      "sha256": "724809e044d763911c03977bd47250c08935c63c61f7bbed01db6129aec8c873",
+      "fromVersion": "1.17.17",
+      "toVersion": "1.17.18",
+      "fromSha256": "8efc405f2d0bf15448376ac250e6bcb07d5ee48a52008c31e61d46a40d1ec653",
+      "toSha256": "fd6e95dbc9d5604eb0eedda50f11d323ea471d430b0232a7c9bf0ac603536698",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 42579843,
+  "apkSizeBytes": 42592779,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1377,11 +1387,12 @@
     "1.17.14": "d4156e59473ffeb4a6eed1a26f8c1dd80f99d39fc5b93b218faae06956f6ba82",
     "1.17.15": "ba0cbad83a4aed05a4be201d8a3ecfe2e9838d8141d6f234348ec0659044fc20",
     "1.17.16": "a3160b035a2767810f989ac93a1c52e2d61d066b5151e9bbf52134bb931eed1f",
-    "1.17.17": "8efc405f2d0bf15448376ac250e6bcb07d5ee48a52008c31e61d46a40d1ec653"
+    "1.17.17": "8efc405f2d0bf15448376ac250e6bcb07d5ee48a52008c31e61d46a40d1ec653",
+    "1.17.18": "fd6e95dbc9d5604eb0eedda50f11d323ea471d430b0232a7c9bf0ac603536698"
   },
   "apkChangelog": {
-    "version": "1.17.17",
-    "notes": "## نسخه 1.17.17 — ۱۴۰۵/۱۰/۰۷\n\n- بازیابی سریع‌تر اتصال هنگام تغییر شبکه:\n  - اگر اینترنت یا VPN وسط گفت‌وگو عوض شود (مثلاً جابه‌جایی از Wi-Fi به اینترنت موبایل یا قطع و وصل فیلترشکن)، برنامه حالا بلافاصله متوجه می‌شود و خودش دوباره وصل می‌شود؛ دیگر لازم نیست برنامه را ببندید و باز کنید تا پیام‌ها برسند"
+    "version": "1.17.18",
+    "notes": "## نسخه 1.17.18 — ۱۴۰۵/۱۰/۰۷\n\n- حفاظت بهتر از پیام‌های آفلاین:\n  - پیام‌هایی که هنگام قطع اینترنت در صف می‌مانند حالا با قفل امن ذخیره می‌شوند؛ ثبت و ارسال هم‌زمان پیام‌ها نمی‌تواند باعث گم‌شدن هیچ‌کدام شود\n  - اگر وسط ارسال اینترنت قطع شود یا برنامه بسته شود، پیام در صف می‌ماند و دفعهٔ بعد خودکار ارسال می‌شود؛ ارسال مجدد هم پیام تکراری روی سرور نمی‌سازد\n  - سقف صف پیام‌های آفلاین صریح شد و پرشدن آن دیگر هیچ پیامی را بی‌صدا حذف نمی‌کند\n- پایداری بیشتر اتصال روی شبکهٔ ضعیف و VPN:\n  - مسیر سالمی که برنامه پیدا می‌کند حفظ می‌شود و میزبان‌های خراب موقتاً از چرخهٔ انتخاب کنار گذاشته می‌شوند تا اتصال نوسان نکند"
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
