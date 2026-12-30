@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.17.27",
+  "apkVersion": "1.17.28",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "0e1b656cf9070d1a3c7fcadd12035ab831b025e5803f991a784423cb57100635",
+  "apkSha256": "abacda29d97e568444029639319c2c9f8dc5a6f8b4a32597f3ac24d8ff04c3a3",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1372,9 +1372,19 @@
       "fromSha256": "05f2cd35ec14b2f5627c11ebcca1ef8df5c8138a26803ef86da95a7c76733cd9",
       "toSha256": "0e1b656cf9070d1a3c7fcadd12035ab831b025e5803f991a784423cb57100635",
       "format": "BSDIFF40"
+    },
+    "1.17.27": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.27.bsdiff",
+      "size": 14631987,
+      "sha256": "4291a1c771b43be5013b174710a86c4df158e53c6fb0c67fe58e61407ade8e06",
+      "fromVersion": "1.17.27",
+      "toVersion": "1.17.28",
+      "fromSha256": "0e1b656cf9070d1a3c7fcadd12035ab831b025e5803f991a784423cb57100635",
+      "toSha256": "abacda29d97e568444029639319c2c9f8dc5a6f8b4a32597f3ac24d8ff04c3a3",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 42436846,
+  "apkSizeBytes": 42443815,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1487,11 +1497,12 @@
     "1.17.24": "d2d6a4886c0fe136e9219d984f169088585c17573471ecf1339a7609f4b618b8",
     "1.17.25": "bf0f1e803a18e20386c199002e04c7cef85fddbd9b5155bbe2cec1cc3b78b6a4",
     "1.17.26": "05f2cd35ec14b2f5627c11ebcca1ef8df5c8138a26803ef86da95a7c76733cd9",
-    "1.17.27": "0e1b656cf9070d1a3c7fcadd12035ab831b025e5803f991a784423cb57100635"
+    "1.17.27": "0e1b656cf9070d1a3c7fcadd12035ab831b025e5803f991a784423cb57100635",
+    "1.17.28": "abacda29d97e568444029639319c2c9f8dc5a6f8b4a32597f3ac24d8ff04c3a3"
   },
   "apkChangelog": {
-    "version": "1.17.27",
-    "notes": "## نسخه 1.17.27 — ۱۴۰۵/۱۰/۳۰\n\n- ترتیب پروفایل و امکانات جدید:\n  - ترتیب پروفایل: اول توضیحات نوشتاری، بعد اعضای خانواده، بعد نقطه اشتراک‌ها، بعد عمو/عمه/خاله/دایی\n  - نقطه اشتراک با اولویت درجه (نزدیک‌تر اول) و در درجه یک پدری بر مادری ارجح، و نمایش همه نقاط اشتراک\n  - «نسل شما تا میرمحمد خان» و رنگ‌آمیزی نسل‌ها در آمار\n  - عدد «کل افراد دارای نسل» = نوه‌های میرمحمد خان\n  - چراغ اتصال در گفت‌وگو: قرمز در قطع، blinking در اتصال و «در حال اتصال»\n  - «دیدین پروفایل اون» به جای «جدّ این شاخه» در آمار شاخه‌ها\n  - عکس پروفایل کم‌حجم روی پروفایل و نمایش بزرگ با زدن\n  - حفظ متن سرچ پس از ورود/برگشتن به سرچ\n  - رفع باگ‌های قبلی: مدل دقیق دستگاه + کلیک وارد پروفایل در SessionsTab\n  - ورژن وب و اندروید با 1.17.27 منتشر می‌شود"
+    "version": "1.17.28",
+    "notes": "## نسخه 1.17.28 — ۱۴۰۵/۱۱/۰۱\n\n- رفع باگ‌های گزارش‌شده و منتشر شدن وب + اندروید:\n  - رفع باگ پیام صوتی: صدای خود کاربر عندما ریپلی صدا داده می‌شود (bytes ذخیره‌شده مستقیم در وب و محلی پخش می‌شود).\n  - رفع باگ گفت‌وگو از منو: زدن «گفت‌وگو» در منو کاربر مستقیم وارد صفحه گفت‌وگو می‌شود (fallback push اضافه شد).\n  - رفع باگ سیگنال گفت‌وگو: pendingDmUid در initState تصمیم‌گرفته می‌شود.\n  - رفع باگ آپدیت وب: service worker cache busting و بررسی ورژن سریع در هر ورود.\n  - ورژن وب و اندروید با 1.17.28 منتشر می‌شود."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
