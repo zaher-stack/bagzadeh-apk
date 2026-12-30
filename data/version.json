@@ -6,7 +6,7 @@
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
   "apkVersion": "1.17.29",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "4f3d1336c1bcab2041c1cc55350abdd4a4ba607faf929de581558085c83aed78",
+  "apkSha256": "1fb39af1b84ea99a7f4cafdb4c69d111a20665c9743aa230f636ae28c1d6f09b",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1392,6 +1392,16 @@
       "fromSha256": "b7126bb06db0b05050a054840cd77b18200e90842b068b2d3c650a7cc54e861c",
       "toSha256": "4f3d1336c1bcab2041c1cc55350abdd4a4ba607faf929de581558085c83aed78",
       "format": "BSDIFF40"
+    },
+    "1.17.29": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.29.bsdiff",
+      "size": 9660,
+      "sha256": "ba648c00cb8c6cb935a5d87349d94ab5165214d45fc3542adf51c79cc7271d70",
+      "fromVersion": "1.17.29",
+      "toVersion": "1.17.29",
+      "fromSha256": "4f3d1336c1bcab2041c1cc55350abdd4a4ba607faf929de581558085c83aed78",
+      "toSha256": "1fb39af1b84ea99a7f4cafdb4c69d111a20665c9743aa230f636ae28c1d6f09b",
+      "format": "BSDIFF40"
     }
   },
   "apkSizeBytes": 42461068,
@@ -1509,7 +1519,7 @@
     "1.17.26": "05f2cd35ec14b2f5627c11ebcca1ef8df5c8138a26803ef86da95a7c76733cd9",
     "1.17.27": "0e1b656cf9070d1a3c7fcadd12035ab831b025e5803f991a784423cb57100635",
     "1.17.28": "b7126bb06db0b05050a054840cd77b18200e90842b068b2d3c650a7cc54e861c",
-    "1.17.29": "4f3d1336c1bcab2041c1cc55350abdd4a4ba607faf929de581558085c83aed78"
+    "1.17.29": "1fb39af1b84ea99a7f4cafdb4c69d111a20665c9743aa230f636ae28c1d6f09b"
   },
   "apkChangelog": {
     "version": "1.17.29",
