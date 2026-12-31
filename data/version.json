@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.17.34",
+  "apkVersion": "1.17.35",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "b7bd402f46f88a775d554260416c08f1afb6595601eb62e46ba710838091fa0d",
+  "apkSha256": "15e6acc474c005aa6dab055ea91c169fd4330380a30be632d64f40aed888f6c2",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1432,9 +1432,19 @@
       "fromSha256": "b36c47ef6b0600abd715bcdb7fccd3a5d7db9c8e59fbbb1de756836efaea7d74",
       "toSha256": "b7bd402f46f88a775d554260416c08f1afb6595601eb62e46ba710838091fa0d",
       "format": "BSDIFF40"
+    },
+    "1.17.34": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.34.bsdiff",
+      "size": 14725094,
+      "sha256": "2372afa3e5f16af4a5d4cff22e746df1ada5e915574918840008ed23377e4494",
+      "fromVersion": "1.17.34",
+      "toVersion": "1.17.35",
+      "fromSha256": "b7bd402f46f88a775d554260416c08f1afb6595601eb62e46ba710838091fa0d",
+      "toSha256": "15e6acc474c005aa6dab055ea91c169fd4330380a30be632d64f40aed888f6c2",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 42426931,
+  "apkSizeBytes": 42459854,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1553,11 +1563,12 @@
     "1.17.31": "0545293b0a513f08a5541f3088e9e1843b1240abd8d9d691c58a4195aaf55f28",
     "1.17.32": "70bd189c64caca67c6405f59737b0fbbadc76892707ce440360623701aa1f35a",
     "1.17.33": "b36c47ef6b0600abd715bcdb7fccd3a5d7db9c8e59fbbb1de756836efaea7d74",
-    "1.17.34": "b7bd402f46f88a775d554260416c08f1afb6595601eb62e46ba710838091fa0d"
+    "1.17.34": "b7bd402f46f88a775d554260416c08f1afb6595601eb62e46ba710838091fa0d",
+    "1.17.35": "15e6acc474c005aa6dab055ea91c169fd4330380a30be632d64f40aed888f6c2"
   },
   "apkChangelog": {
-    "version": "1.17.34",
-    "notes": "## نسخه 1.17.34\n\n- ورود پله‌ای امن‌تر: تعداد سؤال‌های احراز هویت از ۶ به ۱۰ رسید و بیشتر سؤال‌ها از بانوان و بستگان نزدیک (همسر و خانوادهٔ او، دختران و نوه‌ها، عروس و دامادها) پرسیده می‌شود تا اطلاعات منتشرشدهٔ عمومی به‌تنهایی برای ورود کافی نباشد.\n- اگر در شجره‌نامه برای پروفایلی اطلاعات کافی (به‌ویژه بانوان) ثبت نشده باشد، ورود با سؤال متوقف می‌شود و کاربر به کد دعوت اختصاصی ارجاع داده می‌شود؛ با هیچ سؤال ساده‌ای عبور ممکن نیست.\n- به‌روزرسانی اندروید کاملاً خودکار شد: با مشاهدهٔ نسخهٔ جدید، دانلود و نصب بدون هیچ تپِ کاربر انجام می‌شود؛ اگر بستهٔ تغییرات به هر دلیلی اعمال نشود، فایل کامل هم خودکار دانلود و نصب می‌شود.\n- زنجیرهٔ به‌روزرسانی دلتا دیگر هیچ‌وقت قطع نمی‌شود: پچ‌های حجیمِ گذر بسته‌بندی هم منتشر می‌شوند تا همیشه فقط تغییرات دانلود شود.\n- نسخهٔ وب هنگام ورود خودکار به آخرین نسخه می‌رسد (بدون حلقهٔ بارگذاری تکراری)."
+    "version": "1.17.35",
+    "notes": "## نسخه 1.17.35\n\n- هدر پروفایل هنگام اسکرول جمع می‌شود: با پایین‌رفتن صفحه فقط دکمهٔ بازگشت و نام فرد در بالای صفحه می‌ماند تا فضای بیشتری برای دیدن محتوا باشد؛ با اسکرول به بالا هدر کامل (عکس، توضیحات و نشان‌ها) برمی‌گردد. برای پروفایل‌های محدود هم همین رفتار اعمال شد."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
