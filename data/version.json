@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.17.42",
+  "apkVersion": "1.17.43",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "5d85bac1de15ba004452a2698fd00440275b3a096d988f8576d03fdebe695edc",
+  "apkSha256": "2f771410c5cdf38d2d2495819531d8a972a8800ed771e630de8c7f75ef1276e1",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1512,9 +1512,19 @@
       "fromSha256": "344958094b31486232c32b28f1be00626e50e15eeca018f38d0df273a4a7b9d4",
       "toSha256": "5d85bac1de15ba004452a2698fd00440275b3a096d988f8576d03fdebe695edc",
       "format": "BSDIFF40"
+    },
+    "1.17.42": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.42.bsdiff",
+      "size": 15072642,
+      "sha256": "497fac8649b3ee96a9969d4818a3e662f94f3979d19ccfaa5e6b0727fb7bfe3c",
+      "fromVersion": "1.17.42",
+      "toVersion": "1.17.43",
+      "fromSha256": "5d85bac1de15ba004452a2698fd00440275b3a096d988f8576d03fdebe695edc",
+      "toSha256": "2f771410c5cdf38d2d2495819531d8a972a8800ed771e630de8c7f75ef1276e1",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 43047647,
+  "apkSizeBytes": 43048538,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1640,27 +1650,28 @@
     "1.17.38": "6554a9092bd283198e86cbccfcb20e821b37f69bbd9a08a324853c07c4fb432a",
     "1.17.39": "f344957805aa3afff3a80902064edeeff43446932edbb81167be252b1e27330d",
     "1.17.40": "6d609884c8c4ee009054eeb80f3a04e9820ec1161b84729954598dd7836d2111",
-    "1.17.41": "344958094b31486232c32b28f1be00626e50e15eeca018f38d0df273a4a7b9d4"
+    "1.17.41": "344958094b31486232c32b28f1be00626e50e15eeca018f38d0df273a4a7b9d4",
+    "1.17.42": "5d85bac1de15ba004452a2698fd00440275b3a096d988f8576d03fdebe695edc"
   },
   "apkChangelog": {
-    "version": "1.17.42",
-    "notes": "## نسخه 1.17.42\n\n- ورود با تلگرام کامل‌تر شد: شماره را می‌توانید با پیش‌شمارهٔ ایران (+98) یا عراق (+964) وارد کنید؛ پیش‌شماره و صفرِ اول شماره به‌صورت خودکار فهمیده می‌شود.\n- اگر شماره در شجره‌نامه ثبت نشده باشد، پیش از رفتن به تلگرام مشخص می‌شود و گزینهٔ ارتباط با مدیر برای ثبت شماره نمایش داده می‌شود.\n- بازگشت از ربات دقیقاً به همان‌جا برمی‌گردد که درخواست آمده است: از برنامه به برنامه و از وب به مرورگر."
+    "version": "1.17.43",
+    "notes": "## نسخه 1.17.43\n\n- بازگشت دقیق‌تر از تلگرام: در مرورگر، پس از بازگشت از ربات، همان تبی که درخواست از آن آمده وارد برنامه می‌شود.\n- اگر تلگرام روی وب خودکار باز نشد، در صفحهٔ انتظار دکمهٔ «تلگرام باز نشد؟ اینجا بزنید» اضافه شد."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM=",
   "apkByAbi": {
     "arm64-v8a": {
       "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-arm64-v8a.apk",
-      "sha256": "2f4ff17b022a241a9e1069671b755d5b36f0567de033552f7d6c7c9ed94020e3",
+      "sha256": "5059e3166dfd9dd7048f93472b59d747f99bbbbe25c095f4269520a8504ce1bc",
       "size": 27945059
     },
     "armeabi-v7a": {
       "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-armeabi-v7a.apk",
-      "sha256": "6c24ffabf3599825cc0ce9ea27e915a73703c5330322c664663b0e149075ba43",
+      "sha256": "e84db2d1a95d85b76c0e0257d7c0163a81c660424f7c2814aead45b09b8f07c3",
       "size": 28547187
     },
     "x86_64": {
       "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-x86_64.apk",
-      "sha256": "ab25ffac9df81406fd84e50577242ca483b5cabce4147547d0788ee42acb8e66",
+      "sha256": "3d62410778b95c07b149cd0bb47b1b6b597d4870ef0a5b3a26ac50d7fdc8497a",
       "size": 28682315
     }
   },
@@ -1671,7 +1682,8 @@
       "1.17.38": "a51cdb0688b88d3a50571edc23b49940e8d1fc8af07efc50145309c56500b855",
       "1.17.39": "4618412ea70a04e4a9a1f31ea0240d75ebc0e38269d2978cac7e8f11f3e2d807",
       "1.17.40": "d74811e903e142296da4fd0d472aa8d2f6d1174900a47a121801a8052cb9c379",
-      "1.17.41": "1eea9f5118f9d716212f3ad76b3b52bff127b402e831ffa62b77340b55b69d15"
+      "1.17.41": "1eea9f5118f9d716212f3ad76b3b52bff127b402e831ffa62b77340b55b69d15",
+      "1.17.42": "2f4ff17b022a241a9e1069671b755d5b36f0567de033552f7d6c7c9ed94020e3"
     },
     "armeabi-v7a": {
       "1.17.36": "0709cad0746cb9209b2cf3695815131f79a1309bdcc56fd7d9ca01aa1a543034",
@@ -1679,7 +1691,8 @@
       "1.17.38": "2d08baba7424d406b3155d9801d270dc1e42097596e96c60bf40671d1de9a53b",
       "1.17.39": "8a672d7278d18eaeb8c1c52b33215f400aaf6355d803a56fa3cb886c5d979a66",
       "1.17.40": "7010f553d452b22a90dd6aa4868ccd0179557c1fb2bd1d2ce8592b0950a7e211",
-      "1.17.41": "2d7fbd8a3c33b086f837a84ed0b551df3ae77b618f359a830223e73e9b99fd98"
+      "1.17.41": "2d7fbd8a3c33b086f837a84ed0b551df3ae77b618f359a830223e73e9b99fd98",
+      "1.17.42": "6c24ffabf3599825cc0ce9ea27e915a73703c5330322c664663b0e149075ba43"
     },
     "x86_64": {
       "1.17.36": "6eebdba515ef1f924c2057af97a3101acaedc96a1c41fc534317c8080666c60a",
@@ -1687,7 +1700,8 @@
       "1.17.38": "3fbe30b40444ae71fdd145cac7764a7b5561207ff4bcd470d2a86cc92b72eb0e",
       "1.17.39": "9bcae17f812cd3e1a915b5611a0cda6cb98831d7409e51aa74972b0d594c8f09",
       "1.17.40": "9120e19aa107b67dc8be1a66859c3d044916d918be6701e365f8fec13b35b94f",
-      "1.17.41": "94cf6a6481b5d9a2b9e29639c3e52da54ba676363d8d3eac85c7a1fae834f1da"
+      "1.17.41": "94cf6a6481b5d9a2b9e29639c3e52da54ba676363d8d3eac85c7a1fae834f1da",
+      "1.17.42": "ab25ffac9df81406fd84e50577242ca483b5cabce4147547d0788ee42acb8e66"
     }
   },
   "apkPatchesByAbi": {
@@ -1751,6 +1765,16 @@
         "fromSha256": "1eea9f5118f9d716212f3ad76b3b52bff127b402e831ffa62b77340b55b69d15",
         "toSha256": "2f4ff17b022a241a9e1069671b755d5b36f0567de033552f7d6c7c9ed94020e3",
         "format": "BSDIFF40"
+      },
+      "1.17.42": {
+        "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.42-arm64-v8a.bsdiff",
+        "size": 375559,
+        "sha256": "d0b511e800088c11b386a9880a3cc77a04bc478e37215b2bbc1c8d40e5cdb468",
+        "fromVersion": "1.17.42",
+        "toVersion": "1.17.43",
+        "fromSha256": "2f4ff17b022a241a9e1069671b755d5b36f0567de033552f7d6c7c9ed94020e3",
+        "toSha256": "5059e3166dfd9dd7048f93472b59d747f99bbbbe25c095f4269520a8504ce1bc",
+        "format": "BSDIFF40"
       }
     },
     "armeabi-v7a": {
@@ -1813,6 +1837,16 @@
         "fromSha256": "2d7fbd8a3c33b086f837a84ed0b551df3ae77b618f359a830223e73e9b99fd98",
         "toSha256": "6c24ffabf3599825cc0ce9ea27e915a73703c5330322c664663b0e149075ba43",
         "format": "BSDIFF40"
+      },
+      "1.17.42": {
+        "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.42-armeabi-v7a.bsdiff",
+        "size": 428779,
+        "sha256": "1212faa94d5ff93ab9026162bf364385639780e566dddb7b13e7580583410fb4",
+        "fromVersion": "1.17.42",
+        "toVersion": "1.17.43",
+        "fromSha256": "6c24ffabf3599825cc0ce9ea27e915a73703c5330322c664663b0e149075ba43",
+        "toSha256": "e84db2d1a95d85b76c0e0257d7c0163a81c660424f7c2814aead45b09b8f07c3",
+        "format": "BSDIFF40"
       }
     },
     "x86_64": {
@@ -1874,6 +1908,16 @@
         "toVersion": "1.17.42",
         "fromSha256": "94cf6a6481b5d9a2b9e29639c3e52da54ba676363d8d3eac85c7a1fae834f1da",
         "toSha256": "ab25ffac9df81406fd84e50577242ca483b5cabce4147547d0788ee42acb8e66",
+        "format": "BSDIFF40"
+      },
+      "1.17.42": {
+        "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.42-x86_64.bsdiff",
+        "size": 416107,
+        "sha256": "2a515bf4b9e0aba8c07ef53d765e46111a2da48fdfa6c012d74e7353970b12de",
+        "fromVersion": "1.17.42",
+        "toVersion": "1.17.43",
+        "fromSha256": "ab25ffac9df81406fd84e50577242ca483b5cabce4147547d0788ee42acb8e66",
+        "toSha256": "3d62410778b95c07b149cd0bb47b1b6b597d4870ef0a5b3a26ac50d7fdc8497a",
         "format": "BSDIFF40"
       }
     }
