@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.17.32",
+  "apkVersion": "1.17.33",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "70bd189c64caca67c6405f59737b0fbbadc76892707ce440360623701aa1f35a",
+  "apkSha256": "b36c47ef6b0600abd715bcdb7fccd3a5d7db9c8e59fbbb1de756836efaea7d74",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1412,9 +1412,19 @@
       "fromSha256": "0545293b0a513f08a5541f3088e9e1843b1240abd8d9d691c58a4195aaf55f28",
       "toSha256": "70bd189c64caca67c6405f59737b0fbbadc76892707ce440360623701aa1f35a",
       "format": "BSDIFF40"
+    },
+    "1.17.32": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.32.bsdiff",
+      "size": 14536803,
+      "sha256": "f72787d8b771c04a416548e57b5ad4436082876f95502faccaa88a1c40efc529",
+      "fromVersion": "1.17.32",
+      "toVersion": "1.17.33",
+      "fromSha256": "70bd189c64caca67c6405f59737b0fbbadc76892707ce440360623701aa1f35a",
+      "toSha256": "b36c47ef6b0600abd715bcdb7fccd3a5d7db9c8e59fbbb1de756836efaea7d74",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 42418842,
+  "apkSizeBytes": 42420688,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1531,11 +1541,12 @@
     "1.17.28": "b7126bb06db0b05050a054840cd77b18200e90842b068b2d3c650a7cc54e861c",
     "1.17.29": "728ac64785e6aaa2aca5ff2ec26b5acc94ad1ed390655a075e431f7e26167fae",
     "1.17.31": "0545293b0a513f08a5541f3088e9e1843b1240abd8d9d691c58a4195aaf55f28",
-    "1.17.32": "70bd189c64caca67c6405f59737b0fbbadc76892707ce440360623701aa1f35a"
+    "1.17.32": "70bd189c64caca67c6405f59737b0fbbadc76892707ce440360623701aa1f35a",
+    "1.17.33": "b36c47ef6b0600abd715bcdb7fccd3a5d7db9c8e59fbbb1de756836efaea7d74"
   },
   "apkChangelog": {
-    "version": "1.17.32",
-    "notes": "## نسخه 1.17.32 — ۱۴۰۵/۱۰/۱۱\n\n- رفع حلقهٔ لود/خروج در وب: بررسی خودکار نسخه داخل صفحه اگر پوستهٔ کاش‌شدهٔ قدیمی (کش Service Worker یا پراکسی شبکه) را می‌دید، هر حدود یک ثانیه reload می‌کرد و برنامه هرگز بالا نمی‌آمد. حالا reload فقط وقتی است که سرور واقعاً نسخهٔ جدیدتری داشته باشد و برای هر نسخه حداکثر یک بار (گارد localStorage/sessionStorage)؛ اگر برنامه سالم بوت شده باشد اصلاً reload نمی‌شود و پوسته در پس‌زمینه (SWR) تازه می‌شود.\n- قانون ثابت: نسخهٔ وب و اندروید همیشه دقیقاً یکسان است و از یک کامیت منتشر می‌شوند.\n- ورژن وب و اندروید با 1.17.32 منتشر می‌شود."
+    "version": "1.17.33",
+    "notes": "## نسخه 1.17.33 — ۱۴۰۵/۱۰/۱۱\n\n- سازمان‌دهی «بیشتر» و جابه‌جایی قرص‌های نسخه/آپدیت:\n  - قرص «نسخه و بررسی به‌روزرسانی برنامه» و قرص «به‌روزرسانی شجره» از بالای صفحهٔ خانه به بخش «پروفایل و تنظیمات» در تب «بیشتر» منتقل شدند تا هدر خانه خلوت باشد.\n  - منوی «بیشتر» دسته‌بندی شد: «پروفایل و تنظیمات» (تکمیل پروفایل، صدا و نوتیفیکیشن، نشست‌های فعال/امنیت، به‌روزرسانی برنامه)؛ «خانواده و شجره» (شناسنامه‌ی خانوادگی، چارت شجره‌نامه، شاخه‌های طایفه، کتاب شجره)؛ «شورا و امور طایفه» (داشبورد شورا، صندوق‌ها، برنامه‌ها و گردهمایی‌ها، دعوت عضو جدید)؛ «مدیریت سیستم» (پنل مدیریت، فقط مدیر)؛ «درباره و پشتیبانی» (تغییرات نسخه، درباره برنامه).\n- ورژن وب و اندروید با 1.17.33 منتشر می‌شود."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
