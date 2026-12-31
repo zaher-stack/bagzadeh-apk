@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.17.31",
+  "apkVersion": "1.17.32",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "0545293b0a513f08a5541f3088e9e1843b1240abd8d9d691c58a4195aaf55f28",
+  "apkSha256": "70bd189c64caca67c6405f59737b0fbbadc76892707ce440360623701aa1f35a",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1400,11 +1400,21 @@
       "fromVersion": "1.17.29",
       "toVersion": "1.17.31",
       "fromSha256": "728ac64785e6aaa2aca5ff2ec26b5acc94ad1ed390655a075e431f7e26167fae",
-      "toSha256": "280a6208e35adc54761f7f0728bcf5320a83c289aa0d1d293b08b867ea88bec7",
+      "toSha256": "0545293b0a513f08a5541f3088e9e1843b1240abd8d9d691c58a4195aaf55f28",
+      "format": "BSDIFF40"
+    },
+    "1.17.31": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.31.bsdiff",
+      "size": 14316764,
+      "sha256": "c08da6588e9dd2ad1c0edfc7f8c5c8adf6fc1f5076c7e3c3247f4c1c863c7f72",
+      "fromVersion": "1.17.31",
+      "toVersion": "1.17.32",
+      "fromSha256": "0545293b0a513f08a5541f3088e9e1843b1240abd8d9d691c58a4195aaf55f28",
+      "toSha256": "70bd189c64caca67c6405f59737b0fbbadc76892707ce440360623701aa1f35a",
       "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 42417642,
+  "apkSizeBytes": 42418842,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1520,11 +1530,12 @@
     "1.17.27": "0e1b656cf9070d1a3c7fcadd12035ab831b025e5803f991a784423cb57100635",
     "1.17.28": "b7126bb06db0b05050a054840cd77b18200e90842b068b2d3c650a7cc54e861c",
     "1.17.29": "728ac64785e6aaa2aca5ff2ec26b5acc94ad1ed390655a075e431f7e26167fae",
-    "1.17.31": "280a6208e35adc54761f7f0728bcf5320a83c289aa0d1d293b08b867ea88bec7"
+    "1.17.31": "0545293b0a513f08a5541f3088e9e1843b1240abd8d9d691c58a4195aaf55f28",
+    "1.17.32": "70bd189c64caca67c6405f59737b0fbbadc76892707ce440360623701aa1f35a"
   },
   "apkChangelog": {
-    "version": "1.17.31",
-    "notes": "## نسخه 1.17.31 — ۱۴۰۵/۱۰/۱۱\n\n- مجوزهای رسانه و تماس به‌تفکیک گروه در پنل مدیریت (بخش «حافظه سرور و محدودیت رسانه‌ها»):\n  - برای هر دسته (عکس، ویدیو، پیام صوتی، فایل، تماس صوتی، تماس تصویری): دسترسی کاربران عادی روشن/خاموش؛ شوراها: همه اعضای شوراها | فقط افراد منتخب (انتخاب چندنفره از همهٔ شوراها) | هیچ‌کدام.\n  - مدیر همیشه مجاز است (ارسال همه‌چیز و تماس با هرکس، در همه شرایط).\n  - اعمال واقعی روی سرور: آپلود رسانه و شروع تماس در سرور بررسی می‌شود؛ در برنامه هم دکمه مربوط پیام «فعال نیست» نشان می‌دهد. اندپوینت GET /api/media-policy مجوز مؤثر هر کاربر را می‌دهد.\n  - ورژن وب و اندروید با 1.17.31 منتشر می‌شود."
+    "version": "1.17.32",
+    "notes": "## نسخه 1.17.32 — ۱۴۰۵/۱۰/۱۱\n\n- رفع حلقهٔ لود/خروج در وب: بررسی خودکار نسخه داخل صفحه اگر پوستهٔ کاش‌شدهٔ قدیمی (کش Service Worker یا پراکسی شبکه) را می‌دید، هر حدود یک ثانیه reload می‌کرد و برنامه هرگز بالا نمی‌آمد. حالا reload فقط وقتی است که سرور واقعاً نسخهٔ جدیدتری داشته باشد و برای هر نسخه حداکثر یک بار (گارد localStorage/sessionStorage)؛ اگر برنامه سالم بوت شده باشد اصلاً reload نمی‌شود و پوسته در پس‌زمینه (SWR) تازه می‌شود.\n- قانون ثابت: نسخهٔ وب و اندروید همیشه دقیقاً یکسان است و از یک کامیت منتشر می‌شوند.\n- ورژن وب و اندروید با 1.17.32 منتشر می‌شود."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
