@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.17.29",
+  "apkVersion": "1.17.31",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "728ac64785e6aaa2aca5ff2ec26b5acc94ad1ed390655a075e431f7e26167fae",
+  "apkSha256": "280a6208e35adc54761f7f0728bcf5320a83c289aa0d1d293b08b867ea88bec7",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1390,21 +1390,21 @@
       "fromVersion": "1.17.28",
       "toVersion": "1.17.29",
       "fromSha256": "b7126bb06db0b05050a054840cd77b18200e90842b068b2d3c650a7cc54e861c",
-      "toSha256": "4f3d1336c1bcab2041c1cc55350abdd4a4ba607faf929de581558085c83aed78",
+      "toSha256": "728ac64785e6aaa2aca5ff2ec26b5acc94ad1ed390655a075e431f7e26167fae",
       "format": "BSDIFF40"
     },
     "1.17.29": {
       "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.29.bsdiff",
-      "size": 9660,
-      "sha256": "ba648c00cb8c6cb935a5d87349d94ab5165214d45fc3542adf51c79cc7271d70",
+      "size": 14671927,
+      "sha256": "040d36aa97875f9ecf8e88280a66643c42f51470f52f04c6ec2c3311b1285b2a",
       "fromVersion": "1.17.29",
-      "toVersion": "1.17.29",
-      "fromSha256": "4f3d1336c1bcab2041c1cc55350abdd4a4ba607faf929de581558085c83aed78",
-      "toSha256": "728ac64785e6aaa2aca5ff2ec26b5acc94ad1ed390655a075e431f7e26167fae",
+      "toVersion": "1.17.31",
+      "fromSha256": "728ac64785e6aaa2aca5ff2ec26b5acc94ad1ed390655a075e431f7e26167fae",
+      "toSha256": "280a6208e35adc54761f7f0728bcf5320a83c289aa0d1d293b08b867ea88bec7",
       "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 42461068,
+  "apkSizeBytes": 42417642,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1519,11 +1519,12 @@
     "1.17.26": "05f2cd35ec14b2f5627c11ebcca1ef8df5c8138a26803ef86da95a7c76733cd9",
     "1.17.27": "0e1b656cf9070d1a3c7fcadd12035ab831b025e5803f991a784423cb57100635",
     "1.17.28": "b7126bb06db0b05050a054840cd77b18200e90842b068b2d3c650a7cc54e861c",
-    "1.17.29": "728ac64785e6aaa2aca5ff2ec26b5acc94ad1ed390655a075e431f7e26167fae"
+    "1.17.29": "728ac64785e6aaa2aca5ff2ec26b5acc94ad1ed390655a075e431f7e26167fae",
+    "1.17.31": "280a6208e35adc54761f7f0728bcf5320a83c289aa0d1d293b08b867ea88bec7"
   },
   "apkChangelog": {
-    "version": "1.17.29",
-    "notes": "## نسخه 1.17.29 — ۱۴۰۵/۱۱/۰۲\n\n- روانی‌سازی، حفظ متن سرچ، شناسایی نسخه و آپدیت خودکار وب:\n  - روانی‌سازی برنامه: محاسبه‌های پرهزینه‌ی شجره‌شناسی پروفایل فقط یک بار انجام می‌شود و لایه‌های staking با RepaintBoundary جدا می‌شوند تا لج نخورد.\n  - حفظ متن سرچ: هنگام ورود به پروفایل و برگشتن به صفحه‌ی جستجو، متن و نتایج سرچ قبلی پاک نمی‌شود (فقط هنگام رفتن به تب دیگر پاک می‌شود).\n  - شناسایی نسخه جدید: برنامه از سرور ورژن جدید را بررسی می‌کند و در صورت وجود، بسته آپدیت را از گیت‌هاب دانلود می‌کند.\n  - آپدیت خودکار وب: کش service worker و ریلودِ روان هنگام پیدا کردن نسخه جدید.\n  - ورژن وب و اندروید با 1.17.29 منتشر می‌شود."
+    "version": "1.17.31",
+    "notes": "## نسخه 1.17.31 — ۱۴۰۵/۱۰/۱۱\n\n- مجوزهای رسانه و تماس به‌تفکیک گروه در پنل مدیریت (بخش «حافظه سرور و محدودیت رسانه‌ها»):\n  - برای هر دسته (عکس، ویدیو، پیام صوتی، فایل، تماس صوتی، تماس تصویری): دسترسی کاربران عادی روشن/خاموش؛ شوراها: همه اعضای شوراها | فقط افراد منتخب (انتخاب چندنفره از همهٔ شوراها) | هیچ‌کدام.\n  - مدیر همیشه مجاز است (ارسال همه‌چیز و تماس با هرکس، در همه شرایط).\n  - اعمال واقعی روی سرور: آپلود رسانه و شروع تماس در سرور بررسی می‌شود؛ در برنامه هم دکمه مربوط پیام «فعال نیست» نشان می‌دهد. اندپوینت GET /api/media-policy مجوز مؤثر هر کاربر را می‌دهد.\n  - ورژن وب و اندروید با 1.17.31 منتشر می‌شود."
   },
   "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
 }
