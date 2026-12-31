@@ -4,9 +4,9 @@
   "sha256": "e0ff87847c2f5eabaff8f0d579b422526e66cd1dd4c7058ec6af50b0418eaf10",
   "serverUrl": "",
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
-  "apkVersion": "1.17.35",
+  "apkVersion": "1.17.36",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "15e6acc474c005aa6dab055ea91c169fd4330380a30be632d64f40aed888f6c2",
+  "apkSha256": "c70926dba11f25584091ad6ed9dfc71c25793bdc42febdbbe301b69f351f1f07",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1442,9 +1442,19 @@
       "fromSha256": "b7bd402f46f88a775d554260416c08f1afb6595601eb62e46ba710838091fa0d",
       "toSha256": "15e6acc474c005aa6dab055ea91c169fd4330380a30be632d64f40aed888f6c2",
       "format": "BSDIFF40"
+    },
+    "1.17.35": {
+      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.35.bsdiff",
+      "size": 14641199,
+      "sha256": "618796b7a80179c143df70c0d6f34915cacb401916463f3cc28a2b6dabe6161c",
+      "fromVersion": "1.17.35",
+      "toVersion": "1.17.36",
+      "fromSha256": "15e6acc474c005aa6dab055ea91c169fd4330380a30be632d64f40aed888f6c2",
+      "toSha256": "c70926dba11f25584091ad6ed9dfc71c25793bdc42febdbbe301b69f351f1f07",
+      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 42459854,
+  "apkSizeBytes": 42460323,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1567,8 +1577,11 @@
     "1.17.35": "15e6acc474c005aa6dab055ea91c169fd4330380a30be632d64f40aed888f6c2"
   },
   "apkChangelog": {
-    "version": "1.17.35",
-    "notes": "## نسخه 1.17.35\n\n- هدر پروفایل هنگام اسکرول جمع می‌شود: با پایین‌رفتن صفحه فقط دکمهٔ بازگشت و نام فرد در بالای صفحه می‌ماند تا فضای بیشتری برای دیدن محتوا باشد؛ با اسکرول به بالا هدر کامل (عکس، توضیحات و نشان‌ها) برمی‌گردد. برای پروفایل‌های محدود هم همین رفتار اعمال شد."
+    "version": "1.17.36",
+    "notes": "## نسخه 1.17.36\n\n- بستهٔ به‌روزرسانی اندروید از این پس فقط تغییرات واقعی است: فایل نصب هر گوشی فقط APK مخصوص معماری خودش (arm64/v7a/x86_64) را می‌گیرد و بخش‌های بومی فشرده‌نشده ذخیره می‌شوند تا پچ دلتا از چند مگابایت به کسری از مگابایت برسد.\n- هنگام دانلود به‌روزرسانی، درصد پیشرفت («٪۲۳») در صفحهٔ خانه نمایش داده می‌شود تا کاربر بداند دانلود در حال پیشرفت است.\n- لود نسخهٔ وب روی شبکه‌های خیلی کند اصلاح شد: دانلود باندل با تکه‌های کوچک‌تر ادامه پیدا می‌کند و وسط راه رها نمی‌شود؛ سقف زمانی دارایی‌ها برای لینک‌های کندتر بیشتر شد."
   },
-  "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM="
+  "familyecho": "4Luhaer1H4LouRjKJWyx5Cb0OckHldOlAqu17QwTVkSbCSd95hh78nP/j+UTfa+5NzHp8gawM5CWeIu6oK0A4r4TWGbiSwQA2Hkb53PiHEm3fWu3Q6A+JEpGTib1Ttikbj8bQloIB6R5toNqdfM=",
+  "apkByAbi": {},
+  "apkHashesByAbi": {},
+  "apkPatchesByAbi": {}
 }
