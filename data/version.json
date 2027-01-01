@@ -6,7 +6,7 @@
   "dataUrl": "https://raw.githubusercontent.com/zaher-stack/bagzadeh-apk/master/data/data.enc",
   "apkVersion": "1.17.46",
   "apkUrl": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-baneh.apk",
-  "apkSha256": "2f20d4e155dbdde7d294781ed946998b9eaede8192e5d9a5a8fd45ff88f968af",
+  "apkSha256": "739c8e9106c93f317c5ddeb04f73e6d884499d11cd7c4464a6f10908845c154f",
   "apkPatches": {
     "1.3.0": {
       "url": "https://github.com/rezaa2544/bagzadeh-apk/releases/download/v1.0/patch-1.3.0.bsdiff",
@@ -1542,29 +1542,9 @@
       "fromSha256": "a4a2f910c54cc194609131bab863592757d08f25832b3df111b249feb5d32ada",
       "toSha256": "7fdc8665637d295eaeaa11fb51c805d178dfed2e76d875def4b0b78dfd52142c",
       "format": "BSDIFF40"
-    },
-    "1.17.45": {
-      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.45.bsdiff",
-      "size": 15075582,
-      "sha256": "116083a1bb23655ed864bb512232ee6a3d1e419ebf94c10b79aefcdf82a10af2",
-      "fromVersion": "1.17.45",
-      "toVersion": "1.17.46",
-      "fromSha256": "7fdc8665637d295eaeaa11fb51c805d178dfed2e76d875def4b0b78dfd52142c",
-      "toSha256": "638d490d3f2cd555d0369c454831f1d27c172b14d93520f1b25cc133769a3626",
-      "format": "BSDIFF40"
-    },
-    "1.17.46": {
-      "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.46.bsdiff",
-      "size": 14865506,
-      "sha256": "fb63ba9d6e0e511abbf6223be9289fdd8da4099804f2662e61d33c1360a37c45",
-      "fromVersion": "1.17.46",
-      "toVersion": "1.17.46",
-      "fromSha256": "638d490d3f2cd555d0369c454831f1d27c172b14d93520f1b25cc133769a3626",
-      "toSha256": "2f20d4e155dbdde7d294781ed946998b9eaede8192e5d9a5a8fd45ff88f968af",
-      "format": "BSDIFF40"
     }
   },
-  "apkSizeBytes": 43121669,
+  "apkSizeBytes": 43123013,
   "apkPatchFormat": "BSDIFF40",
   "apkHashes": {
     "1.16.7": "74cb4fae40ac22c358ac0b88e0d443dfdd8f9ace382fe9bc8ef96a13578dc830",
@@ -1695,7 +1675,7 @@
     "1.17.43": "2f771410c5cdf38d2d2495819531d8a972a8800ed771e630de8c7f75ef1276e1",
     "1.17.44": "a4a2f910c54cc194609131bab863592757d08f25832b3df111b249feb5d32ada",
     "1.17.45": "7fdc8665637d295eaeaa11fb51c805d178dfed2e76d875def4b0b78dfd52142c",
-    "1.17.46": "638d490d3f2cd555d0369c454831f1d27c172b14d93520f1b25cc133769a3626"
+    "1.17.46": "739c8e9106c93f317c5ddeb04f73e6d884499d11cd7c4464a6f10908845c154f"
   },
   "apkChangelog": {
     "version": "1.17.46",
@@ -1705,17 +1685,17 @@
   "apkByAbi": {
     "arm64-v8a": {
       "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-arm64-v8a.apk",
-      "sha256": "ccaaee2de03213ff58b20869d5b3b032ec0ba2075603b1f4c35d12fc0c1d63c3",
+      "sha256": "8d258e0cdc31ad722f8e301a5ca3cab43252e26e8f74f4130d524e0b647567de",
       "size": 28010595
     },
     "armeabi-v7a": {
       "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-armeabi-v7a.apk",
-      "sha256": "977202f5cdb2124b0eb58b9a472350117cb7ae64c66df900f972040f24f25a2e",
+      "sha256": "1a67935eba35b7d542bd9c65761e4edce8008dc2c99330e13c8a11005ea7db8c",
       "size": 28612723
     },
     "x86_64": {
       "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/bagzadeh-x86_64.apk",
-      "sha256": "a9629d60e082fff5f77146df90a2e496153a4f7973ca95ed0a7e46fd20479be1",
+      "sha256": "2ca09092b3959d4727de6bd51f9b49653c668930508fc9d3e5eded964d060ebe",
       "size": 28813387
     }
   },
@@ -1731,7 +1711,7 @@
       "1.17.43": "5059e3166dfd9dd7048f93472b59d747f99bbbbe25c095f4269520a8504ce1bc",
       "1.17.44": "c5e91cf66723dfd4691d7163ee2a0d84df781c24a7cf4767d90494f41bc45de6",
       "1.17.45": "431dde51af383be5709dd4649aa6a802b72922ddff8387505b30e67628fd5c49",
-      "1.17.46": "b882b69786d5037a8689000cbb47599b57fb3570c1e937fefcc41e49f3100ea4"
+      "1.17.46": "8d258e0cdc31ad722f8e301a5ca3cab43252e26e8f74f4130d524e0b647567de"
     },
     "armeabi-v7a": {
       "1.17.36": "0709cad0746cb9209b2cf3695815131f79a1309bdcc56fd7d9ca01aa1a543034",
@@ -1744,7 +1724,7 @@
       "1.17.43": "e84db2d1a95d85b76c0e0257d7c0163a81c660424f7c2814aead45b09b8f07c3",
       "1.17.44": "25c1ac13081f766c21da39a07af250eaf7cf5f710852210647138b9e7146a34f",
       "1.17.45": "3bcb5f9af5b918441028fec36a77e2df7fc92a7d9df975d35c0e62c5598fb1f2",
-      "1.17.46": "5e31943a65b5f69d23c278fca0fb2b8656d2a15b4bff68236d2331547ba945a5"
+      "1.17.46": "1a67935eba35b7d542bd9c65761e4edce8008dc2c99330e13c8a11005ea7db8c"
     },
     "x86_64": {
       "1.17.36": "6eebdba515ef1f924c2057af97a3101acaedc96a1c41fc534317c8080666c60a",
@@ -1757,7 +1737,7 @@
       "1.17.43": "3d62410778b95c07b149cd0bb47b1b6b597d4870ef0a5b3a26ac50d7fdc8497a",
       "1.17.44": "1bc983e001e1fe9e59faedd10c1e42d06a5b74f84d1c0b60a469ca33d584d131",
       "1.17.45": "1c4c96c0d655518b53bcc5cac84714fb209bab999b390a212919abcb550b803d",
-      "1.17.46": "0e43113e75bd4e3b829c340ba818116a5c7c5c3d3a3bce54bcf7117385861622"
+      "1.17.46": "2ca09092b3959d4727de6bd51f9b49653c668930508fc9d3e5eded964d060ebe"
     }
   },
   "apkPatchesByAbi": {
@@ -1851,26 +1831,6 @@
         "fromSha256": "c5e91cf66723dfd4691d7163ee2a0d84df781c24a7cf4767d90494f41bc45de6",
         "toSha256": "431dde51af383be5709dd4649aa6a802b72922ddff8387505b30e67628fd5c49",
         "format": "BSDIFF40"
-      },
-      "1.17.45": {
-        "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.45-arm64-v8a.bsdiff",
-        "size": 270083,
-        "sha256": "af39cb2d8fc91a26a690c5d295b1c1d97a4c33319974815b5b417c72d6a5394f",
-        "fromVersion": "1.17.45",
-        "toVersion": "1.17.46",
-        "fromSha256": "431dde51af383be5709dd4649aa6a802b72922ddff8387505b30e67628fd5c49",
-        "toSha256": "b882b69786d5037a8689000cbb47599b57fb3570c1e937fefcc41e49f3100ea4",
-        "format": "BSDIFF40"
-      },
-      "1.17.46": {
-        "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.46-arm64-v8a.bsdiff",
-        "size": 311161,
-        "sha256": "9731934539b31a40a6ad6104e15c9b339708b35af35af25ac4e1aac29f6c4f86",
-        "fromVersion": "1.17.46",
-        "toVersion": "1.17.46",
-        "fromSha256": "b882b69786d5037a8689000cbb47599b57fb3570c1e937fefcc41e49f3100ea4",
-        "toSha256": "ccaaee2de03213ff58b20869d5b3b032ec0ba2075603b1f4c35d12fc0c1d63c3",
-        "format": "BSDIFF40"
       }
     },
     "armeabi-v7a": {
@@ -1963,26 +1923,6 @@
         "fromSha256": "25c1ac13081f766c21da39a07af250eaf7cf5f710852210647138b9e7146a34f",
         "toSha256": "3bcb5f9af5b918441028fec36a77e2df7fc92a7d9df975d35c0e62c5598fb1f2",
         "format": "BSDIFF40"
-      },
-      "1.17.45": {
-        "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.45-armeabi-v7a.bsdiff",
-        "size": 271708,
-        "sha256": "f71e17aafe9c2a45521a368942fbc6eae4a2c5d0405d11ef638e4b17f22112ad",
-        "fromVersion": "1.17.45",
-        "toVersion": "1.17.46",
-        "fromSha256": "3bcb5f9af5b918441028fec36a77e2df7fc92a7d9df975d35c0e62c5598fb1f2",
-        "toSha256": "5e31943a65b5f69d23c278fca0fb2b8656d2a15b4bff68236d2331547ba945a5",
-        "format": "BSDIFF40"
-      },
-      "1.17.46": {
-        "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.46-armeabi-v7a.bsdiff",
-        "size": 305072,
-        "sha256": "b7f79bc080d8322e2d7ecd9a4fa925d07abc9c9968912e73ae0230ac67bbb10d",
-        "fromVersion": "1.17.46",
-        "toVersion": "1.17.46",
-        "fromSha256": "5e31943a65b5f69d23c278fca0fb2b8656d2a15b4bff68236d2331547ba945a5",
-        "toSha256": "977202f5cdb2124b0eb58b9a472350117cb7ae64c66df900f972040f24f25a2e",
-        "format": "BSDIFF40"
       }
     },
     "x86_64": {
@@ -2074,26 +2014,6 @@
         "toVersion": "1.17.45",
         "fromSha256": "1bc983e001e1fe9e59faedd10c1e42d06a5b74f84d1c0b60a469ca33d584d131",
         "toSha256": "1c4c96c0d655518b53bcc5cac84714fb209bab999b390a212919abcb550b803d",
-        "format": "BSDIFF40"
-      },
-      "1.17.45": {
-        "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.45-x86_64.bsdiff",
-        "size": 275184,
-        "sha256": "7b2d8f8e787f641b542684e573022bf39c4140dae621b57b3b48401480368d6d",
-        "fromVersion": "1.17.45",
-        "toVersion": "1.17.46",
-        "fromSha256": "1c4c96c0d655518b53bcc5cac84714fb209bab999b390a212919abcb550b803d",
-        "toSha256": "0e43113e75bd4e3b829c340ba818116a5c7c5c3d3a3bce54bcf7117385861622",
-        "format": "BSDIFF40"
-      },
-      "1.17.46": {
-        "url": "https://github.com/zaher-stack/bagzadeh-apk/releases/download/v1.0/patch-1.17.46-x86_64.bsdiff",
-        "size": 208843,
-        "sha256": "8aa4abc0924c4b37a8f1b59067d667990693a8c9e43d14ce9cc02075e508c0f9",
-        "fromVersion": "1.17.46",
-        "toVersion": "1.17.46",
-        "fromSha256": "0e43113e75bd4e3b829c340ba818116a5c7c5c3d3a3bce54bcf7117385861622",
-        "toSha256": "a9629d60e082fff5f77146df90a2e496153a4f7973ca95ed0a7e46fd20479be1",
         "format": "BSDIFF40"
       }
     }
